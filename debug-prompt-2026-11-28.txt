@@ -1,0 +1,513 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: syncope risk stratification in emergency medicine
+
+PAPERS RECUPERADOS DE PUBMED:
+No se recuperaron resultados relevantes de PubMed.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE - SUNY Research Connect
+URL: https://researchconnect.suny.edu/en/publications/risk-stratification-tools-for-emergency-department-patients-with-
+Score: 0.79787195
+
+Texto:
+## Abstract
+
+Objectives: Approximately 10% of patients with syncope have serious or life-threatening causes that may not be apparent during the initial emergency department (ED) assessment. Consequently, researchers have developed clinical decision rules (CDRs) to predict adverse outcomes and risk stratify ED syncope patients. This systematic review and meta-analysis (SRMA) aims to cohere and synthesize the best current evidence regarding the methodological quality and predictive accuracy of CDRs for developing an evidence-based ED syncope management guideline. Methods: We conducted a systematic literature search according to the patient–intervention–control–outcome question: In patients 16 years of age or older who present to the ED with syncope for whom no underlying serious/life-threatening condition was found during the index ED visit (population), are risk stratification tools (intervention), better than unstructured clinical judgment (i.e., usual care; comparison), for providing accurate prognosis and aiding disposition decision for outcomes within 30 days (outcome)? Two reviewers independently assessed articles for inclusion and methodological quality. We performed statistical analysis using Meta-DiSc. We used GRADEPro GDT software to determine the certainty of the evidence and create a summary of the findings (SoF) tables. Results: Of 2047 publications obtained through the search strategy, 31 comprising 13 CDRs met the inclusion criteria. There were 13 derivation studies (17,578 participants) and 24 validation studies (14,845 participants). Only three CDRs were validated in more than two studies. The San Francisco Syncope Rule (SFSR) was validated in 12 studies: positive likelihood ratio (LR+) 1.15–4.70 and negative likelihood ratio (LR−) 0.03–0.64. The Canadian Syncope Risk Score (CSRS) was validated in five studies: LR+ 1.15–2.58 and LR− 0.05–0.50. The Osservatorio Epidemiologico sulla Sincope nel Lazio (OESIL) risk score was validated in five studies: LR+ 1.16–3.32 and LR− 0.14–0.46. Conclusions: Most CDRs for ED adult syncope management have low-quality evidence for routine clinical practice use. Only three CDRs (SFSR, CSRS, OESIL) are validated by more than two studies, with significant overlap in operating characteristics.
+
+| Original language | English |
+|---|---|
+| Pages (from-to) | 72-86 |
+| Number of pages | 15 |
+| Journal | [Academic Emergency Medicine](#) |
+| Volume | 32 |
+| Issue number | 1 |
+| DOIs |  |
+| State | Published - Jan 2025 |
+
+## Keywords
+
+- clinical decision rule
+- emergency department
+- syncope
+
+## Fingerprint
+
+Dive into the research topics of 'Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE'. Together they form a unique fingerprint.
+
+## Cite this
+
+- APA
+- Author
+- BIBTEX
+- Harvard
+- Standard
+- RIS
+- Vancouver
+
+[, Souza, I. S. D.](https://researchconnect.suny.edu/en/persons/ian-de-souza/), Benabbas, R., Allen, R., Dunne, E., Richards, R., Ardilouze, A., & Rovic, I. (2025).
+
+[Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE](https://researchconnect.suny.edu/en/publications/risk-stratification-tools-for-emergency-department-patients-with-/).
+
+*Academic Emergency Medicine*,
+
+*32*(1), 72-86.
+
+[https://doi.org/10.1111/acem.15041](https://doi.org/10.1111/acem.15041)
+
+}
+
+[, Souza, ISD](https://researchconnect.suny.edu/en/persons/ian-de-souza/), Benabbas, R, Allen, R, Dunne, E, Richards, R, Ardilouze, A & Rovic, I 2025, '
+
+[Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE](https://researchconnect.suny.edu/en/publications/risk-stratification-tools-for-emergency-department-patients-with-/)',
+
+*Academic Emergency Medicine*, vol. 32, no. 1, pp. 72-86.
+
+[https://doi.org/10.1111/acem.15041](https://doi.org/10.1111/acem.15041)
+
+[/ Wakai, Abel; Sinert, Richard; Zehtabchi, Shahriar et al.](https://researchconnect.suny.edu/en/publications/risk-stratification-tools-for-emergency-department-patients-with-/)
+
+**Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE.**
+
+In: Academic Emergency Medicine, Vol. 32, No. 1, 01.2025, p. 72-86.
+
+Research output: Contribution to journal › Review article › peer-review
+
+TY - JOUR
+
+T1 - Risk-stratification tools for emergency department patients with syncope
+
+T2 - A systematic review and meta-analysis of direct evidence for SAEM GRACE
+
+AU - Wakai, Abel
+
+AU - Sinert, Richard
+
+AU - Zehtabchi, Shahriar
+
+AU - Souza, Ian S.de
+
+AU - Benabbas, Roshanak
+
+AU - Allen, Robert
+
+AU - Dunne, Eric
+
+AU - Richards, Rebekah
+
+AU - Ardilouze, Amelie
+
+AU - Rovic, Isidora
+
+N1 - Publisher Copyright: © 2024 The Author(s). Academic Emergency Medicine published by Wiley Periodicals LLC on behalf of Society for Academic Emergency Medicine.
+
+PY - 2025/1
+
+Y1 - 2025/1
+
+N2 - Objectives: Approximately 10% of patients with syncope have serious or life-threatening causes that may not be apparent during the initial emergency department (ED) assessment. Consequently, researchers have developed clinical decision rules (CDRs) to predict adverse outcomes and risk stratify ED syncope patients. This systematic review and meta-analysis (SRMA) aims to cohere and synthesize the best current evidence regarding the methodological quality and predictive accuracy of CDRs for developing an evidence-based ED syncope management guideline. Methods: We conducted a systematic literature search according to the patient–intervention–control–outcome question: In patients 16 years of age or older who present to the ED with syncope for whom no underlying serious/life-threatening condition was found during the index ED visit (population), are risk stratification tools (intervention), better than unstructured clinical jud
+
+--- FUENTE WEB ---
+Título: Risk‐stratification tools for emergency department patients with syncope: A systematic review and meta‐analysis of direct evidence for <fc>SAEM GRACE</fc> - Wakai - 2025 - Academic Emergency Medicine - Wiley Online Library
+URL: https://onlinelibrary.wiley.com/doi/10.1111/acem.15041
+Score: 0.7973991
+
+Texto:
+[Volume 32, Issue 1](https://onlinelibrary.wiley.com/toc/15532712/2025/32/1)pp. 72-86
+
+# Risk-stratification tools for emergency department patients with syncope: A systematic review and meta-analysis of direct evidence for SAEM GRACE
+
+Presented at the Society for Academic Emergency Medicine (SAEM) Annual Meeting, Phoenix, AZ, May 2024.
+
+**Supervising Editor:** Benton Robert Hunter
+
+## Abstract
+
+### Objectives
+
+Approximately 10% of patients with syncope have serious or life-threatening causes that may not be apparent during the initial emergency department (ED) assessment. Consequently, researchers have developed clinical decision rules (CDRs) to predict adverse outcomes and risk stratify ED syncope patients. This systematic review and meta-analysis (SRMA) aims to cohere and synthesize the best current evidence regarding the methodological quality and predictive accuracy of CDRs for developing an evidence-based ED syncope management guideline.
+
+### Methods
+
+We conducted a systematic literature search according to the patient–intervention–control–outcome question: In patients 16 years of age or older who present to the ED with syncope for whom no underlying serious/life-threatening condition was found during the index ED visit (population), are risk stratification tools (intervention), better than unstructured clinical judgment (i.e., usual care; comparison), for providing accurate prognosis and aiding disposition decision for outcomes within 30 days (outcome)? Two reviewers independently assessed articles for inclusion and methodological quality. We performed statistical analysis using Meta-DiSc. We used GRADEPro GDT software to determine the certainty of the evidence and create a summary of the findings (SoF) tables.
+
+### Results
+
+Of 2047 publications obtained through the search strategy, 31 comprising 13 CDRs met the inclusion criteria. There were 13 derivation studies (17,578 participants) and 24 validation studies (14,845 participants). Only three CDRs were validated in more than two studies. The San Francisco Syncope Rule (SFSR) was validated in 12 studies: positive likelihood ratio (LR+) 1.15–4.70 and negative likelihood ratio (LR−) 0.03–0.64. The Canadian Syncope Risk Score (CSRS) was validated in five studies: LR+ 1.15–2.58 and LR− 0.05–0.50. The Osservatorio Epidemiologico sulla Sincope nel Lazio (OESIL) risk score was validated in five studies: LR+ 1.16–3.32 and LR− 0.14–0.46.
+
+### Conclusions
+
+Most CDRs for ED adult syncope management have low-quality evidence for routine clinical practice use. Only three CDRs (SFSR, CSRS, OESIL) are validated by more than two studies, with significant overlap in operating characteristics.
+
+## INTRODUCTION
+
+Syncope accounts for about 1% of all emergency department (ED) visits.[1](#acem15041-bib-0001)-[5](#acem15041-bib-0005) While the etiology is often benign, approximately 10% of patients have serious or life-threatening causes that may not be apparent during the initial ED assessment.[6](#acem15041-bib-0006)-[12](#acem15041-bib-0012) Identifying ED syncope patients with serious or life-threatening causes and requiring further diagnostic evaluation and monitoring has been a significant challenge for emergency physicians. Frequently, expensive, unnecessary, and potentially harmful investigations are undertaken for fear of missing life-threatening or otherwise serious underlying causes, particularly cardiogenic causes. Such overtesting often leads to prolonged hospitalization[13](#acem15041-bib-0013)-[17](#acem15041-bib-0017) and excessive resource utilization.[18](#acem15041-bib-0018)
+
+Investigators have developed clinical decision rules (CDRs) to try and predict adverse outcomes and risk stratify ED syncope patients to minimize unnecessary resource utilization.[19](#acem15041-bib-0019) CDRs are tools designed to assist clinicians in making decisions at the bedside. They are derived from original research and incorporate important predictors of outcome from history, physical examination, and basic diagnostic tests.[20](#acem15041-bib-0020)
+
+The first-ever systematic review and meta-analysis (SRMA) to evaluate the methodological quality and prognostic accuracy of CDRs for ED patients with syncope reported limitations at outcome and study levels.[19](#acem15041-bib-0019) A key limitation of the SR at the outcome level was the diversity of clinical and methodological aspects across studies.[19](#acem15041-bib-0019) The SR study-level limitations included the absence of an appropriate syncope reference test or criterion standard and differing syncope definitions across studies.[19](#acem15041-bib-0019)
+
+In the context of the Society for Academic Emergency Medicine (SAEM)'s Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE) initiative,[21](#acem15041-bib-0021) because syncope is a relatively common ED presentation with life-threatening causes that may not be apparent in the ED, the current SR evaluates the direct evidence on the efficacy of CDRs to risk stratify ED syncope patients and predict adverse outcomes. Specifically, this SRMA aims to address the following question: in patients 16 years of age or older who present in the ED with syncope for whom no underlying serious or life-threatening condition is found during the index ED visit, are risk stratification tools better than unstructured clinical judgment for providing accurate prognosis and aiding disposition decision for outcomes within 30 days?
+
+## METHODS
+
+Reporting of this SR is consistent with recommendations from the Preferred Reporting Items for Systematic Reviews and Meta-Analyses as applicable to diagnostic accuracy reviews.[22](#acem15041-bib-0022), [23](#acem15041-bib-0023) We developed a protocol for the SR with input from methodologists with expertise in systematic reviews (A.W., R.S.) and a content expert (V.T.). We registered the protocol in PROSPERO, an international prospective registry of systematic reviews (registration ID: CRD42023428455).
+
+
+--- FUENTE WEB ---
+Título: Risk‐stratification tools for emergency department patients with syncope: A systematic review and meta‐analysis of direct evidence for SAEM GRACE
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11726151
+Score: 0.78874594
+
+Texto:
+# Risk‐stratification tools for emergency department patients with syncope: A systematic review and meta‐analysis of direct evidence for SAEM GRACE
+
+Abel Wakai, Richard Sinert, Shahriar Zehtabchi, Ian S. de Souza, Roshanak Benabbas, Robert Allen, Eric Dunne, Rebekah Richards, Amelie Ardilouze, Isidora Rovic
+
+Academic Emergency Medicine · 2024-11-04 · 32(1):72-86 · DOI: 10.1111/acem.15041 · PMID: 39496561 · PMCID: PMC11726151
+
+## Abstract
+
+### Objectives
+
+Approximately 10% of patients with syncope have serious or life‐threatening causes that may not be apparent during the initial emergency department (ED) assessment. Consequently, researchers have developed clinical decision rules (CDRs) to predict adverse outcomes and risk stratify ED syncope patients. This systematic review and meta‐analysis (SRMA) aims to cohere and synthesize the best current evidence regarding the methodological quality and predictive accuracy of CDRs for developing an evidence‐based ED syncope management guideline.
+
+### Methods
+
+We conducted a systematic literature search according to the patient–intervention–control–outcome question: In patients 16 years of age or older who present to the ED with syncope for whom no underlying serious/life‐threatening condition was found during the index ED visit (population), are risk stratification tools (intervention), better than unstructured clinical judgment (i.e., usual care; comparison), for providing accurate prognosis and aiding disposition decision for outcomes within 30 days (outcome)? Two reviewers independently assessed articles for inclusion and methodological quality. We performed statistical analysis using Meta‐DiSc. We used GRADEPro GDT software to determine the certainty of the evidence and create a summary of the findings (SoF) tables.
+
+### Results
+
+Of 2047 publications obtained through the search strategy, 31 comprising 13 CDRs met the inclusion criteria. There were 13 derivation studies (17,578 participants) and 24 validation studies (14,845 participants). Only three CDRs were validated in more than two studies. The San Francisco Syncope Rule (SFSR) was validated in 12 studies: positive likelihood ratio (LR+) 1.15–4.70 and negative likelihood ratio (LR−) 0.03–0.64. The Canadian Syncope Risk Score (CSRS) was validated in five studies: LR+ 1.15–2.58 and LR− 0.05–0.50. The Osservatorio Epidemiologico sulla Sincope nel Lazio (OESIL) risk score was validated in five studies: LR+ 1.16–3.32 and LR− 0.14–0.46.
+
+### Conclusions
+
+Most CDRs for ED adult syncope management have low‐quality evidence for routine clinical practice use. Only three CDRs (SFSR, CSRS, OESIL) are validated by more than two studies, with significant overlap in operating characteristics.
+
+## Keywords
+
+clinical decision rule, emergency department, syncope
+
+## INTRODUCTION
+
+Syncope accounts for about 1% of all emergency department (ED) visits. 1 , 2 , 3 , 4 , 5 While the etiology is often benign, approximately 10% of patients have serious or life‐threatening causes that may not be apparent during the initial ED assessment. 6 , 7 , 8 , 9 , 10 , 11 , 12 Identifying ED syncope patients with serious or life‐threatening causes and requiring further diagnostic evaluation and monitoring has been a significant challenge for emergency physicians. Frequently, expensive, unnecessary, and potentially harmful investigations are undertaken for fear of missing life‐threatening or otherwise serious underlying causes, particularly cardiogenic causes. Such overtesting often leads to prolonged hospitalization 13 , 14 , 15 , 16 , 17 and excessive resource utilization. 18
+
+Investigators have developed clinical decision rules (CDRs) to try and predict adverse outcomes and risk stratify ED syncope patients to minimize unnecessary resource utilization. 19 CDRs are tools designed to assist clinicians in making decisions at the bedside. They are derived from original research and incorporate important predictors of outcome from history, physical examination, and basic diagnostic tests. 20
+
+The first‐ever systematic review and meta‐analysis (SRMA) to evaluate the methodological quality and prognostic accuracy of CDRs for ED patients with syncope reported limitations at outcome and study levels. 19 A key limitation of the SR at the outcome level was the diversity of clinical and methodological aspects across studies. 19 The SR study‐level limitations included the absence of an appropriate syncope reference test or criterion standard and differing syncope definitions across studies. 19
+
+In the context of the Society for Academic Emergency Medicine (SAEM)'s Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE) initiative, 21 because syncope is a relatively common ED presentation with life‐threatening causes that may not be apparent in the ED, the current SR evaluates the direct evidence on the efficacy of CDRs to risk stratify ED syncope patients and predict adverse outcomes. Specifically, this SRMA aims to address the following question: in patients 16 years of age or older who present in the ED with syncope for whom no underlying serious or life‐threatening condition is found during the index ED visit, are risk stratification tools better than unstructured clinical judgment for providing accurate prognosis and aiding disposition decision for outcomes within 30 days?
+
+## METHODS
+
+Reporting of this SR is consistent with recommendations from the Preferred Reporting Items for Systematic Reviews and Meta‐Analyses as applicable to diagnostic accuracy reviews. 22 , 23 We developed a protocol for the SR with input from methodologists with expertise in systematic reviews (A.W., R.S.) and a content expert (V.T.). We registered the protocol in PROSPERO, an international prospective registry of systematic reviews (registration ID: CRD42023428455).
+
+### Population–intervention–comparator–outcome (PICO) question
+
+The proposed PICO question is as follows: In patients 16 years of age or older who present to the ED 
+
+--- FUENTE WEB ---
+Título: Canadian Syncope Risk Score: A Validated Risk Stratification Tool | AFP
+URL: https://www.aafp.org/afp/2021/0315/p375
+Score: 0.7435406
+
+Texto:
+## Clinical Question
+
+Which adults presenting to the emergency department with syncope should be admitted?
+
+## Evidence Summary
+
+Syncope accounts for almost 1% of all emergency department visits.[1](#afp20210315p375-b1) Although only approximately 10% of patients presenting with syncope have a serious underlying cardiac condition, nearly one-third are admitted to the hospital.[1](#afp20210315p375-b1) Several clinical prediction rules have been developed to help physicians identify patients with syncope who are at higher risk of adverse outcomes and those for whom discharge without hospitalization may be reasonable.
+
+The San Francisco Syncope Rule was originally derived from a cohort of 684 patients and consists of five risk factors: abnormal findings on an electrocardiogram, hematocrit less than 30%, history of congestive heart failure, reported shortness of breath, and systolic blood pressure less than 90 mm Hg. If any of these risk factors are present, the patient is considered at high risk of a serious outcome. A meta-analysis of 12 validation studies with 5,316 patients found that for predicting serious outcomes in those classified as high risk, the San Francisco Syncope Rule has a sensitivity of 87% (95% CI, 79% to 93%), specificity of 52% (95% CI, 43% to 62%), positive likelihood ratio of 1.8 (95% CI, 1.7 to 1.9), and negative likelihood ratio of 0.25 (95% CI, 0.20 to 0.31).2
+
+The ROSE (risk stratification of syncope in the emergency department) rule was derived from a cohort of 529 patients and prospectively validated in a cohort of 550 patients. It consists of six risk factors: brain natriuretic peptide of 300 pg per mL (300 ng per L) or greater, hemoglobin level of 9 g per dL (90 g per L) or less, bradycardia, chest pain, abnormal electrocardiogram finding (bradycardia of 50 beats per minute or less or Q wave present in a lead other than lead III), oxygen saturation of 94% or less, and the presence of fecal occult blood. Admission is recommended if any of these risk factors are present. The ROSE rule has a sensitivity of 87% (95% CI, 73% to 96%), specificity of 66% (95% CI, 61% to 70%), positive likelihood ratio of 2.5 (95% CI, 2.1 to 3.0), and a negative likelihood ratio of 0.20 (95% CI, 0.09 to 0.45).3
+
+The Canadian Syncope Risk Score *([Table 1](#afp20210315p375-t1)*[4](#afp20210315p375-b4),[5](#afp20210315p375-b5)*)* was initially derived from a prospective multi-center study involving six large Canadian academic emergency departments and 4,030 adult patients.[4](#afp20210315p375-b4) Patients were excluded if they had immediate postsyncopal complications (prolonged loss of consciousness, altered mental status, seizure, or major trauma), a language barrier affecting the ability to obtain a detailed history, or a serious outcome identified during the initial emergency department visit. Patients were followed for 30 days to assess for serious outcomes. The Canadian Syncope Risk Score includes patient history, electrocardiogram findings, clinical impression, and troponin testing. The probability of a serious outcome was estimated at less than 1% in the low-risk and very low-risk groups and more than 12% in the high-risk and very high-risk groups.4
+
+### TABLE 1. Canadian Syncope Risk Score for Estimating Risk of Serious Outcomes Within 30 Days
+
+![](https://dgnvxbcc3-res.cloudinary.com/image/upload/v1773019906/Journals/Automation/AFP/2021/0315/p375-t1-gif.gif)
+
+| **Category** |  | **Points** |
+|---|---|---|
+| **Clinical evaluation** |  |  |
+| Predisposition to vasovagal symptoms |  | −1 |
+| History of heart disease |  | 1 |
+| Any systolic blood pressure measurements &lt; 90 mm Hg or &gt; 180 mm Hg |  | 2 |
+| **Investigations** |  |  |
+| Elevated troponin level (&gt; 99th percentile of the normal population) |  | 2 |
+| Abnormal QRS axis (&lt; −30 degrees or &gt; 100 degrees) |  | 1 |
+| QRS duration &gt; 130 ms |  | 1 |
+| Corrected QT interval &gt; 480 ms |  | 2 |
+| **Diagnosis in emergency department** |  |  |
+| Vasovagal syncope |  | −2 |
+| Cardiac syncope |  | 2 |
+| **Total:** |  |  |
+| **Risk level** | **Total score** | **Serious outcomes[5](#afp20210315p375-b5)** |
+| Very low | ≤ −2 | 0.2% |
+| Low | −1 to 0 | 0.7% |
+| Medium | 1 to 3 | 8% |
+| High | 4 to 5 | 19% |
+| Very high | 6 | 51% |
+
+**Note:** Serious outcomes include death, cardiac arrhythmia, structural heart disease, other cardiac event, pulmonary embolism, and gastrointestinal bleeding or other hemorrhage.
+
+*Adapted with permission from Thiruganasambandamoorthy V, Kwong K, Wells GA, et al. Development of the Canadian Syncope Risk Score to predict serious adverse events after emergency department assessment of syncope*. CMAJ. *2016;188(12):e296, with additional information from reference [5](#afp20210315p375-b5)*.
+
+The Canadian Syncope Risk Score was externally validated in a prospective cohort of 3,819 adults at nine Canadian emergency departments from 2014 to 2018. The area under the curve for the model was 0.91 (95% CI, 0.88 to 0.93), indicating high predictive ability.[5](#afp20210315p375-b5) The prevalence of serious outcomes within 30 days was 3.6% (95% CI, 3.1% to 4.3%). Only 0.2% of patients at very low risk and 0.7% of patients at low risk had a serious outcome, compared with 51% of patients at very high risk. No patients in the low-risk or very low-risk groups died or experienced a ventricular arrhythmia, and fewer than 1% experienced a serious adverse outcome, suggesting that patients in these risk groups can be safely discharged from the emergency department without inpatient admission.5
+
+## Applying the Evidence
+
+A 32-year-old adult presents to the emergency department after passing out while doing yardwork. The episode lasted roughly 30 seconds and was witnessed by the patient's spouse. No seizure activity or postictal symptoms are reported. The patient has no significant medical history, although the patient reported passing out once before after standing in formation too long during military service.
+
+Wh
+
+--- FUENTE WEB ---
+Título: Syncope: Risk Stratification And Clinical Decision Making
+URL: https://scghed.com/wp-content/uploads/2014/10/Syncope-risk-stratification-EBM.pdf
+Score: 0.7397986
+
+Texto:
+# Syncope: Risk Stratification And Clinical Decision Making
+
+##### Abstract
+
+Syncope is a common occurrence in the emergency department, accounting for approximately 1% to 3% of presentations. Syn- DO tone followed by spontaneous and complete recovery. The spectrum of etiologies ranges from benign to life threatening, and a structured approach to evaluating these patients is key to provid- ing care that is thorough, yet cost-effective. This issue reviews the most relevant evidence for managing and risk stratifying the syncope patient, beginning with a focused history, physical examination, electrocardiogram, and tailored diagnostic testing. HFRPSDU- mance in various scenarios, including how age and associated comorbidities may predict short-term and long-term adverse events. An algorithm for structured, evidence-based care of the syncope patient is included to ensure that patients requiring hospitalization are managed appropriately and those with benign causes are discharged safely.
+
+### April 2014
+
+##### Volume 16, Number 4
+
+**Authors** **Suzanne Y. G. Peeters, MD** Emergency Medicine Residency Director, Haga Teaching Hospital, The Hague, The Netherlands **Amber E. Hoek, MD** Attending Emergency Physician, Erasmus Medical Centre, Department of Emergency Medicine, Rotterdam, The Netherlands **Susan M. Mollink, MD** Emergency Medicine Resident, Haga Teaching Hospital, The Hague, The Netherlands
+
+**J. Stephen Huff, MD** Professor of Emergency Medicine and Neurology, University of Virginia, Charlottesville, VA **Peer Reviewers** **Andy Jagoda, MD, FACEP** Professor and Chair, Department of Emergency Medicine, Icahn School of Medicine at Mount Sinai, Medical Director, Mount Sinai Hospital, New York, NY **Scott Silvers, MD, FACEP** Chair, Department of Emergency Medicine, Mayo Clinic, Jacksonville, FL *!"#$" &$ '()#**#*) &+#, -.&#/#&01 ,(( 2!+0,#.#-* 345 6*7$"8-&#$*9*
+*$* &+( '-.: ;-)(<*
+
+|Editor-In-Chief|Nicholas Genes, MD, PhD|Keith A. Marill, MD|Center; Senior Faculty, Family|Joseph D. Toscano, MD|
+|---|---|---|---|---|
+|Andy Jagoda, MD, FACEP|Assistant Professor, Department of|Research Faculty, Depatment of|Medicine and Community Health,|Chairman, Department of Emergency|
+|Professor and Chair, Department of|Emergency Medicine, Icahn School|Emergency Medicine, University of|Icahn School of Medicine at Mount|Medicine, San Ramon Regional|
+|Emergency Medicine, Icahn School|of Medicine at Mount Sinai, New|Pittsburgh Medical Center, Pittsburgh,|Sinai, New York, NY|Medical Center, San Ramon, CA|
+|of Medicine at Mount Sinai, Medical|York, NY|PA|||
+|Director, Mount Sinai Hospital, New|Michael A. Gibbs, MD, FACEP|Charles V. Pollack, Jr., MA, MD,|Scott Silvers, MD, FACEP|Research Editor|
+|York, NY|Professor and Chair, Department|FACEP|Chair, Department of Emergency|Michael Guthrie, MD|
+||of Emergency Medicine, Carolinas|Professor and Chair, Department of|Medicine, Mayo Clinic, Jacksonville, FL|Emergency Medicine Residency,|
+|Associate Editor-In-Chief|Medical Center, University of North|Emergency Medicine, Pennsylvania||Icahn School of Medicine at Mount|
+|Kaushal Shah, MD, FACEP|Carolina School of Medicine, Chapel|Hospital, Perelman School of|Corey M. Slovis, MD, FACP, FACEP|Sinai, New York, NY|
+|Associate Professor, Department of|Hill, NC|Medicine, University of Pennsylvania,|Professor and Chair, Department of Emergency Medicine, Vanderbilt|International Editors|
+|Emergency Medicine, Icahn School|Steven A. Godwin, MD, FACEP|Philadelphia, PA|University Medical Center; Medical||
+|of Medicine at Mount Sinai, New|Professor and Chair, Department|Michael S. Radeos, MD, MPH||Peter Cameron, MD|
+|York, NY|of Emergency Medicine, Assistant|Assistant Professor of Emergency|Director, Nashville Fire Department and|Academic Director, The Alfred|
+||Dean, Simulation Education,|Medicine, Weill Medical College|International Airport, Nashville, TN|Emergency and Trauma Centre,|
+|Editorial Board|University of Florida COM-|of Cornell University, New York;|Stephen H. Thomas, MD, MPH|Monash University, Melbourne, Australia|
+|William J. Brady, MD Professor of Emergency Medicine|Jacksonville, Jacksonville, FL|Research Director, Department of|George Kaiser Family Foundation||
+|and Medicine, Chair, Medical|Gregory L. Henry, MD, FACEP|Emergency Medicine, New York|Professor & Chair, Department of|Giorgio Carbone, MD|
+|Emergency Response Committee,|Clinical Professor, Department of|Hospital Queens, Flushing, NY|Emergency Medicine, University of|Chief, Department of Emergency|
+|Medical Director, Emergency|Emergency Medicine, University|Ali S. Raja, MD, MBA, MPH|Oklahoma School of Community|Medicine Ospedale Gradenigo,|
+|Management, University of Virginia|of Michigan Medical School; CEO,|Director of Network Operations and|Medicine, Tulsa, OK|Torino, Italy|
+|Medical Center, Charlottesville, VA|Medical Practice Risk Assessment,|Business Development, Department|Ron M. Walls, MD|Amin Antoine Kazzi, MD, FAAEM|
+||Inc., Ann Arbor, MI|of Emergency Medicine, Brigham|Professor and Chair, Department of|Associate Professor and Vice Chair,|
+|Mark Clark, MD|John M. Howell, MD, FACEP|and Women’s Hospital; Assistant|Emergency Medicine, Brigham and|Department of Emergency Medicine,|
+|Assistant Professor of Emergency|Clinical Professor of Emergency|Professor, Harvard Medical School,|Women’s Hospital, Harvard Medical|University of California, Irvine;|
+|Medicine, Program Director,|Medicine, George Washington|Boston, MA|School, Boston, MA|American University, Beirut, Lebanon|
+|Emergency Medicine Residency, Mount Sinai Saint Luke's, Mount|University, Washington, DC; Director|Robert L. Rogers, MD, FACEP,|Scott D. Weingart, MD, FCCM|Hugo Peralta, MD|
+|Sinai Roosevelt, New York, NY;|of Academic Affairs, Best Practices,|FAAEM, FACP|Associate Professor of Emergency|Chair of Emergency Services,|
+|Assistant Professor of Emergency|Inc, Inova Fairfax Hospital, Falls|Assistant Professor of Emergency|Medicine, Director, Division of|Hospital Italiano, Buenos Aires,|
+
+--- FUENTE WEB ---
+Título: Risk Stratification of Older Adults Who Present to the Emergency ...
+URL: http://dickyricky.com/Medicine/Papers/2020_02_01%20Ann%20Emerg%20Med%20Risk%20Stratification%20of%20Older%20Adults%20Who%20Present%20to%20the%20Emergency%20Department%20With%20Syncope%20-%20The%20FAINT%20Score.pdf
+Score: 0.68920106
+
+Texto:
+Risk Stratiﬁcation of Older Adults Who Present to the Emergency Department With Syncope: The FAINT Score Marc A. Probst, MD, MS*; Thomas Gibson, BS; Robert E. Weiss, PhD; Annick N. Yagapen, MPH, CCRP; Susan E. Malveau, MSBE; David H. Adler, MD, MPH; Aveh Bastani, MD; Christopher W. Baugh, MD, MBA; Jeffrey M. Caterino, MD, MPH; Carol L. Clark, MD, MBA; Deborah B. Diercks, MD, MSc; Judd E. Hollander, MD; Bret A. Nicks, MD, MHA; Daniel K. Nishijima, MD, MAS; Manish N. Shah, MD, MPH; Kirk A. Stifﬂer, MD; Alan B. Storrow, MD; Scott T. Wilber, MD; Benjamin C. Sun, MD, MPP *Corresponding Author. E-mail: mprobst@gmail.com, Twitter: @ProbstMD.
+Study objective: Older adults with syncope are commonly treated in the emergency department (ED). We seek to derive a novel risk-stratiﬁcation tool to predict 30-day serious cardiac outcomes.
+Methods: We performed a prospective, observational study of older adults (60 years) with unexplained syncope or near syncope who presented to 11 EDs in the United States. Patients with a serious diagnosis identiﬁed in the ED were excluded.
+We collected clinical and laboratory data on all patients. Our primary outcome was 30-day all-cause mortality or serious cardiac outcome.
+Results: We enrolled 3,177 older adults with unexplained syncope or near syncope between April 2013 and September 2016.
+Mean age was 73 years (SD 9.0 years). The incidence of the primary outcome was 5.7% (95% conﬁdence interval [CI] 4.9% to 6.5%). Using Bayesian logistic regression, we derived the FAINT score: history of heart failure, history of cardiac arrhythmia, initial abnormal ECG result, elevated pro B-type natriuretic peptide, and elevated high-sensitivity troponin T. A FAINT score of 0 versus greater than or equal to 1 had sensitivity of 96.7% (95% CI 92.9% to 98.8%) and speciﬁcity 22.2% (95% CI 20.7% to 23.8%), respectively. The FAINT score tended to be more accurate than unstructured physician judgment: area under the curve 0.704 (95% CI 0.669 to 0.739) versus 0.630 (95% CI 0.589 to 0.670).
+Conclusion: Among older adults with syncope or near syncope of potential cardiac cause, a FAINT score of zero had a reasonably high sensitivity for excluding death and serious cardiac outcomes at 30 days. If externally validated, this tool could improve resource use for this common condition. [Ann Emerg Med. 2020;75:147-158.] Please see page 148 for the Editor’s Capsule Summary of this article.
+Readers: click on the link to go directly to a survey in which you can provide feedback to Annals on this particular article.
+A podcast for this article is available at www.annemergmed.com.
+0196-0644/$-see front matter Copyright © 2019 by the American College of Emergency Physicians.
+https://doi.org/10.1016/j.annemergmed.2019.08.429 SEE EDITORIAL, P. 159.
+INTRODUCTION Background Emergency department (ED) visits for syncope (transient loss of consciousness) in the United States are common1 and increasing yearly,2 resulting in greater than $2.4 billion in annual hospital costs.3 Because of the wide range of potential serious causes, particularly in older adults, the clinical management and disposition of these patients is often challenging.4 Importance The quest for an accurate risk-stratiﬁcation tool has been the holy grail of syncope research for the last 2 decades.5-14 Despite these efforts, signiﬁcant uncertainty remains in regard to which patients with syncope can be safely discharged from the ED.7,15,16 None of the published risk-stratiﬁcation rules have gained widespread adoption, largely because of small sample sizes, failure of external validation, or lack of face validity.7,17-22 Moreover, these tools have not been compared with unstructured physician judgment,16 a necessary comparison before investment in implementation efforts.23 Volume 75, no. 2 : February 2020 Annals of Emergency Medicine 147 GERIATRICS/ORIGINAL RESEARCH Editor’s Capsule Summary What is already known on this topic Syncope is a common reason for emergency department visits. Identifying who can be safely discharged remains a challenge, particularly with older patients.
+What question this study addressed Among older patients with syncope or near syncope, what characteristics identify patients at high risk for 30-day mortality or serious cardiac outcome?
+What this study adds to our knowledge In a sample of 3,177 patients aged 60 years and older, history of heart failure, abnormal ECG result, history of arrhythmia, elevated B-type natriuretic peptide level, and elevated troponin level deﬁned the FAINT score, with a sensitivity of 96.7% (95% conﬁdence interval 92.9% to 98.8%) and speciﬁcity of 22.2% (95% conﬁdence interval 20.7% to 23.8%) for predicting death or serious cardiac outcome at 30 days.
+How this is relevant to clinical practice External validation and comparison with clinician gestalt and other prediction tools are needed to determine the value of this tool as well as the value of routine biomarker testing for older adults with syncope.
+Approximately 30% of patients presenting to the ED with syncope are hospitalized1,2; for older adults (60 years), it is greater than 50%.24 If a serious diagnosis is found in the ED, these patients may be hospitalized for speciﬁc therapeutic reasons (eg, pacemaker insertion, blood transfusion). However, many older adults with syncope, despite having an unremarkable ED evaluation result, are still admitted to inpatient or observation units solely for observation or further testing.2,25,26 These diagnostic admissions are costly3 and may be of little to no clinical beneﬁt.27-30 An accurate, easy-to-use, syncope risk-stratiﬁcation tool focused on older adults could help decrease low-yield hospitalizations and diagnostic testing while maintaining patient safety.
+Goals of This Investigation Using a large sample size and Bayesian methodology, we sought to derive a novel clinical risk-stratiﬁcation tool to predict 30-day all-cause mortality and serious cardiac outcomes in older adults with unexplained
+
+--- FUENTE WEB ---
+Título: Syncope in the ED: Distinguishing the Life-Threatening From the Benign
+URL: https://www.ebmedicine.net/topics/cardiovascular/syncope
+Score: 0.68773484
+
+Texto:
+|  |
+|---|
+|  |
+
+Syncope is the transient loss of consciousness and postural tone, with spontaneous recovery. It accounts for approximately 1% of all emergency department visits and $5.6 billion in healthcare costs annually. In a very small subset of patients, syncope may be a warning sign for serious outcomes or death, but identifying these patients is challenging, as the emergency clinician must distinguish between life-threatening causes and the more common, benign etiologies. Low-yield and expensive testing is often performed, even for benign presentations. Much research on syncope is observational, and clinical decision rules frequently perform poorly in validation studies. This issue reviews the clinical and diagnostic findings that are useful for safely and efficiently identifying patients presenting to the emergency department with syncope.
+
+[Subscribe](https://www.ebmedicine.net/subscribe) to access the complete flowchart to guide your clinical decision making.
+
+[Subscribe](https://www.ebmedicine.net/subscribe) for full access to all Tables and Figures.
+
+Following are the most informative references cited in this paper, as determined by the authors.
+
+5\. * Brignole M, Moya A, de Lange FJ, et al. 2018 ESC guidelines for the diagnosis and management of syncope. *Eur Heart J*. 2018;39(21):1883-1948. **(Guidelines) [DOI:10.1093/eurheartj/ehy037](https://doi.org/10.1093/eurheartj/ehy037)**
+
+22\. * D’Ascenzo F, Biondi-Zoccai G, Reed MJ, et al. Incidence, etiology and predictors of adverse outcomes in 43,315 patients presenting to the emergency department with syncope: an international meta-analysis. *Int J Cardiol*. 2013;167(1):57-62. **(Meta-analysis; 43,315 patients) [DOI: 10.1016/j.ijcard.2011.11.083](https://doi.org/10.1016/j.ijcard.2011.11.083)**
+
+49\. * Shen W-K, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope. *J Am Coll Cardiol.* 2017;70(5):e39-e110. **(Guidelines) [DOI: 10.1161/CIR.0000000000000499](https://doi.org/10.1161/CIR.0000000000000499)**
+
+97\. * Thiruganasambandamoorthy V, Sivilotti MLA, Le Sage N, et al. Multicenter emergency department validation of the Canadian Syncope Risk Score. *JAMA Internal Medicine*. 2020;180(5):737. **(Prospective multicenter cohort study; 3819 patients) [DOI: 10.1001/jamainternmed.2020.0288](https://doi.org/10.1001/jamainternmed.2020.0288)**
+
+98\. * Probst MA, Gibson T, Weiss RE, et al. Risk stratification of older adults who present to the emergency department with syncope: the FAINT Score. *Ann Emerg Med*. 2020;75(2):147-158. **(Prospective observational; 3177 patients) [DOI: 10.1016/j.annemergmed.2019.08.429](https://doi.org/10.1016/j.annemergmed.2019.08.429)**
+
+[Subscribe](https://www.ebmedicine.net/subscribe) to get the full list of 117 references and see how the authors distilled all of the evidence into a concise, clinically relevant, practical resource.
+
+**Keywords:** syncope, TLOC, electrocardiogram, ECG, vasovagal, hypotension, orthostatic, cardiac, seizure, dysrhythmia, palpitation, heart failure, Brugada, CSRS, Canadian syncope risk score, EGSYS
+
+James Morris, MD, MPH, FACEP
+
+Deborah Diercks, MD, MS, FACEP, FACC; Marc A. Probst, MD, MS, FACEP
+
+June 1, 2021
+
+--- FUENTE WEB ---
+Título: Syncope Evaluation in the Emergency Department Study (SEEDS) | Circulation
+URL: https://www.ahajournals.org/doi/10.1161/01.cir.0000149236.92822.07
+Score: 0.6845804
+
+Texto:
+# Syncope Evaluation in the Emergency Department Study (SEEDS): A Multidisciplinary Approach to Syncope Management
+
+## Abstract
+
+**The primary aim and central hypothesis of the study are that a designated syncope unit in the emergency department improves diagnostic yield and reduces hospital admission for patients with syncope who are at intermediate risk for an adverse cardiovascular outcome.**
+
+*Background—*
+
+**In this prospective, randomized, single-center study, patients were randomly allocated to 2 treatment arms: syncope unit evaluation and standard care. The 2 groups were compared with χ**
+
+*Methods and Results—*
+
+2test for independence of categorical variables. Wilcoxon rank sum test was used for continuous variables. Survival was estimated with the Kaplan-Meier method. One hundred three consecutive patients (53 women; mean age 64±17 years) entered the study. Fifty-one patients were randomized to the syncope unit. For the syncope unit and standard care patients, the presumptive diagnosis was established in 34 (67%) and 5 (10%) patients (
+
+*P*&lt;0.001), respectively, hospital admission was required for 22 (43%) and 51 (98%) patients (
+
+*P*&lt;0.001), and total patient-hospital days were reduced from 140 to 64. Actuarial survival was 97% and 90% (
+
+*P*=0.30), and survival free from recurrent syncope was 88% and 89% (
+
+*P*=0.72) at 2 years for the syncope unit and standard care groups, respectively.
+
+**The novel syncope unit designed for this study significantly improved diagnostic yield in the emergency department and reduced hospital admission and total length of hospital stay without affecting recurrent syncope and all-cause mortality among intermediate-risk patients. Observations from the present study provide benchmark data for improving patient care and effectively utilizing healthcare resources.**
+
+*Conclusions—*
+
+[; the cumulative incidence is approximately 3% to 6% over 10 years. In selected patient populations, the lifetime prevalence of syncope could reach almost 50%.](#core-collateral-R1-157787)
+
+1
+
+[In the United States, 1 to 2 million patients are evaluated for syncope annually, 3% to 5% of emergency department visits are for syncope evaluation, and 1% to 6% of urgent hospital admissions are for syncope.](#core-collateral-R2-157787)
+
+2,3
+
+3–7
+
+> See p[3621](https://doi.org/10.1161/01.CIR.0000151358.06578.57)
+
+[These facts have led to the development of several diagnostic and triaging pathways](#core-collateral-R5-157787)
+
+5,8–13
+
+[and clinical guidelines.](#core-collateral-R12-157787)
+
+12–16
+
+[Despite these efforts, extensive broad-based evaluations are performed and hospital admissions are frequent for patients presenting to an emergency department for syncope evaluation.](#core-collateral-R2-157787)
+
+2,17–19
+
+4,11,12,14,16,19–23
+
+[the general recommendations for admission after a syncopal event in patients without an established cause of syncope (diagnosis) were based primarily on prognostic predictors of mortality and morbidity at 6 to 12 months after the index event.](#core-collateral-R19-157787)
+
+19
+
+[The rationale for admitting patients with syncope is that the physician’s assessment has indicated a cardiac cause is likely and that in-hospital evaluation would positively affect outcome. Although a noncardiac cause of syncope is not uncommon in patients with a history of heart disease,](#core-collateral-R17-157787)
+
+17,22,24–27
+
+[difficulty establishing the cause of syncope in the emergency department and concern about arrhythmias have led to a “liberal” policy toward hospital admission for syncope evaluation.](#core-collateral-R17-157787)
+
+17,22,28
+
+[It is not known whether such a policy positively affects patient outcome.](#core-collateral-R19-157787)
+
+19
+
+## Methods
+
+### Definitions
+
+#### *Syncope*
+
+#### *Risk Stratification*
+
+[and from the position papers of the American College of Physicians](#core-collateral-R4-157787)
+
+4,20–22
+
+[and subsequently updated from the policy statements of the American College of Emergency Physicians.](#core-collateral-R17-157787)
+
+17,18
+
+19
+
+[Table 1](#TBL1157787), depending on their symptoms, signs, and laboratory results and the clinical judgment of the emergency department physician. High-risk patients met the general guidelines
+
+[for recommendation of hospital admission (level B recommendation: moderate clinical certainty with class II strength of clinical evidence). Intermediate-risk patients met the general guidelines for “consideration” of hospital admission (level C recommendation: preliminary, inconclusive, or conflicting evidence, or, in the absence of any published data, based on panel consensus). Low-risk patients met the general guidelines that hospital admission is not required.](#core-collateral-R19-157787)
+
+19
+
+| High-Risk Group | Intermediate-Risk Group | Low-Risk Group |
+|---|---|---|
+| Chest pain compatible with acute coronary syndrome | Age ≥50 y | Age &lt;50 y |
+| Signs of congestive heart failure | With previous history of: | With no previous history of: |
+| Moderate/severe valvular disease | Coronary artery disease | Cardiovascular disease |
+| History of ventricular arrhythmias | Myocardial infarction | Symptoms consistent with reflex-mediated or vasovagal syncope |
+| ECG/cardiac monitor findings of ischemia | Congestive heart failure | Normal cardiovascular examination |
+| Prolonged QTc (&gt;500 ms) | Cardiomyopathy without active symptoms or signs on cardiac medications | Normal ECG findings |
+| Trifascicular block or pauses between 2 and 3 seconds | Bundle-branch block or Q wave without acute changes on ECG |  |
+| Persistent sinus bradycardia between 40 and 60 bpm | Family history of premature (&lt;50 y), unexplained sudden death |  |
+| Atrial fibrillation and nonsustained ventricular tachycardia without symptoms | Symptoms not consistent with a reflex-mediated or vasovagal cause |  |
+| Cardiac devices (pacemaker or defibrillator) with dysfunction | Cardiac devices without evidence of dysfunction |  |
+|
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
