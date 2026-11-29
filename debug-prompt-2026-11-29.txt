@@ -1,0 +1,528 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: undifferentiated shock in emergency medicine
+
+PAPERS RECUPERADOS DE PUBMED:
+No se recuperaron resultados relevantes de PubMed.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11270766
+Score: 0.6709318
+
+Texto:
+# The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion
+
+Ahmed Hasanin, Filippo Sanfilippo, Martin W Dünser, Hassan M Ahmed, Laurent Zieleskiewicz, Sheila Nainan Myatra, Maha Mostafa
+
+International Journal of Emergency Medicine · 2024-07-25 · 17:96 · DOI: 10.1186/s12245-024-00660-y · PMID: 39054461 · PMCID: PMC11270766
+
+## Abstract
+
+Acute circulatory shock is a life-threatening emergency requiring an efficient and timely management plan, which varies according to shock etiology and pathophysiology. Specific guidelines have been developed for each type of shock; however, there is a need for a clear timeline to promptly implement initial life-saving interventions during the early phase of shock recognition and management. A simple, easily memorable bundle of interventions could facilitate standardized management with clear targets and specified timeline. The authors propose the “MINUTES” acronym which summarizes essential interventions which should be performed within the first 30 min following shock recognition. All the interventions in the MINUTES bundle are suitable for any patient with undifferentiated shock. In addition to the acronym, we suggest a timeline for each step, balancing the feasibility and urgency of each intervention. The MINUTES acronym includes seven sequential steps which should be performed in the first 30 min following shock recognition: Maintain “ABCs”, INfuse vasopressors and/or fluids (to support hemodynamic/perfusion) and INvestigate with simple blood tests, Ultrasound to detect the type of shock, Treat the underlying Etiology, and Stabilize organ perfusion.
+
+## Keywords
+
+Shock, Ultrasound, Vasopressors, Fluids, Norepinephrine, Hypotension, Congestion
+
+## Background
+
+Acute circulatory shock is a life-threatening and highly time-sensitive emergency [1]. For its acute nature, circulatory shock is usually managed by frontline physicians, who are, sometimes, of limited knowledge and experience. Moreover, they may work in limited resource settings. Hence, having a clear, timely, easily memorizable approach may facilitate their performance and finally improve patient’s management.
+
+According to the type of shock, clinical guidelines have been developed and are regularly updated to optimize patient’s management. Once the specific diagnosis of shock has been made, evidence-based management for each type (e.g., septic, hemorrhagic, cardiogenic shock) is well established by international guidelines [2–6]. However, it is critical to minimize the time between shock recognition and initiation of shock- or disease-specific therapies. Currently, specific recommendations for the management of shock due to any etiology in the initial few minutes are lacking.
+
+All physicians, especially junior staff, may benefit from a common pathway to manage patients with undifferentiated shock during the first minutes. Such a common pathway should be applicable to all patients, independently of what type of shock is subsequently diagnosed. In case of rapid clinical deterioration, it is widely accepted that provision of basic and advanced life support must be the first priority [7]. However, it is unclear how these first steps should be implemented, specifically regarding their timing and order.
+
+The aim of this review is to propose a simplified bundle for the initial management of patients with undifferentiated shock. Based on pathophysiological knowledge and scientific evidence, the expert panel suggests an acronym that could help acute care physicians in this task by applying a bundle of sequential interventions. The acronym “MINUTES” was intentionally selected to summarize not only the most important and initial actions but also to focus on the importance of a timely and sequential approach for the main supportive and diagnostic steps. We believe that under most circumstances, the bundle can be accomplished within the first 30 min after shock recognition.
+
+## Do the current guidelines cover the early phase of shock adequately?
+
+Despite the presence of dedicated guidelines for several types of shock, most of these represent recommendations in separate statements without specific order of interventions nor a timeframe for achieving each management step [2–6]. For instance, the Surviving Sepsis Campaign considers several interventions according to different sections (hemodynamic, infection, initial resuscitation, etc.), but a timely approach is not present for all interventions. Moreover, actions should be undertaken to stabilize the patient and decrease mortality and morbidity before the cause of shock is recognized.
+
+Indeed, several guidelines focus on the management of the cause of shock. A summary of the existing guidelines for different types of circulatory shock and the recommendations of its initial management is shown in Table 1. Considering the identified potential gap in clinically-oriented guidelines for the initial management of undifferentiated shock, the expert panel thinks that more attention is required towards common major supportive steps. We think that the proposed first management steps should be implemented independently from the cause of shock and before diagnosis is made, in order to reduce the period of “under-perfusion” and organ damage. Notably, the expert panel also suggests a timeframe for the accomplishment of each phase.
+
+**Table 1** · Guidelines for different types of circulatory shock and recommendations to be implemented within the first 30 min
+
+|  | Latest guidelines | Recommendations to be implemented within the first 30–60 min |
+|---|---|---|
+| Septic shock | Surviving sepsis campaign 2021 [2] | Measure lactate levels. Obtain blood cultures before administering antibiotics. Administer broad-spectrum antibiotics. Begin to rapidly administer 30 ml/kg crystalloid for hypotension or lactate ≥ 4 mmol/L. |
+| Cardiogenic shock | American Heart Association 2022 [3] | No specific timeline recommendations |
+| Hypo
+
+--- FUENTE WEB ---
+Título: SHoC-ED – The Bottom Line
+URL: https://www.thebottomline.org.uk/summaries/em/shoc-ed
+Score: 0.62337685
+
+Texto:
+# SHoC-ED
+
+![](http://www.thebottomline.org.uk/wp-content/uploads/2018/06/Open-Lung-Approach-for-ARDS-3-2.png)
+
+# Does Point-of-Care Ultrasonography Improve Clinical Outcomes in Emergency Department Patients With Undifferentiated Hypotension? An International Randomized Controlled Trial From the SHoC-ED Investigators
+
+Atkinson RP. Ann Em Med (Ahead of print). DOI: https://doi.org/10.1016/j.annemergmed.2018.04.002
+
+### Clinical Question
+
+- In selected non-trauma patients presenting to the Emergency Department (ED) with undifferentiated hypotension, does a standardised point-of-care ultrasound protocol, compared with usual care, improve 30 day or hospital survival?
+
+### Background
+
+- Patients with undifferentiated shock are a diagnostic challenge in the emergency department, with an increased mortality
+- Point-of-care ultrasound (POCUS) is currently being used to diagnose numerous pathologies in the emergency department
+- Single centre studies and case series incorporating POCUS into the management of shock have shown an improvement in both diagnostic accuracy and mortality, with ultrasound directing changes in management in up to 50% of patients (such as [this trial by Volpicelli](https://www.ncbi.nlm.nih.gov/pubmed/23584471))
+- There have been no multicentre prospective randomised control trials of POCUS in shock in the emergency department
+
+### Design
+
+- Multicentre randomised control trial
+- Non-blinded
+- All centres had accredited EM physicians and active POCUS programmes
+- Scans performed either by physicians who had demonstrated training and competence in POCUS, or by residents supervised by those physicians
+- Competencies required for scanning agreed by investigators before initiation of study
+- Physicians from North America visited the South African sites to ensure comparable competency standards and vice versa
+- Patient selection was a convenience sample of eligible patients when appropriately trained staff were available in ED
+- Randomised convenience-sampling blocks performed by site, using computer-generated randomisation into 100 sealed envelopes- 50 POCUS, 50 control
+- Sealed envelopes ensured allocation concealment
+- Randomisation secured by having pre-randomised sequentially numbered envelopes, matched for size and weight
+- To provide 80% power to detect a 10% difference in primary outcome at alpha= 0.05, sample size of 400 required
+  
+  - assuming baseline mortality of 30% in group
+
+### Setting
+
+- 6 Centres
+  
+  - 3 in North America (all tertiary referral/treatment centres)
+  - 3 in South Africa (1 tertiary centre, one large regional hospital, one large district hospital)
+- September 2012-December 2016
+
+### Population
+
+- Inclusion:
+  
+  - Age 19 or over
+  - Sustained systolic BP &lt;100mmHg OR
+  - Shock index (systolic BP/HR) of &gt;1.0 (with systolic BP &lt;120)
+- Exclusion:
+  
+  - Pregnancy
+  - Necessity of CPR before screening or enrolment
+  - History of significant trauma in last 24 hours
+  - 12 lead ECG diagnostic of myocardial infarction
+  - Clear evident mechanism for shock identifiable by clinician
+  - Previously known diagnosis from another hospital
+  - Vagal episode
+  - Non-pathological low blood pressure
+- 347 patients assessed, 273 patients enrolled (138 POCUS, 135 Control)
+  
+  - terminated at interim analysis due to slow recruitment and futility
+- 3 patients lost to follow up
+- Similar baseline characteristics, with a slight male preponderance in the POCUS group (73% vs 65%)
+- There were significant differences in final diagnoses in the North American and South African cohorts:
+  
+  - Much more sepsis in South African than in North American group (71% vs 42%)
+  - More severe dehydration in North America vs South Africa( 20% vs 3%)
+
+### Intervention
+
+- POCUS protocol, combining core elements of Abdominal and Cardiothoracic Evaluation with Sonography in Shock (ACES) and Rapid Ultrasound in Shock and Hypotension (RUSH) protocols
+- Performed within 60 minutes of patient visit, after normal physician clinical assessment
+- Documented on standardised form
+- Views:
+  
+  - Cardiac views: PLAX, PSAX, Apical and Subcostal to assess LV/RV function, size and presence of pericardial effusion
+  - Lung views: Base of lung thoracic scans looking for lung sliding and pleural effusions
+  - Abdominal views: RUQ, LUQ, and pelvic views for free fluid and bladder size; Abdominal aorta for AAA; IVC for size and collapsibility
+
+### Control
+
+- Normal physician clinical assessment
+
+#### Management common to both groups
+
+- Secondary clinical assessment performed by physician 60 minutes after primary assessment
+
+### Outcome
+
+- Primary outcome: no significant difference in either 30 day or hospital discharge survival
+  
+  - - POCUS: 104/136= 76.5% (95% CI 68.4%-83.3%)
+    - Control: 102/134= 76.1% (95% CI 68.0- 83.1%)
+      
+      - Difference = 0.35%, 95% CI= -10.2 -11.1%
+      - Analysis by site showed a higher mortality in South African sites but still no significant benefit from POCUS
+- Secondary outcomes: no significant differences seen between POCUS and control in:
+  
+  - Median volumes of fluid administered (median= 1609ml vs 1683 ml)
+  - Hospital admission rates (81% vs 83%)
+  - Rates of inotrope administration (12% vs 9%)
+  - Rates of CT scanning (26% vs 24%)
+  - ICU admission rates (18% vs 14%)
+  - ICU length of stay (median LOS 7.16 vs 5.14 days; 95% CI for difference -0.85 to 4.63 days)
+  - The lack of significant differences in any outcomes persisted when the North American and South African cohorts were analysed separately
+
+### Authors’ Conclusions
+
+- In ED patients with undifferentiated hypotension, the addition of a point of care ultrasound protocol did not translate to additional benefit
+
+### Strengths
+
+- Randomised
+- Good allocation concealment
+- Registered with clinicaltrials.gov
+- Very few patients lost to follow up
+- POCUS protocol standardised, limiting inter-observer bias
+- A pragmatic approach to an important research question – the rapid adoption of POCUS calls i
+
+--- FUENTE WEB ---
+Título: Undifferentiated shock - WikEM
+URL: https://wikem.org/wiki/Undifferentiated_shock
+Score: 0.6096404
+
+Texto:
+# Undifferentiated shock
+
+This page is for adult patients. For pediatric patients, see: [undifferentiated shock]()
+
+## Overview
+
+- Inadequate perfusion of the tissues
+- Goal to increase the flow of oxygenated blood to the tissues
+- MAP&lt;50 in dog studies brain will become ischemic and patients might presents as an altered mental status [\[1\]](#cite_note-1)
+
+## Undifferentiated [Hypotension](https://wikem.org/wiki/Hypotension) Algorithm[\[2\]](#cite_note-2)
+
+[\[2\]](#cite_note-2)
+
+Check/manage the following in order:
+
+![](https://us-southeast-1.linodeobjects.com/wikem-images/images/thumb/Hypotension.png/300px-Hypotension.png)
+
+[Hypotension](https://wikem.org/wiki/Hypotension)(By Dr. Ravi Morchi)
+
+- Pulse (assess based on patient's age)
+- Volume status
+  
+  - What is the LV end-diastolic volume?
+    
+    - Approximated by the [IVC diameter](https://wikem.org/wiki/IVC_ultrasound) or CVP
+    - If low:
+      
+      - Assess for [blood](https://wikem.org/wiki/Hemorrhage) loss versus [fluid loss](https://wikem.org/wiki/Hypovolemia)
+        
+        - [FAST](https://wikem.org/wiki/FAST_exam) for intra-abdominal bleed
+        - US for ruptured [AAA](https://wikem.org/wiki/Aortic_ultrasound)
+        - Guaiac for [GI bleed](https://wikem.org/wiki/GI_bleed)
+        - [CXR](https://wikem.org/wiki/CXR) for [hemothorax](https://wikem.org/wiki/Hemothorax)
+      - Treat with [IVF](https://wikem.org/wiki/IVF) and/or [pRBCs](https://wikem.org/wiki/PRBCs) depending on cause
+    - Assess for
+  - Approximated by the
+- What is the LV end-diastolic volume?
+- Contractility
+  
+  - Is the myocardium severely depressed in its contractile function ([cardiogenic shock](https://wikem.org/wiki/Cardiogenic_shock))?
+    
+    - Assess via [ultrasound](https://wikem.org/wiki/Ultrasound:_In_Shock_and_Hypotension)
+    - Treat with inotrope (e.g. [epinephrine](https://wikem.org/wiki/Epinephrine), [dopamine](https://wikem.org/wiki/Dopamine)
+  - Assess via
+  - Is forward flow occurring?
+- Is the myocardium severely depressed in its contractile function (
+- Systemic Vascular Resistance
+  
+  - Pathologic vasodilation (decreased SVR) suggested by:
+    
+    - Warm extremities
+    - Bounding pulse
+  - Treated based on likely etiology of distributive shock (see below)
+- Pathologic vasodilation (decreased SVR) suggested by:
+
+## Differential Diagnosis
+
+### [Shock](https://wikem.org/wiki/Shock)
+
+- [Cardiogenic](https://wikem.org/wiki/Cardiogenic_shock)
+  
+  - [Acute valvular Regurgitation](https://wikem.org/wiki/Valvular_emergencies)/VSD
+  - [CHF](https://wikem.org/wiki/CHF)
+  - [Dysrhythmia](https://wikem.org/wiki/Dysrhythmia)
+  - [ACS](https://wikem.org/wiki/ACS)
+  - [Myocardial Contusion](https://wikem.org/wiki/Myocardial_Contusion)
+  - [Myocarditis](https://wikem.org/wiki/Myocarditis)
+  - Drug toxicity (e.g. [beta blocker](https://wikem.org/wiki/Beta_blocker_toxicity), [CCB](https://wikem.org/wiki/Calcium_channel_blocker_toxicity), or [bupropion OD](https://wikem.org/wiki/Bupropion_toxicity))
+- Obstructive
+- Distributive
+- Hypovolemic
+  
+  - Severe [dehydration](https://wikem.org/wiki/Dehydration)
+  - [Hemorrhagic shock](https://wikem.org/wiki/Hemorrhagic_shock) (traumatic and non-traumatic)
+- Severe
+
+## Evaluation
+
+### [Shock index](https://wikem.org/wiki/Shock_index) (SI)[\[3\]](#cite_note-3)
+
+[\[3\]](#cite_note-3)
+
+SI = HR / SBP
+
+- Used when HR and SBP do not predict severity of hypovolemia in early stages
+- May be used as secondary triage tool in [mass casualty incidents](https://wikem.org/wiki/Mass_casualty_incidents)[\[4\]](#cite_note-4)
+- 0.5-0.7 is normal
+- &gt;0.70-0.75 for occult shock or requirement of life-saving intervention
+
+Simple Shock Index (sSI) was recently proposed. Subtracting SBP from HR is a good SI substitute. Working with integers is easier than dividing them, improving value availability.[\[5\]](#cite_note-5)
+
+### Consider RUSH to CVS
+
+- [RUSH exam](https://wikem.org/wiki/RUSH_exam)
+- [Calcium](https://wikem.org/wiki/Calcium_chloride) bolus as inotrope
+- [Vasopressin](https://wikem.org/wiki/Vasopressin)
+- [Steroids](https://wikem.org/wiki/Steroids), stress-dose, mineralocorticoids
+
+## Management
+
+- Treat underlying type
+
+### [Vasopressors](https://wikem.org/wiki/Vasopressors)
+
+*Vasopressors may be initiated peripherally while central access is being obtained — do not delay for central line placement (SSC 2021).*[\[6\]](#cite_note-SSC2021-6)
+
+| Pressor | Initial Dose | Max Dose | Cardiac Effect | BP Effect | [Arrhythmias](https://wikem.org/wiki/Arrhythmias) | Special Notes |
+|---|---|---|---|---|---|---|
+| [Dobutamine](https://wikem.org/wiki/Dobutamine) | 2-5 mcg/kg/min | 20 mcg/kg/min (up to 40 in refractory cases)[\[7\]](#cite_note-7) | Strong β₁ agonist (+inotrope, +chronotrope); weak β₂ agonist (+vasodilation) | Minimal α effect; **may decrease** BP due to β₂ vasodilation | Variable HR effects; can cause tachycardia | Indicated in decompensated systolic [CHF](https://wikem.org/wiki/CHF) and cardiogenic shock with adequate BP. Not a vasopressor — it is an **inotrope**. Must be used with a vasopressor if hypotensive. |
+| [Dopamine](https://wikem.org/wiki/Dopamine) | 2-5 mcg/kg/min | 20 mcg/kg/min | β₁ and endogenous norepinephrine release | Mixed α and β effects at all doses; α effects predominate at higher doses | **Arrhythmogenic** from β₁ effects | More adverse events (especially arrhythmia) when used in shock compared to norepinephrine[\[8\]](#cite_note-soap2-8). SSC 2021 suggests **against** dopamine as first-line except in select patients with bradycardia and low risk of tachyarrhythmia. |
+| [Epinephrine](https://wikem.org/wiki/Epinephrine) | 1-10 mcg/min (0.01-0.1 mcg/kg/min) | 0.5 mcg/kg/min | +Inotropy, +chronotropy (β₁) | Low dose: β₂ vasodilation may predominate; high dose: α₁ vasoconstriction predominates | Significant — tachycardia, SVT, VT. Increases myocardial O₂ demand. | **2nd or 3rd line** for septic shock (SSC 2021: add after norepinephrine ± vasopressin). **1st line** for [anaphylaxi
+
+--- FUENTE WEB ---
+Título: Circulatory shock in adults in emergency department | 2023, Volume 23, Issue 3 | Turkish Journal of Emergency Medicine
+URL: https://turkjemergmed.com/full-text/842
+Score: 0.57224476
+
+Texto:
+# Circulatory shock in adults in emergency department
+
+Ashok Kumar Pannu![](https://turkjemergmed.com/img/orcid_16x16.png)
+
+Department of Internal Medicine, Postgraduate Institute of Medical Education and Research, Chandigarh, India
+
+**Keywords:** Adults, anaphylactic, cardiogenic, circulatory, management, point‑of‑care ultrasound, resuscitation, septic, shock, vasopressor
+
+## Abstract
+
+Circulatory shock is a common condition that carries high morbidity and mortality. This review aims to update the critical steps in managing common types of shock in adult patients admitted to medical emergency and intensive care units. A literature review was performed by searching PubMed, EMBASE Ovid, and Cochrane Library, using the following search items: (“shock” OR “circulatory shock” OR “septic shock” OR “cardiogenic shock”) AND (“management” OR “treatment” OR “resuscitation”). The review emphasizes prompt shock identification with tissue hypoperfusion, knowledge of the underlying pathophysiological mechanism, initial fluid resuscitation with balanced crystalloids, norepinephrine as the preferred vasopressor in septic and profound cardiogenic shock, and tailored intervention addressing specific etiologies. Point of care ultrasound may help evaluate an undifferentiated shock and determine fluid responsiveness. The approach to septic shock is improving; however, confirmatory studies are required for many existing (e.g., amount of initial fluids and steroids) and emerging (e.g., angiotensin II) therapies. Knowledge gaps and wide variations persist in managing cardiogenic shock that needs urgent addressing to improve outcomes.
+
+## Introduction
+
+Shock is a common life threatening condition in emergency and critical care, resulting from many heterogeneous disease processes.\[[1](#r1),[2](#r2)] Early management prevents the progression of reversible organ dysfunction to an irreversible state of multiorgan failure. Management of shock can broadly be summarized into four components – ([1](#r1)) prompt recognition of shock; ([2](#r2)) assessment of the type of shock; ([3](#r3)) resuscitation with ventilation, intravenous fluids, and pressor therapy; and ([4](#r4)) diagnosis and treatment of the underlying etiology.
+
+**Definition**
+
+Shock is a clinical manifestation of circulatory failure causing tissue hypoperfusion and inadequate cellular oxygen supply. Tissue hypoperfusion is central to the definition of shock, which is clinically apparent through the three “windows” of the body – skin, kidney, and brain and biochemically with hyperlactatemia indicating impaired oxidative phosphorylation \[Box 1].\[1 5] Hypotension is typically present with accompanying tachycardia. Systolic blood pressure (SBP) &lt;90 mmHg or the mean arterial pressure (MAP) &lt;70 mmHg usually defines hypotension, which, however, may not be applied to persons with long standing hypertension, where the magnitude of reduction in the blood pressure is more important.\[[1](#r1),[2](#r2),[5](#r5)]
+
+![](https://turkjemergmed.com/files/images/398/90b10b93c07f8f3ffeaf2685b7545064_small.png)
+
+**Pathophysiology and Classification of Shock**
+
+The major determinants of tissue oxygen supply are cardiac output (CO), which is a product of stroke volume (SV) and heart rate (HR) (i.e., CO = SV x HR), and arterial oxygen content. The SV mainly depends on three parameters – ([1](#r1)) Contractility of cardiac muscles; ([2](#r2)) Afterload, i.e., the force against which ventricles must contract (the systemic vascular resistance); and ([3](#r3)) Preload, i.e., length of the myocardial muscle at the onset of contraction (the ventricular end diastolic volume) (can be remembered as an acronym SV *CAP*). Thus, derangement of one or more of these parameters determining tissue oxygen supply can cause shock and also categorize shock into four major types \[Figure 1].\[[1](#r1),[2](#r2)]
+
+![](https://turkjemergmed.com/files/images/399/d732d3ffd466ea9246b18d217025cc45_small.png)
+
+**Resuscitation**
+
+Early resuscitation aiming for adequate hemodynamic stabilization is essential to prevent the progression of tissue hypoperfusion and multiorgan failure. Resuscitation consists of three main components – Ventilation, Intravenous fluids (IVFs), and Pressor therapy, which can be easily remembered as “*VIP* resuscitation.”\[[1](#r1),[2](#r2),[6](#r6)] Ventilation(mask, high flow nasal cannula, or endotracheal intubation) provides adequate oxygen delivery to the organs, IVF therapy maintains adequate intravascular volume, and pressor support (vasopressors and/or inotropes) increases MAP to improve tissue perfusion.
+
+MAP is the primary driver of CO and remains the essential determinant of mean systemic filling pressure.\[[2](#r2),[4](#r4)] Thus, an increase in MAP usually results in increased tissue perfusion. The measurement using a noninvasive cuff tends to be inaccurate and unreliable. Therefore, invasive arterial blood pressure monitoring with an intra arterial catheter should be done unless the shock is rapidly reversed.\[[1](#r1),[5](#r5)] The arterial catheter can also facilitate sampling for ABG or lactate. Serial lactate measurement may help in predicting the adequacy of resuscitation.\[4,7 9] A central venous catheter (CVC) is frequently required to administer large amounts of IVF, vasoactive drugs, and other medications (e.g., antimicrobial agents in septic shock). The CVC can also monitor central venous pressure (CVP) (to guide fluid therapy) and obtain central venous oxygen saturation (ScvO2). The ScvO2 is a surrogate of mixed venous oxygen saturation; thus, serial monitoring can provide adequacy of oxygen delivery.\[[2](#r2),[9](#r9)] For example, targeting ScvO2 &gt;70% has improved survival in septic shock, but recent data question its compulsory use.\[9 13]
+
+**Ventilation**
+
+Because tissue oxygen supply depends on arterial oxygen content, oxygen supplementation is required in patients with hypoxemia to maintain an arterial saturation of 94-96%.\[1,2,5,14 16] Hyp
+
+--- FUENTE WEB ---
+Título: Approach to the undifferentiated shock patient | Deranged Physiology
+URL: https://derangedphysiology.com/main/required-reading/cardiovascular-intensive-care/Chapter-112/approach-undifferentiated-shock-patient
+Score: 0.5680564
+
+Texto:
+The undifferentiated shock state is a colloquialism which describes a haemodynamically unstable patient who is peri-arrest and you don't know why.
+
+The ED trainees have to deal with this problem in their fellowship exam much more frequently than the CICM candidates, judging by the rate of its appearance in the papers. Past incarnations of this topic have included the following SAQs:
+
+The questions each give a brief sentence of history, which is usually irrelevant when one looks at the way the college worded their answer. Clearly, they were looking for an answer to the question "how do you assess a patient in a non-specific shock state, and maintain their organ perfusion while looking for a cause?"
+
+Probably the best single resource for a rapid revision of this topic would be the [UpToDate](https://www.uptodate.com/contents/evaluation-of-and-initial-approach-to-the-adult-patient-with-undifferentiated-hypotension-and-shock) article. If one is unwilling to pay them, ACEP have an excellent resource by [Goldberg and Liu (2015).](https://www.acep.org/uploadedFiles/ACEP/MeetingSites/SIM/Registration/Undifferentiated%20Shock.pdf)
+
+This is explored in greater detail in [the primary exam chapter on the definition and classification of shock](https://derangedphysiology.com/main/node/2107), but the table of causes is sufficiently important to be repeated in these notes several times.
+
+Differential Diagnosis of Shock
+
+**Artifactual** **or spurious**
+
+**Mechanical support failure**
+
+**Hypovolaemic**
+
+**Non-mechanical failure of the circulation**
+
+**Cardiogenic**
+
+**Distributive**
+
+**Obstructive**
+
+This vaguely follows the algorithms offered by the UpToDate article. The investigation algorithm ends up with the pulmonary artery catheter as the final common pathway for shock investigation. The immediate management remedies problems as they are found. In italicised text are the *immediate goals* of assessment and resuscitation. The algorithm should be applicable to both totally undifferentiated ED patients whom you have never met and to the long-stay ICU patient with all their lines and tubes in.
+
+The most important factor for the candidates to remember is the great value being placed on bedside ultrasonography, particularly on transthoracic echo. These techniques are now the standard for core ICU training, and the literature is strongly supportive (eg. [Corl et al, 2015](https://link.springer.com/chapter/10.1007/978-1-4939-1723-5_4#page-1) ). That literature? It's written by the examiners, and their friends. The key mark-scoring phrases to manipulate these people would include the following nuggets:
+
+Vincent, Jean-Louis, and Daniel De Backer. ["Circulatory shock."](http://www.nejm.org/doi/full/10.1056/NEJMra1208943) *New England Journal of Medicine* 369.18 (2013): 1726-1734.
+
+Goldberg S, Liu P, "[Undifferentiated Shock"](https://www.acep.org/uploadedFiles/ACEP/MeetingSites/SIM/Registration/Undifferentiated%20Shock.pdf) *Critical Decisions in Emergency Medicine* March 2015 • Volume 29 • Number 3
+
+Corl, Keith, Sameer Shah, and Eric Gartman. "[Ultrasound Evaluation of Shock and Volume Status in the Intensive Care Unit."](http://link.springer.com/chapter/10.1007/978-1-4939-1723-5_4#page-1) *Ultrasound in the Intensive Care Unit*. Springer New York, 2015. 65-76.
+
+--- FUENTE WEB ---
+Título: ICARUS ED Trial: Concentrated Albumin for Undifferentiated Sepsis in the Emergency Department - REBEL EM - Emergency Medicine Blog
+URL: https://rebelem.com/icarus-ed-trial
+Score: 0.55889887
+
+Texto:
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2026/02/XOTB-REBELEM-three-quarter-banner-800x150%402x.png?fit=1600%2C300&ssl=1)
+
+### 📌 Key Points
+
+- - 🩸 **No BP Boost at 24h:** Early 20% albumin in sepsis didn’t significantly improve systolic BP at 24 hours compared to standard care.
+  - 💉 **Less Fluid, Fewer Pressors:** Albumin group received 725mL *less* fluid over 72h and needed vasopressors *7.4% less often*—but the differences were small and statistically fragile.
+  - 🧪 **Better SOFA, Same Outcomes:** Slight drop in SOFA scores, but no impact on mortality, ventilation, or dialysis. Surrogate gains, not patient-centered wins.
+  - 💰 **High Cost, Low Yield:** Albumin costs over 30x more than crystalloids—without delivering meaningful clinical benefit.
+  - 🏥 **Another ICU Myth Debunked in the ED:** ICARUS joins SAFE & ALBIOS in showing no mortality benefit for albumin in sepsis—even when given early in the ED.
+- 🩸
+
+#### 🤕 Case
+
+*A 74-year-old man with a history of hypertension and chronic kidney disease is brought to the ED from home by EMS. He’s febrile to 38.9°C, tachycardic to 112 bpm, and hypotensive with a BP of 84/52. His lactate is 4.1 mmol/L. He’s altered but arousable, with suspected urosepsis. After receiving empiric antibiotics, 2 liters of crystalloid, and a norepinephrine drip his BP remains low.*
+
+*The ED team considers whether to administer concentrated 20% albumin early as part of his resuscitation. The team questions whether albumin could improve his hemodynamics and reduce the need for vasopressors.*
+
+*What does the evidence say?*
+
+#### 📝 Introduction
+
+Sepsis is one of the most common emergencies we encounter, yet despite decades of research, it still carries a high burden of morbidity and mortality. Over the years, our attempts to improve outcomes have spanned the spectrum—from clearly lifesaving (like timely antibiotics)1 to largely discredited (like high-dose vitamin C).2
+
+On paper, treatment with albumin makes sense: it’s a large protein that can boost oncotic pressure and theoretically counteract sepsis-induced capillary leak. But when tested in clinical trials—most of which were conducted in ICU settings—albumin hasn’t delivered.3, 4 No improvement in mortality, no game-changing results.
+
+The ICARUS-ED trial5 set out to explore whether 20% albumin given during the earliest phase of sepsis care could improve systolic blood pressure at 24 hours. Let’s dive into the study.
+
+#### 🧾 Paper
+
+Williams JM, et al. Intervention With Concentrated Albumin for Undifferentiated Sepsis in the Emergency Department (ICARUS-ED): A Pilot Randomized Controlled Trial. Ann Emerg Med. 2025 Jan 22: [PMID: 39846907](https://pubmed.ncbi.nlm.nih.gov/39846907/)
+
+#### ⚙️ What They Did
+
+In adult emergency department patients with suspected infection and hypoperfusion, does early administration of 400 mL of 20% albumin, compared with standard care without albumin , improve systolic blood pressure at 24 hours ?
+
+- **Study Type**: Single-center, open-label, pilot randomized controlled trial
+- **Setting**: Urban tertiary Emergency Department in Australia (Royal Brisbane and Women’s Hospital; ~85,000–90,000 adult presentations/year)
+- **Trial Registration**: ACTRN12621000036819 (Australia and New Zealand Clinical Trials Registry)
+- **Randomization**: 1:1 allocation using computer-generated permuted blocks, concealed in opaque sealed envelopes
+- **Enrollment**: 464 patients enrolled over 32 months (January 2021 – August 2023); target of 400 based on power analysis
+  
+  - Staff enrolled patients at all hours the the day, every day
+  - Patients were enrolled regardless of prior fluid therapy
+- **Analysis**: Intention-to-treat with quantile/logistic regression; multiple imputation for missing data; subgroup and sensitivity analyses pre-specified
+
+|  |  |
+|---|---|
+| **Inclusion Criteria:** | **Exclusion Criteria**: |
+
+|  |  |
+|---|---|
+| **Intervention:** | **Comparator:** |
+
+|  |  |
+|---|---|
+| **Primary Outcome:** | **Secondary Outcomes:** |
+| **Safety Outcomes:** |  |
+
+#### 📈 Results
+
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2025/07/ICARUS-ED-Trial-Concentrated-Albumin-for-Undifferentiated-Sepsis-in-the-Emergency-Department-Chart-scaled-e1752169617259.png?resize=500%2C280&ssl=1)
+
+- **Total enrolled**: 464 patients over 32 months (Jan 2021 – Aug 2023), averaging 14.5 patients/month
+- **Eligible patients**: 615 retrospectively assessed as eligible during the study period
+- **Analyzed patients**: 463 (1 patient withdrew consent after allocation to albumin arm)
+- **Enrollment timing**: 63.5% (294 patients) were enrolled outside weekday business hours (evenings/weekends)
+- **Baseline characteristics**: Similar between albumin and standard care groups
+- **Final diagnosis**: Infection confirmed in 95% of patients based on discharge summaries
+- **Albumin levels**:
+  
+  - Similar between groups at baseline
+  - Significantly higher in the intervention group for up to 4 days post-enrollment
+- **Missing data**: Albumin concentrations beyond baseline were variably missing (43% to 77% missing at different time points)
+
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2025/07/ICARUS-ED-Demographics-1-scaled-e1752170270847.png?resize=500%2C274&ssl=1)
+
+#### 💥 Critical Results
+
+- **Primary Outcome — SBP at 24 hours:Albumin:** 110.5 mmHg (102–124)**Standard care:** 110 mmHg (100–120)**Difference:** +1 mmHg (95% CI: –2.7 to 4.7)
+- **SBP at 6 hours:Albumin:** 108 mmHg (98–122)**Standard care:** 104 mmHg (96–118)**Difference:** +4 mmHg (95% CI: 0.2 to 7.8)
+- **Total fluid at 72 hours:Albumin:** 4,275 mL (2,700–5,730)**Standard care:** 5,000 mL (3,000–6,600)**Difference:** –700 mL (95% CI: –1,284 to –116)
+- **Vasopressor use (any time):Albumin:** 25.5%**Standard care:** 32.9%**Difference:** –7.4% (95% CI: –14.5 to 0.0)
+
+#### 💪 Strengths
+
+- **Clinically relevant research question:** Addresses the ongoing controversy over albumin use in sepsis resuscitation, with direct relevance to emergency and criti
+
+--- FUENTE WEB ---
+Título: #1 Undifferentiated Shock Part 1 — Critical Care Time
+URL: https://www.criticalcaretime.com/episodes/undifferentiated-shock-1
+Score: 0.54219675
+
+Texto:
+> “Shock is a momentary pause in the act of death.”
+
+### Infographic
+
+### Audio
+
+### Video
+
+In critical care medicine - it's not just a priority, but it's *critical* that you know how to identify, assess and stratify shock.
+
+Join Nick & Cyrus in Part 1 of a 2-part, deep-dive into undifferentiated shock. On this episode we discuss how we define and assess a patient in shock; laying down the foundation for our shock framework.
+
+- [**ANDROMEDA-SHOCK trial**](https://jamanetwork.com/journals/jama/fullarticle/2724361), *JAMA* 2019
+- See ICU OnePager for more on
+  
+  [**Undifferentiated Shock**](https://onepagericu.com/undifferentiated-shock)
+
+--- FUENTE WEB ---
+Título: POCUS in Undifferentiated Shock: A Narrative Review
+URL: https://pocusjournal.com/article/20704
+Score: 0.52769685
+
+Texto:
+Undifferentiated shock is defined by inadequate tissue perfusion relative to metabolic demand. Patients typically present with hypotension,
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
