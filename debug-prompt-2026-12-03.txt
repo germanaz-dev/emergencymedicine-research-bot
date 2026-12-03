@@ -1,0 +1,517 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: sepsis early recognition in the emergency department
+
+PAPERS RECUPERADOS DE PUBMED:
+--- PAPER PUBMED ---
+Título: Sepsis response team architecture in the emergency department: A systematic review of process reliability and patient outcomes.
+Revista: The American journal of emergency medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43103198
+DOI: 10.1016/j.ajem.2026.11.031
+URL: https://pubmed.ncbi.nlm.nih.gov/43103198/
+
+Abstract:
+Implementation gaps in emergency departments remain substantial despite widespread dissemination of evidence-based sepsis bundles. Early recognition and timely initiation of evidence-based interventions while engaging front line staff are critical to improving outcomes, yet the contribution of organized sepsis response teams remains incompletely understood. To evaluate the impact of sepsis teams on the four main items of sepsis bundle compliance in the ED and clinical outcomes of sepsis patients. A systematic review done according to PRISMA 2020 guidelines was conductedincluding studies between 2010 and 2025 that evaluated team organizational interventions in adult emergency department settings. The searches were performed in PubMed, Cochrane Library (CENTRAL), Scopus, and CINAHL databases, supplemented by gray literature sources. The primary outcome was adherence to the sepsis bundle (lactate measurement, blood culture, antibiotic administration, fluid resuscitation). Secondary outcomes include length of stay, hospital and ICU mortality and resource utilization. A qualitative narrative synthesis was adopted given heterogeneity in study designs. 19 studies met the inclusion criteria. Interventions were grouped inductively in four categories based on 1) sepsis identification; 2) team activation; 3) task delegation, and 4) treatment delivery. Sepsis response teams and nurse-driven protocols were associated with improved bundle adherence and shorter time to antibiotics, particularly in settings with low baseline compliance. Effects on clinical outcomes such as mortality, ICU admission, and length of stay were inconsistent across studies. There was no data on the long-term sustainability of teams' training and impact on the outcomes. Sepsis response teams appear to improve the reliability and timeliness of evidence-based care, especially in lactate measurement, blood cultures, antibiotics, and fluids. However, the effects on mortality, ICU admission, length of stay, and costs are inconsistent, maybe due to large variations in team composition, activation criteria, authority, training, and sustainability. Future studies should preferentially adopt the Sepsis-3 definitions, and include a clear description of the team, and evaluate impacts by severity.
+
+--- PAPER PUBMED ---
+Título: Interference of Type 2 Diabetes Mellitus in the Early Diagnosis of Sepsis: Clinical Challenges and Biomarkers.
+Revista: Journal of clinical medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43090808
+DOI: 10.3390/nu15183973
+URL: https://pubmed.ncbi.nlm.nih.gov/43090808/
+
+Abstract:
+Background/Objectives: Type 2 diabetes mellitus (T2DM) increases the risk of infection and sepsis while modifying host immune responses, clinical presentation, and biomarker performance. This review summarizes the mechanisms through which T2DM interferes with early sepsis recognition and evaluates conventional and emerging biomarkers in this population. Methods: A narrative literature review was conducted using PubMed/MEDLINE, Scopus, and Web of Science, complemented by Google Scholar. Original studies, systematic reviews, meta-analyses, and international guidelines addressing T2DM, sepsis, immune dysfunction, and sepsis biomarkers were critically analyzed. Results: Chronic hyperglycemia induces immune dysregulation, endothelial dysfunction, and low-grade inflammation, resulting in atypical infection presentations. However, evidence that T2DM reduces the diagnostic performance of clinical screening tools remains limited. Baseline elevations and altered kinetics of C-reactive protein, procalcitonin, interleukin-6, and other inflammatory biomarkers may reduce diagnostic specificity, although diabetes-specific accuracy data are scarce. Lactate retains prognostic value but requires cautious interpretation in diabetic ketoacidosis and metabolic disturbances, which may increase levels independently of sepsis. Emerging biomarkers, including presepsin, pro-adrenomedullin, soluble urokinase plasminogen activator receptor, cell-free DNA, and 16S rRNA, show potential, although evidence in diabetic populations remains limited. Conclusions: T2DM represents a context in sepsis that requires biomarker interpretation. Biomarkers should be interpreted alongside clinical and metabolic findings and according to their intended purpose, distinguishing infection assessment from organ dysfunction and prognostic evaluation. Multimarker strategies integrating clinical, metabolic, and laboratory data may improve early sepsis recognition; however, validation studies involving patients with T2DM are needed.
+
+--- PAPER PUBMED ---
+Título: Cutaneous warning signs of cardiac implantable electronic device infection: a pictorial guide for clinicians.
+Revista: Frontiers in cardiovascular medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43075279
+DOI: 10.1161/CIRCEP.126.014850.
+URL: https://pubmed.ncbi.nlm.nih.gov/43075279/
+
+Abstract:
+Cardiac implantable electronic device (CIED) infections are potentially life-threatening complications of pacemakers, implantable cardioverter-defibrillators, and cardiac resynchronization therapy devices. Although fever, bacteremia, and infective endocarditis may occur, the earliest-and sometimes only-manifestations are cutaneous abnormalities overlying the generator pocket. These findings may be subtle and mistaken for postoperative changes, hematoma, contact dermatitis, mechanical irritation, or impaired wound healing. Because patients may initially present to general practitioners, internists, emergency physicians, or dermatologists, early recognition is essential. This pictorial review illustrates the spectrum of cutaneous manifestations of CIED infection, ranging from localized erythema, swelling, pain, and delayed wound healing to erosion, sinus tract formation, purulent drainage, necrosis, and hardware exposure. It also highlights practical warning signs, appropriate referral pathways, and interventions that should be avoided before specialist assessment. Infection may extend from the pocket along the intravascular leads to the bloodstream and cardiac structures, leading to bacteremia, endocarditis, sepsis, and death. Any persistent or progressive abnormality over a CIED pocket warrants prompt evaluation, whereas purulent drainage, sinus formation, or hardware exposure should be considered evidence of device infection and require urgent electrophysiology assessment, even in the absence of systemic symptoms.
+
+--- PAPER PUBMED ---
+Título: Rural Pathologies: A Late Presentation Special.
+Revista: Emergency medicine Australasia : EMA
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42956713
+DOI: 10.1111/1742-6723.70381
+URL: https://pubmed.ncbi.nlm.nih.gov/42956713/
+
+Abstract:
+Patients in rural and remote Australia often present later and with more advanced disease compared to major and regional cities. Drawing on experience as a junior doctor in the Cape and in rural emergency departments, this article explores how geographic isolation, limited resources, health literacy challenges and inequities in access shape these presentations. Cases include a critically unwell patient managed overnight in a makeshift intensive care bay when weather delayed retrieval, a family of young children with Norwegian Scabies, and a partial finger amputation complicated by weekend staffing shortages. The article reviews Australian evidence on sepsis, scabies and its link to rheumatic heart disease and trauma outcomes, all of which tend to be more challenging to manage. Timely care in rural and remote communities depends on early recognition, clear communication and close collaboration between rural generalists, FACEMs, retrieval services and specialist teams.
+
+--- PAPER PUBMED ---
+Título: Spleen Tyrosine Kinase in Malignancies and Sepsis: Pathophysiological Roles and Biomarker Potential-A Narrative Review.
+Revista: Biomolecules
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42939783
+DOI: 10.3390/biomedicines14061271
+URL: https://pubmed.ncbi.nlm.nih.gov/42939783/
+
+Abstract:
+Spleen tyrosine kinase is a non-receptor tyrosine kinase that couples receptor engagement to cellular survival, immune responses, and tissue injury. This narrative review compares its biology in malignancies and sepsis to examine how cellular compartment, receptor architecture, activation state, and signaling duration alter the meaning of a common signaling hub. A structured narrative search of PubMed/MEDLINE, Scopus, and Web of Science covered English-language publications from January 2000 to August 2026, supplemented by older seminal studies. In several hematological malignancies, sustained receptor signaling or oncogenic cooperation supports malignant-cell persistence; solid tumors show both tumor-promoting and tumor-suppressive functions. In sepsis, dynamically changing immune and vascular responses link spleen tyrosine kinase to pathogen recognition, inflammatory and oxidative responses, endothelial dysfunction, and organ injury. Oncology includes mechanistic studies, human cohorts, and early clinical therapeutic trials, whereas sepsis evidence remains predominantly experimental, with limited human observational and ex vivo validation. Transcript abundance, total protein, and phosphorylation are distinct biomarker endpoints whose interpretation requires identification of the cellular source and sampling context. Kinase inhibitors have shown clinical activity in selected malignancies and protection in experimental sepsis, but these findings do not establish a validated predictive biomarker or clinical efficacy in sepsis. Translation requires disease-specific validation, standardized cellular assessment, and attention to treatment timing and preservation of host defense.
+
+--- PAPER PUBMED ---
+Título: Septic shock in the era of precision medicine: rethinking fluids, vasopressors, and immunomodulation.
+Revista: Frontiers in medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42846226
+DOI: 10.1186/s13054-024-05020-z
+URL: https://pubmed.ncbi.nlm.nih.gov/42846226/
+
+Abstract:
+Septic shock remains a high-mortality syndrome despite advances in early recognition, antimicrobial therapy, source control, and protocolized resuscitation. A major limitation of current practice is that septic shock is often managed as a single clinical entity, whereas patients meeting the same diagnostic criteria may differ substantially in hemodynamic phenotype, endothelial injury, microcirculatory function, immune state, coagulation activation, fluid tolerance, and vasopressor responsiveness. These differences help explain why biologically plausible therapies frequently fail when tested in unselected populations. This narrative review synthesizes evidence supporting a precision-oriented approach to septic shock across three therapeutic domains-fluid therapy, vasopressor support, and immunomodulation-supported by two cross-cutting precision layers: biological phenotyping and bedside precision tools. We distinguish bedside clinical phenotypes from biological endotypes and explain how this framework can refine resuscitation decisions. Fluid therapy is reframed as a titrated intervention requiring assessment of both fluid responsiveness and fluid tolerance. Vasopressor therapy is discussed beyond a uniform mean arterial pressure target, with emphasis on timing, agent selection, tissue perfusion, and individualized weaning. Immune, endothelial, and coagulation phenotyping are presented as biological bridges between bedside physiology and targeted therapy, while immunomodulation is considered a promising but still investigational frontier requiring patient stratification. Finally, we propose a pragmatic precision-resuscitation framework that integrates lactate kinetics, capillary refill time, point-of-care ultrasound, congestion assessment, and immune/endothelial biomarkers where available. Precision care should not delay time-critical sepsis interventions; rather, it should mature protocolized management into a dynamic process of early treatment, repeated reassessment, and phenotype-directed adjustment.
+
+--- PAPER PUBMED ---
+Título: Contemporary Evidence on Interhospital Neonatal Transport as a Potentially Sepsis-Relevant Care Interval: A Scoping Review.
+Revista: Medicina (Kaunas, Lithuania)
+Fecha: 2026
+Tipo: Scoping Review, Journal Article
+PMID: 42796359
+DOI: 10.3390/children12040423
+URL: https://pubmed.ncbi.nlm.nih.gov/42796359/
+
+Abstract:
+Background and Objectives: Neonatal sepsis is time-sensitive, yet the role of interhospital transport in its early care pathway is poorly characterised. This scoping review systematically identified and classified contemporary neonatal transport variables, interventions, and organisational practices potentially relevant to early sepsis care, examined the evidentiary proximity of the available literature to neonatal sepsis, and identified priorities for direct investigation. Materials and Methods: PubMed/MEDLINE, Embase, Scopus, Web of Science, and the Cochrane Library were searched for English-language, peer-reviewed reports published from 1 January 2020 to 30 June 2026. Google Scholar, an academic search engine, and backward citation searching supplemented the database search. Two reviewers independently screened records; a third author charted data using a predefined matrix. Findings were reported according to PRISMA-ScR and synthesised descriptively because the mapping question and non-comparable concepts and outcomes did not support a pooled estimate. Results: Thirty-nine sources of evidence were included. They covered system organisation; respiratory and procedural stabilisation; haemodynamic, metabolic, and thermal management; medication and fluid use; adverse events; environmental exposures; and communication. Evidence was predominantly indirect: 24 sources were classified as indirect clinical, seven as indirect organisational, four as indirect technical, one as indirect experiential, and three as direct transport-process/indirect sepsis-outcome evidence. Few reports addressed infection-related processes, and none established that a transport intervention independently improved sepsis-specific outcomes. Antimicrobial timing, culture status, perfusion trajectories, and structured sepsis handover were rarely reported. Conclusions: Contemporary neonatal transport research identifies measurable care processes that may matter when sepsis is suspected, but the sepsis-specific effect of transport remains unproven. Prospective multicentre studies should directly link transport-phase processes with infection-defined populations and outcomes.
+
+--- PAPER PUBMED ---
+Título: Serum Cystatin C as an Early Predictive Biomarker for Acute Kidney Injury (AKI) in Neonates: A PRISMA-DTA Systematic Review.
+Revista: Children (Basel, Switzerland)
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42794222
+DOI: 10.3389/fped.2023.1270200
+URL: https://pubmed.ncbi.nlm.nih.gov/42794222/
+
+Abstract:
+Acute kidney injury (AKI) affects 12-40% of critically ill newborns and significantly increases mortality risk. Diagnosis currently relies on serum creatinine (sCr), which rises only after substantial renal damage, so early biomarkers are needed in this vulnerable population. Serum cystatin C (sCysC) is a candidate because it is produced at a constant rate by all nucleated cells. The study aimed to investigate the diagnostic performance of sCysC for early detection of neonatal AKI. This systematic review followed the PRISMA-DTA guidelines and is registered with PROSPERO (CRD420261302574). We searched four databases for studies measuring sCysC in neonates (0-28 days) with validated assays and creatinine-based AKI definitions as the reference standard. Studies were categorized by sampling timing as concurrent diagnostic or early predictive, and appraised with QUADAS-2 and QUIPS, respectively. Thirteen studies were included. In the early predictive group, sCysC was elevated at scheduled timepoints preceding creatinine-defined AKI, with AUC values of 0.670-1.000. The concurrent diagnostic studies reported sensitivities of 84.8-88.5%, specificities of 61.8-75.0%, and AUC values of 0.844-0.849. Reported cut-offs ranged from 0.60 to 2.87 mg/L, with one sepsis-associated AKI study reporting 9.4 mg/L. sCysC is a promising adjunctive biomarker whose earlier elevation may support earlier recognition of neonatal AKI. Standardized assays and validated population-specific thresholds are required before routine clinical use.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: Clinical Practice Guideline for Early Identification of Sepsis in the Emergency
+URL: https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=12623&context=dissertations
+Score: 0.81242126
+
+Texto:
+Walden University Walden University 
+
+# ScholarWorks ScholarWorks 
+
+Walden Dissertations and Doctoral Studies  Walden Dissertations and Doctoral Studies 
+
+Collection 
+
+2021 
+
+# Clinical Practice Guideline for Early Identification of Sepsis in the Clinical Practice Guideline for Early Identification of Sepsis in the 
+
+# Emergency Emergency 
+
+Delta Williams Walden University 
+
+Follow this and additional works at:  https://scholarworks.waldenu.edu/dissertations 
+
+Part of the  Nursing Commons 
+
+This Dissertation is brought to you for free and open access by the Walden Dissertations and Doctoral Studies 
+
+Collection at ScholarWorks. It has been accepted for inclusion in Walden Dissertations and Doctoral Studies by an 
+
+authorized administrator of ScholarWorks. For more information, please contact  ScholarWorks@waldenu.edu .Walden University 
+
+College of Nursing This is to certify that the doctoral study by Delta Williams has been found to be complete and satisfactory in all respects, and that any and all revisions required by the review committee have been made. Review Committee Dr. Cheryl Holly, Committee Chairperson, Nursing Faculty Dr. Camilla Jaekel, Committee Member, Nursing Faculty Dr. Jonas Nguh, University Reviewer, Nursing Faculty Chief Academic Officer and Provost Sue Subocz, Ph.D. Walden University 2021 Abstract Clinical Practice Guideline for Early Identification of Sepsis in the Emergency Department by Delta Williams MS, City University of New York, 2010 BS, University of Dundee, 2007 Project Submitted in Partial Fulfillment of the Requirements for the Degree of Doctor of Nursing Practice Walden University November 2021 Abstract Sepsis, a life-threatening condition caused by infection, is a leading cause of mortality and morbidity globally. Researchers suggest that early identification of sepsis upon admission to the emergency department (ED) can help mitigate the consequences of sepsis. The emergency department of a hospital in a large urban U.S. city has participated in the Centers for Medicare & Medicaid Services’ sepsis reporting system (SEP-1) since 2015; however, recent reports indicated below benchmark scores. As more than half of patients diagnosed with sepsis were admitted or readmitted through the ED, the purpose of this project was to develop a clinical practice guideline, informed by Rosswurm and Larrabee’s evidence-based practice model and a literature search, for use in the ED with input from an expert advisory panel using the AGREE II tool criteria across six domains. A 4-member panel member, comprised of the ED’s medical director, director of nursing, nurse manager, and an ED staff nurse unanimously recommended the use of the guideline. Domain scores ranged from 40 to 100%, with a mean of 83%. This sepsis clinical guideline scored highest in the domains of scope and purpose (100%) and clarity and presentation (95%) and applicability (83%). The domains of stakeholder involvement (40%) and editorial independence (57%) had the lowest domain scores. The overall quality assessment score was 7 based on a Likert scale ranging from 1 ( lowest possible quality ) to 7 ( highest possible quality ). In making sepsis screening a routine practice informed by a clinical guideline, nurses at the project site may be able to identify sepsis earlier in patients presenting to the ED, resulting in improved outcomes, promoting a positive social change, and increasing the SEP-1 scores .Clinical Practice Guideline for Early Identification of Sepsis in the Emergency Department by Delta Williams MS, City University of New York, 2010 BS, University of Dundee, 2007 Project Submitted in Partial Fulfillment of the Requirements for the Degree of Doctor of Nursing Practice Walden University November 2021 Dedication This project is dedicated in loving memory of a close friend Cheryl Simon, who had been a constant support of all educational endeavors and who encouraged me to pursue my Doctor of Nursing Practice. Cheryl died from sepsis-related complication. Acknowledgments To my daughter, Toya G. Robinson, and my grandson Carter, thanks for your support and patience. Toya, you always believe I can accomplish anything I attempt. Many thanks to my project mentor, Cheryl Holly, EdD, RN, ANEF, FNAP, for her encouragement, support, and guidance throughout this project. Dr. Holly, thank you for your unfailing support in keeping me on track with this project and for all the help provided. Dr. Frumenti, thank you for facilitating an excellent clinical experience. Special thanks to my manager Mary Mitchell, Sharon Simmons, and Shirley Hartley, for your support throughout this journey towards completing my DNP. Special thanks to Dr. Cheryl Etienne, Dr. Sally Francisco, and Ms. Degano for their encouragement, mentoring, and guidance throughout this project. iTable of Contents List of Tables ..................................................................................................................... iii 
+
+Section 1: Nature of the Project ...........................................................................................1 
+
+Introduction ....................................................................................................................1 
+
+Problem Statement .........................................................................................................2 
+
+Purpose...........................................................................................................................2 
+
+Nature of the Doctoral Project .......................................................................................3 
+
+Significance....................................................................................................................4 
+
+Summary ........................................................................................................................5 
+
+Section 2: Background and Context .........................................................................
+
+--- FUENTE WEB ---
+Título: Early sepsis care with the National Early Warning Score 2-guided Sepsis Hour-1 Bundle in the emergency department: hybrid type 1 effectiveness-implementation pilot stepped wedge randomised controlled trial (NEWS-1 TRIPS) protocol | BMJ Open
+URL: https://bmjopen.bmj.com/content/14/2/e080676
+Score: 0.79390603
+
+Texto:
+Article Text
+
+**PDF**![Download PDF](https://bmjopen.bmj.com/sites/default/themes/bmjj/img/icon-pdf.png)
+
+**PDF + Supplementary Material**
+
+![Download PDF + Supplemental Data](https://bmjopen.bmj.com/sites/default/themes/bmjj/img/icon-pdf.png)
+
+## Abstract
+
+**Introduction** Early sepsis treatment in the emergency department (ED) is crucial to improve patient survival. Despite international promulgation, the uptake of the Surviving Sepsis Campaign (SSC) Hour-1 Bundle (lactate measurement, blood culture, broad-spectrum antibiotics, 30 mL/kg crystalloid for hypotension/lactate ≥4 mmol/L and vasopressors for hypotension during/after fluid resuscitation within 1 hour of sepsis recognition) is low across healthcare settings. Delays in sepsis recognition and a lack of high-quality evidence hinder its implementation. We propose a novel sepsis care model (National Early Warning Score, NEWS-1 care), in which the SSC Hour-1 Bundle is triggered objectively by a high NEWS-2 (≥5). This study aims to determine the feasibility of a full-scale type 1 hybrid effectiveness-implementation trial on the NEWS-1 care in multiple EDs.
+
+**Methods and analysis** We will conduct a pilot type 1 hybrid trial and prospectively recruit 200 patients from 4 public EDs in Hong Kong cluster randomised in a stepped wedge design over 10 months. All study sites will start with an initial period of standard care and switch in random order at 2-month intervals to the NEWS-1 care unidirectionally. The implementation evaluation will employ mixed methods guided by the Reach, Effectiveness, Adoption, Implementation and Maintenance framework, which includes qualitative and quantitative data from focus group interviews, staff survey and clinical record reviews. We will analyse the 14 feasibility outcomes as progression criteria to a full-scale trial, including trial acceptability to patients and staff, patient and staff recruitment rates, accuracy of sepsis screening, protocol adherence, accessibility to follow-up data, safety and preliminary clinical impacts of the NEWS1 care, using descriptive statistics.
+
+**Ethics and dissemination** The institutional review boards of all study sites approved this study. This study will establish the feasibility of a full-scale hybrid trial. We will disseminate the findings through peer-reviewed publications, conference presentations and educational activities.
+
+**Trial registration number** [NCT05731349](https://bmjopen.bmj.com/lookup/external-ref?link_type=CLINTRIALGOV&access_num=NCT05731349&atom=%2Fbmjopen%2F14%2F2%2Fe080676.atom).
+
+- accident & emergency medicine
+- infectious diseases
+- qualitative research
+- randomized controlled trial
+- feasibility studies
+
+[http://creativecommons.org/licenses/by-nc/4.0/](http://creativecommons.org/licenses/by-nc/4.0/)
+
+This is an open access article distributed in accordance with the Creative Commons Attribution Non Commercial (CC BY-NC 4.0) license, which permits others to distribute, remix, adapt, build upon this work non-commercially, and license their derivative works on different terms, provided the original work is properly cited, appropriate credit is given, any changes made indicated, and the use is non-commercial. See: [http://creativecommons.org/licenses/by-nc/4.0/](http://creativecommons.org/licenses/by-nc/4.0/).
+
+### STRENGTHS AND LIMITATIONS OF THIS STUDY
+
+- The National Early Warning Score (NEWS-1) care is a novel sepsis care model that applies the Surviving Sepsis Campaign Hour-1 Bundle to adult patients with an infection and a high NEWS-2 (≥5) in emergency departments (EDs).
+- This study will provide data that inform whether it is feasible to conduct a full-scale type 1 hybrid trial on the effectiveness and implementation of the NEWS-1 care in multiple EDs in Hong Kong.
+- This study also evaluates the barriers to and facilitators of the implementation of the NEWS-1 care in the ED, which is important in tailoring implementation strategies to suit local contexts.
+- Due to the stepped wedge study design, the need for implementation before crossing over from standard care to NEWS-1 care, and differences in clinical interventions, allocation concealment of the cross-over date and blinding of the patients, clinicians and assessors are not possible.
+
+## Introduction
+
+Sepsis is a medical emergency with a substantial impact on public health worldwide, not only because it is life-threatening and debilitating, but also because it is costly to treat.[1–3](#ref-1) In Hong Kong, 39% of hospitalised adult patients with suspected infection developed sepsis, of whom 20% died.[4](#ref-4) The burden of sepsis continues to rise in the face of an ageing population; increasing burden of chronic disease; growing use of immunosuppressive therapy, transplantation, chemotherapy, invasive procedures and devices; and the emergence of novel pathogens and multidrug-resistant infections.[5](#ref-5) A significant proportion of patients with sepsis are admitted to the hospital through the emergency department (ED), where appropriate intervention might have a significant impact on the downstream clinical course.
+
+Early diagnosis, coupled with prompt correction of physiological derangements, antimicrobial therapy and control of the source of infection, are the cornerstones of sepsis care. Since 2004, the Surviving Sepsis Campaign (SSC) has periodically released guidelines on sepsis management.[6](#ref-6) In 2005, the SSC introduced the idea of ‘sepsis bundles’, which mandated completion of core interventions, such as administration of antibiotics, within fixed time frames.[7](#ref-7) The 2018 SSC Hour-1 Bundle requires initiation of five interventions within 1 hour of sepsis recognition (lactate measurement, blood cultures before antibiotics, broad-spectrum antibiotics, 30 mL/kg crystalloid for hypotension or lactate level ≥4 mmol/L and vasopressors for hypotension during or after fluid resuscitation).[8](#ref-8) Despite international endorsement and promulgation, the uptake 
+
+--- FUENTE WEB ---
+Título: Evaluation of Updated NG51 Guidelines on Early Recognition and Sepsis Outcomes in Elderly Patients
+URL: https://clinmedjournals.org/articles/ijccem/international-journal-of-critical-care-and-emergency-medicine-ijccem-11-168.php?jid=ijccem
+Score: 0.7401744
+
+Texto:
+Greenwold J (2025) Evaluation of Updated NG51 Guidelines on Early Recognition and Sepsis Outcomes in Elderly Patients. Int J Crit Care Emerg Med 11:168. doi.org/10.23937/2474-3674/1510168
+
+University of Bristol, United Kingdom
+
+On 31st January 2024, NICE updated NG51, following recommendations from the Academy of Medical Royal Colleges in 2022. After years of stalling progress for sepsis outcomes, particularly in the elderly population, this guideline update seeks to address sepsis mortality rates by introducing new recommendations surrounding early administration of antibiotics, and most significantly encouraging universal use of NEWS2 to identify deterioration, aiding identification of early septic patients. This review critically examines the evidence and arguments regarding the impacts of the updated NG51 guidelines on future sepsis identification, diagnosis and outcomes. Drawing on personal observations of sepsis management in the Emergency Department, this review also includes original recommendations for potential future updates to the NG51 guidelines.
+
+Sepsis is defined as life-threatening organ dysfunction due to an unregulated host response to infection. The Lancet Journal of Respiratory Medicine reported 245,000 sepsis cases annually in England, with a 20.3% mortality rate, responsible for more deaths than leukaemia, breast, bowel, and prostate cancer combined \[[1](#ref1),[2](#ref2)]. In 2016, the National Institute for Health and Care Excellence published NICE Guidelines 51 (NG51), a protocol for recognition, early diagnosis, and management of sepsis. On 31 st January 2024, NICE updated NG51, following recommendations from the Academy of Medical Royal Colleges in 2022. Specifically, the elderly population typically suffer the least favourable sepsis outcomes, with mortality in 75-79 year-olds in England increasing by 351 annual deaths from 2015-22 \[[3](#ref3),[4](#ref4)]. Therefore, this update aims to address the challenges surrounding diagnosis and sepsis treatment, given early intervention has proven to significantly mitigate mortality.
+
+This academic review aims to critically evaluate the updated NG51 guidelines on early recognition and sepsis outcomes in elderly patients, analysing the impact in this vulnerable patient demographic. The 2024 NG51 update holds positive implications for sepsis outcomes, however, some limitations remain unresolved since its original publication in 2016. Given limited progress to improve outcomes in recent years, this review will propose original recommendations for research and updates for future guideline amendments.
+
+The 2024 NG51 update amends important considerations involving recognising sepsis early. Firstly, whilst sepsis is typically suspected in patients recording a temperature &gt; 39 °C or &lt; 36 °C, some septic patients will record normal body temperature, previously including elderly patients, infants, cancer patients and severe sepsis patients. The 2024 update includes patients with spinal cord injuries, thus increasing vigilance for potential hidden cases of sepsis.
+
+NG51 includes further details informing early antibiotic treatment. Evidence highlights prescribing antibiotics within the first hour of suspecting sepsis is crucial for successful recovery. From 2024, ambulance staff should administer antibiotics if the hospital transfer time exceeds one hour and if the patient meets any high-risk criteria, minimising delayed treatment. Outlined are the high-risk criteria for patients aged &gt; 12 years: New altered mental state, respiratory rate &gt; 25 bpm, requiring &gt; 40% oxygen delivery to maintain SaO 2 &gt; 92% (SaO 2 &gt; 88% in COPD), systolic BP &lt; 90 mmHg (alternatively &gt; 40 mmHg below their normal systolic pressure), heart rate &gt; 130 bpm, no urine output in previous 18 hours, cyanosis, mottled/ashen skin.
+
+Prior to the 2024 update, research at James Paget University Hospital discovered the significance of early antibiotic administration. The trust increased the number of patients receiving antibiotics within one hour of suspecting sepsis from 63% to 87%. Subsequently, sepsis mortality decreased by 2.4% and admission length decreased by 3.3 days \[[5](#ref5)]. Thus, promoting early antibiotic treatment in the updated NG51 guidelines aims to reduce mortality rates and hospitalisation, enhancing patient reintegration into society and improving outcomes.
+
+The most significant update is introducing the National Early Warning Score (NEWS2) for use in hospital, mental health and ambulance settings. Early warning scores assess patient deterioration, monitoring: temperature, heart rate, respiratory rate, oxygen saturation, blood pressure, consciousness level \[[6](#ref6)].
+
+A normal parameter scores 0, whilst the maximum score of 3 for a single parameter indicates increased risk of organ dysfunction \[[7](#ref7)]. NEWS2 facilitates regular vital sign monitoring, providing a visible trajectory of deterioration. Following recommendations by the Academy of Medical Royal Colleges in 2022, proposing “NEWS2 should be used to supplement clinical judgement to identify adult patients with suspected sepsis”, using NEWS2 allows stratification of patients into risk categories, shown in Table 1 \[[8](#ref8)].
+
+Table 1: Stratification of patients into risk categories using NEWS2 \[[8](#ref8)]. [View Table 1](https://clinmedjournals.org/articles/ijccem/international-journal-of-critical-care-and-emergency-medicine-ijccem-11-168.php/ijccem-11-168-table1.html)
+
+This intervention supports clinical decision-making by providing additional time for information gathering for a more precise diagnosis. This simultaneously benefits clinicians with clear frameworks to plan the most appropriate treatment pathway, and enhances patient outcomes by promoting antimicrobial stewardship, limiting excessive antibiotics, thus reducing antibiotic resistance.
+
+Currently, 100% of ambulance trusts use NEWS2 for initial assessment, contrasting 76% of acu
+
+--- FUENTE WEB ---
+Título: Sepsis | ACEP
+URL: https://www.acep.org/by-medical-focus/sepsis
+Score: 0.7348813
+
+Texto:
+ACEP ID:
+
+Sept. 9, 2021: **ACEP signed on to a letter to the National Quality Forum calling on SEP-1 *NOT* to be re-endorsed unless it is revised.** ACEP is joined in this endorsement by Infectious Diseases Society of America, American Hospital Association, the Pediatric Infectious Disease Society, Society for Healthcare Epidemiology of America, Society of Hospital Medicine, and Society of Infectious Disease Pharmacists.  
+The [comment letter](https://www.acep.org/siteassets/sites/acep/media/by-medical-focus/sepsis/sep-1-comments-to-nqf-9-9-21-sepsis.pdf) suggests revisions that would accomplish the following goals:
+
+**View the full [comment letter](https://www.acep.org/siteassets/sites/acep/media/by-medical-focus/sepsis/sep-1-comments-to-nqf-9-9-21-sepsis.pdf) that goes into greater detail on each of these goals.**
+
+In April, the multispecialty task force convened by ACEP in 2019 published its new sepsis guidelines, “[Early Care of Adults With Suspected Sepsis in the Emergency Department and Out-of-Hospital Environment: A Consensus-Based Task Force Report](https://www.annemergmed.com/article/S0196-0644%2821%2900117-7/fulltext)” in *Annals of Emergency Medicine*. The report covers principles of early sepsis recognition, initial care steps in the ED and out-of-hospital environments, titration of care and related controversies. It has been endorsed by the American Academy of Emergency Medicine, the American College of Osteopathic Emergency Physicians, the American Osteopathic Board of Emergency Medicine, the Association of Academic Chairs of Emergency Medicine, the Council of Emergency Medicine Residency Directors, the Emergency Medicine Residents’ Association, the Emergency Nurses Association, the National Association of EMS Physicians, the Infectious Diseases Society of America, the Society for Academic Emergency Medicine, the Society of Critical Care Medicine, and the Society of Hospital Medicine.
+
+**Note:** The [DART tool](https://poctools.acep.org/POCTool/3e79bc6f-1007-458d-b309-09f25bc0f462) has been updated to reflect these new guidelines. [Developed by the ACEP Expert Panel on Sepsis.](https://poctools.acep.org/POCTool/3e79bc6f-1007-458d-b309-09f25bc0f462)
+
+![](https://www.acep.org/siteassets/sites/acep/media/dart/dart_logo.png)
+
+Sepsis Guidelines and Materials
+
+![](https://www.acep.org/siteassets/sites/acep/media/sections-logos/small/qipslogo_sm.png)
+
+![](https://www.acep.org/siteassets/sites/acep/media/sections-logos/small/criticalcare_logo.png)
+
+--- FUENTE WEB ---
+Título: Early Recognition and Management of Sepsis in Adults: The First Six Hours | AFP
+URL: https://www.aafp.org/afp/2013/0701/p44
+Score: 0.6955449
+
+Texto:
+Sepsis is a complication of severe infection characterized by a systemic inflammatory response. Mortality rates from sepsis range between 25% to 30% for severe sepsis and 40% to 70% for septic shock. The clinical presentation of sepsis is highly variable depending on the etiology. The most common sites of infection are the respiratory, genitourinary, and gastrointestinal systems, as well as the skin and soft tissue. Fever is often the first manifestation of sepsis, with pneumonia being the most common presentation leading to sepsis. Early goal-directed therapy completed within the first six hours of sepsis recognition significantly decreases in-hospital mortality. Initial management includes respiratory stabilization followed by aggressive fluid resuscitation. Vasopressor therapy is indicated when fluid resuscitation fails to restore adequate mean arterial pressure and organ perfusion. Early antibiotic therapy can improve clinical outcomes, and should be given within one hour of suspected sepsis. Blood product therapy may be required in some cases to correct coagulopathy and anemia, and to improve the central venous oxygen saturation. Insulin therapy may be required to maintain serum glucose levels less than 180 mg per dL. Initiation of low-dose corticosteroids may further improve survival in patients with septic shock that does not respond to vasopressor therapy. Timely initiation of evidence-based protocols should improve sepsis outcomes.
+
+Sepsis is a life-threatening inflammatory disorder and the immune system's response to infection. It affects more than 750,000 persons annually, with a prevalence of three cases per 1,000 persons.[1](#afp20130701p44-b1) Advances in pharmacotherapy and supportive care have improved survival rates; however, mortality rates remain between 25% to 30% for severe sepsis and 40% to 70% for septic shock. Sepsis is responsible for 20% of all in-hospital deaths each year (210,000), which equals the number of annual deaths from acute myocardial infarction.[2](#afp20130701p44-b2),[3](#afp20130701p44-b3)
+
+### SORT: KEY RECOMMENDATIONS FOR PRACTICE
+
+![](https://dgnvxbcc3-res.cloudinary.com/image/upload/v1773083058/Journals/Automation/AFP/2013/0701/p44-ut1-gif.gif)
+
+| *Clinical recommendation* | *Evidence rating* | *References* |
+|---|---|---|
+| Fluid resuscitation is the initial treatment for hypotension in patients with septic shock. | A | [9](#afp20130701p44-b9), [16](#afp20130701p44-b16), [17](#afp20130701p44-b17) |
+| Vasopressor therapy should be initiated in patients with sepsis when fluid resuscitation fails to restore mean arterial pressure (greater than 65 mm Hg) or continued organ hypoperfusion. | B | [9](#afp20130701p44-b9), [23](#afp20130701p44-b23), [25](#afp20130701p44-b25) |
+| Antibiotic therapy should be administered within one hour in patients with suspected sepsis. | B | [11](#afp20130701p44-b11), [23](#afp20130701p44-b23), [29](#afp20130701p44-b29), [31](#afp20130701p44-b31) |
+| Sepsis care bundle protocols decrease sepsis mortality and should be implemented in medical centers. | A | [15](#afp20130701p44-b15), [23](#afp20130701p44-b23), [39](#afp20130701p44-b39), [43](#afp20130701p44-b43) |
+
+*A = consistent, good-quality patient-oriented evidence; B = inconsistent or limited-quality patient-oriented evidence; C = consensus, disease-oriented evidence, usual practice, expert opinion, or case series. For information about the SORT evidence rating system, go to [https://www.aafp.org/afpsort](https://www.aafp.org/afpsort)*.
+
+## Defining Sepsis
+
+The American College of Chest Physicians and Society of Critical Care Medicine classify the continuum of an inflammatory response to microorganisms as systemic inflammatory response syndrome, sepsis, severe sepsis, and septic shock[4](#afp20130701p44-b4),[5](#afp20130701p44-b5)*([Table 1](#afp20130701p44-t1)*6*)*. Systemic inflammatory response syndrome is identified when two of the four criteria (fever, tachycardia, tachypnea, and leukocytosis or leukopenia) are met. It occasionally occurs in the absence of an infection, such as in autoimmune syndromes, vasculitis, pancreatitis, burns, trauma, or surgery.[6](#afp20130701p44-b6) Sepsis is the presence of an infection in association with systemic inflammatory response syndrome, although some patients with sepsis may not meet the criteria for systemic inflammatory response syndrome.
+
+### Table 1. Definitions of Diseases
+
+![](https://dgnvxbcc3-res.cloudinary.com/image/upload/v1773083043/Journals/Automation/AFP/2013/0701/p44-t1-gif.gif)
+
+|  |  |  |
+|---|---|---|
+| Systemic inflammatory response syndrome | Two or more of the following: |  |
+|  |  | Body temperature &gt; 38.5°C or &lt; 35.0°C |
+|  |  | Heart rate &gt; 90 beats per minute |
+|  |  | Respiratory rate &gt; 20 breaths per minute or arterial CO2 tension &lt; 32 mm Hg or need for mechanical ventilation |
+|  |  | White blood cell count &gt; 12,000/mm3 or &lt; 4,000/mm3 or immature forms &gt; 10% |
+| Sepsis | Systemic inflammatory response syndrome and documented infection (culture or gram stain of blood, sputum, urine, or normally sterile body fluid positive for pathogenic microorganism; or focus of infection identified by visual inspection—e.g., ruptured bowel with free air or bowel contents found in abdomen at surgery, wound with purulent discharge) |  |
+| Severe sepsis | Sepsis and at least one sign of organ hypoperfusion or organ dysfunction: |  |
+|  |  | Areas of mottled skin |
+|  |  | Capillary refilling time ≥ 3 s |
+|  |  | Urinary output &lt; 0.5 mL/kg for at least 1 h or renal replacement therapy |
+|  |  | Lactates &gt; 2 mmol/L |
+|  |  | Abrupt change in mental status or abnormal electroencephalogram |
+|  |  | Platelet counts &lt; 100,000/mL or disseminated intravascular coagulation |
+|  |  | Acute lung injury—acute respiratory distress syndrome |
+|  |  | Cardiac dysfunction (echocardiography) |
+| Septic shock | Severe sepsis and one of: |  |
+|  | Systemic mean blood pressure of &lt; 60 mm Hg (&lt;
+
+--- FUENTE WEB ---
+Título: Hour-1 Sepsis Bundle: Updated Evidence
+URL: https://www.mdpi.com/2077-0383/15/15/6049
+Score: 0.694199
+
+Texto:
+## Abstract
+
+Sepsis and septic shock remain leading causes of disability, mortality and healthcare utilization worldwide. Increasing evidence has established sepsis as a time-dependent emergency in which delays in diagnosis and treatment are associated with worsening organ dysfunction and increased mortality. To standardize early management, the Surviving Sepsis Campaign (SSC) developed evidence-based care bundles, culminating in the current Hour-1 Bundle, which emphasizes rapid implementation of key diagnostic and therapeutic interventions. This narrative review critically examines the scientific rationale, clinical evidence, implementation challenges, and future perspectives surrounding the SSC Hour-1 Bundle. Lactate remains a valuable marker of illness severity and treatment response, although its interpretation requires consideration of multiple non-hypoperfusion-related mechanisms. Blood cultures represent the microbiological gold standard, while emerging rapid diagnostic technologies are transforming pathogen identification and antimicrobial stewardship. Early effective antimicrobial therapy remains strongly associated with improved outcomes, although balancing prompt treatment with antimicrobial stewardship remains challenging. Fluid resuscitation strategies have evolved from fixed-volume approaches toward individualized assessment of fluid responsiveness and tolerance, whereas early vasopressor initiation is increasingly recognized as complementary to fluid administration. Although observational studies frequently associate bundle adherence with improved outcomes, real-world compliance remains variable and evidence supporting strict one-hour completion targets remains heterogeneous. Future developments are expected to move beyond standardized protocols toward personalized sepsis management integrating rapid diagnostics, immune phenotyping, advanced haemodynamic monitoring, and artificial intelligence-driven clinical decision support. These innovations may enable more precise therapeutic strategies while preserving the fundamental principles of sepsis management, that remain the cornerstone of contemporary sepsis care.
+
+## 1. Introduction
+
+Sepsis and septic shock remain major causes of morbidity, mortality and healthcare utilization worldwide \[1], accounting for a substantial proportion of intensive care unit (ICU) admissions \[2]. Despite significant advances in critical care, sepsis continues to be associated with high short- and long-term mortality, prolonged hospitalization, and considerable economic burden. The heterogeneous host response to infection, ranging from excessive inflammation to profound immune dysfunction, contributes to the complexity of diagnosis and management and remains a major challenge for clinicians \[3,4].
+
+Over the last two decades, accumulating evidence has demonstrated that sepsis is a time-dependent medical emergency, as delays in recognition and treatment have consistently been associated with worsening organ dysfunction and increased mortality \[2,5,6]. Early administration of appropriate antimicrobials \[7,8], timely and effective control of source of infection \[6], prompt implementation of supportive measures including adequate haemodynamic resuscitation, have therefore become central components of modern sepsis care \[2]. This evidence has driven the development of standardized care pathways aimed at improving the consistency and timeliness of clinical interventions.
+
+The Surviving Sepsis Campaign (SSC) introduced sepsis bundles to translate evidence-based recommendations into bedside practice and facilitate quality improvement initiatives \[2]. Initially structured as the 24 h bundle in 2004 \[9], followed by the 6 h and 3 h bundles in 2012 \[10], these recommendations evolved into the Hour-1 Bundle in 2018 \[11], emphasizing the prompt implementation of key diagnostic and therapeutic interventions following recognition of sepsis or septic shock. Although the Hour-1 Bundle \[11] remains a practical framework for early sepsis management, the 2026 SSC guidelines \[2] formulate evidence-based recommendations for each intervention individually, acknowledging differences in the strength and certainty of the supporting evidence. Accordingly, the current guidelines continue to recognize sepsis as a medical emergency requiring immediate recognition and treatment, while placing greater emphasis on clinical judgement and individualized management rather than rigid adherence to a universal one-hour timeline for every bundle component.
+
+This review critically examines the components of the SSC Hour-1 Bundle \[11], including lactate measurement, microbiological investigations, antimicrobial therapy, fluid resuscitation, and vasopressor support. Unlike the 2026 SSC guidelines \[2], which provide evidence-based recommendations for clinical practice, this narrative review is not intended to replace them. Instead, it critically appraises the rationale underpinning current recommendations, discusses areas of ongoing uncertainty and controversy, integrates emerging evidence relevant to clinical practice, and highlights knowledge gaps that may inform future research and subsequent guideline updates. Although the Hour-1 Bundle \[11] provides the conceptual framework for this review, selected complementary topics—including source control, immune profiling, immunomodulation, and artificial intelligence—are discussed insofar as they directly influence the delivery, optimization, and future evolution of early sepsis management. Finally, we examine real-world implementation, adherence, clinical performance, ongoing controversies, and future directions that may shape the next generation of sepsis care.
+
+## 2. Literature Search Strategy
+
+This narrative review was based on a non-systematic literature search conducted using PubMed/MEDLINE and Scopus. Relevant articles published in English up to 30 June 2026 were identified using combinations of the terms “sepsis”, “septic
+
+--- FUENTE WEB ---
+Título: Emergency Medicine Practice
+URL: https://www.ebmedicine.net/media_library/files/Sepsis-Emergency-Medicine-2025.pdf
+Score: 0.6845804
+
+Texto:
+**AUGUST 2025** | **VOLUME 27** | **ISSUE 8**
+
+# Emergency Medicine Practice
+
+##### Evidence-Based Education • Practical Application
+
+**CLINICAL CHALLENGES:**
+
+- **What are the most recent changes** **to sepsis and septic shock screening guidelines?**
+- **What are the current recommendations on sepsis treatment?**
+##### Authors
+
+##### Elisabeth H. W. Hwang, MD
+
+Assistant Professor of Military and Emergency Medicine, Uniformed Services University of the Health Sciences, Bethesda, MD
+
+##### Charles W. Hwang, MD, FACEP,
+
+##### FAEMS
+
+Associate Professor of Emergency Medicine and EMS, Department of Emergency Medicine, University of Florida Gainesville, Gainesville, FL
+
+##### Beulah Augustin, MD
+
+Assistant Clinical Professor, Department of Emergency Medicine, University of Florida Gainesville, Gainesville, FL
+
+##### Faheem W. Guirgis, MD, FACEP
+
+Professor and Vice Chair of Research, Department of Emergency Medicine, University of Florida Gainesville, Gainesville, FL
+
+##### Lauren P. Black, MD, MPH
+
+Assistant Professor, Department of Emergency Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL
+
+##### Peer Reviewers
+
+##### Neil K. Dasgupta, MD, FAAEM
+
+Vice Chair/Program Director, Department of Emergency Medicine, Nassau University Medical Center, East Meadow, NY; Clinical Associate Professor of Emergency Medicine, New York Institute of Technology College of Osteopathic Medicine, New York, NY
+
+##### Chad M. Meyers, MD
+
+Associate Professor, Clinical Emergency Medicine, Icahn School of Medicine at Mount Sinai; Chief, Division of Emergency Critical Care, Mount Sinai Health System; Director, Emergency Critical Care, Elmhurst Hospital Center, New York, NY Prior to beginning this activity, see “CME Information” on page 2.
+
+#### Updates and Controversies in the Early Management of
+
+#### Sepsis and Septic Shock
+
+n **Abstract** Sepsis is a common life-threatening condition that requires early recognition and prompt management. Diagnosis and treatment of sepsis and septic shock are fundamental for emergency clinicians. Optimal sepsis management includes prompt identification of early signs of sepsis and septic shock, hemodynamic optimization, knowledge of clinical and laboratory indicators of subtle and overt organ dysfunction, and prompt infection source identification and control. This structured review summarizes and evaluates the most recent literature on the management of sepsis, focusing on the current evidence, guidelines, and protocols.
+
+**For online For mobile access: app access:**
+
+##### Prior to beginning this activity, see “CME Information” on page 2. EBMEDICINE.NET
+
+##### CME Information
+
+**Date of Original Release:** August 1, 2025. Date of most recent review: July 10, 2025. Termination date: August 1, 2028. **Accreditation:** EB Medicine is accredited by the Accreditation Council for Continuing Medical Education (ACCME) to provide continuing medical education for physicians. **Credit Designation:** EB Medicine designates this enduring material for a maximum of 4 AMA PRA Category 1 CreditsTM. Physicians should claim only the credit commensurate with the extent of their participation in the activity. **Specialty CME:** Included as part of the 4 credits, this CME activity is eligible for 2 Infectious Disease and 2 Pharmacology CME credits, subject to your state and institutional approval. For more information, call Customer Service at 678-366-7933. **ACEP Accreditation:** *Emergency Medicine Practice* is approved by the American College of Emergency Physicians for 48 hours of ACEP Category I credit per annual subscription. **AAFP Accreditation:** The AAFP has reviewed *Emergency Medicine Practice*, and deemed it acceptable for AAFP credit. Term of approval is from 07/01/2025 to 06/30/2026. Physicians should claim only the credit commensurate with the extent of their participation in the activity. This session, Updates and Controversies in the Early Management of Sepsis and Septic Shock, is approved for 4.0 enduring material AAFP Prescribed credits. **AOA Accreditation:** Emergency Medicine Practice is eligible for 4 Category 2-B credit hours per issue by the American Osteopathic Association. **Needs Assessment:** The need for this educational activity was determined by a practice gap analysis; a survey of medical staff, including the editorial board of this publication; review of morbidity and mortality data from the CDC, AHA, NCHS, and ACEP; and evaluation responses from prior educational activities for emergency physicians. **Target Audience:** This enduring material is designed for emergency medicine physicians, physician assistants, nurse practitioners, and residents. **Goals:** Upon completion of this activity, you should be able to: (1) identify areas in practice that require modification to be consistent with current evidence in order to improve competence and performance; (2) develop strategies to accurately diagnose and treat both common and critical ED presentations; and (3) demonstrate informed medical decision-making based on the strongest clinical evidence. **CME Objectives:** Upon completion of this activity, you should be able to: (1) describe criteria and scoring systems for early recognition of sepsis in patients presenting with signs and symptoms of infection; (2) explain specific recommendations for early management of sepsis and septic shock; and (3) describe and evaluate the evidence basis for sepsis management strategies. **Discussion of Investigational Information:** As part of the activity, faculty may be presenting investigational information about pharmaceutical products that is outside Food and Drug Administration approved labeling. Information presented as part of this activity is intended solely as continuing medical education and is not intended to promote off-label use of any pharmaceutical product. **Disclosure:** It is the policy of EB Medicine to ensure objectivity, balance, independence, transparency, and scientific rigor in all CME ac
+
+--- FUENTE WEB ---
+Título: Challenges in early detection and prognostication of sepsis: new approaches from the emergency department and intensive care unit
+URL: https://www.sciencedirect.com/science/article/pii/S2589537026001112
+Score: 0.6662797
+
+Texto:
+# Challenges in early detection and prognostication of sepsis: new approaches from the emergency department and intensive care unit
+
+[Skip to main content](https://www.sciencedirect.com/science/article/pii/S2589537026001112#screen-reader-main-content)[Skip to article](https://www.sciencedirect.com/science/article/pii/S2589537026001112#screen-reader-main-title)
+
+[![Image 2: Elsevier logo](https://www.sciencedirect.com/shared-assets/24/images/elsevier-non-solus-new-grey.svg)](https://www.sciencedirect.com/)
+
+*   [Journals & Books](https://www.sciencedirect.com/browse/journals-and-books)
+
+*   Help   
+*   [Search](https://www.sciencedirect.com/search) 
+
+[My account](https://www.sciencedirect.com/user/login?targetURL=%2Fscience%2Farticle%2Fpii%2FS2589537026001112&from=globalheader)
+
+[Sign in](https://www.sciencedirect.com/user/institution/login?targetURL=%2Fscience%2Farticle%2Fpii%2FS2589537026001112)
+
+*   [View**PDF**](https://www.sciencedirect.com/science/article/pii/S2589537026001112/pdfft?md5=8137443e19cb6e7d830e05d134dd3779&pid=1-s2.0-S2589537026001112-main.pdf)
+*   Download full issue
+
+Search ScienceDirect 
+
+[![Image 3: Elsevier](https://www.sciencedirect.com/us-east-1/prod/c758b2554fc6883471a043f73e706f88723eacbf/image/elsevier-non-solus.svg)](https://www.sciencedirect.com/journal/eclinicalmedicine "Go to eClinicalMedicine on ScienceDirect")
+
+## [eClinicalMedicine](https://www.sciencedirect.com/journal/eclinicalmedicine "Go to eClinicalMedicine on ScienceDirect")
+
+[Volume 94](https://www.sciencedirect.com/journal/eclinicalmedicine/vol/94/suppl/C "Go to table of contents for this volume/issue"), April 2026, 103864
+
+[![Image 4: eClinicalMedicine](https://ars.els-cdn.com/content/image/1-s2.0-S2589537026X2003X-cov150h.gif)](https://www.sciencedirect.com/journal/eclinicalmedicine/vol/94/suppl/C)
+
+# Review
+
+Challenges in early detection and prognostication of sepsis: new approaches from the emergency department and intensive care unit
+
+Author links open overlay panel Thomas Lafon a b, Melanie Weingart c, Julien Vaidie b d, [Carolyn S.Calfee c](https://www.sciencedirect.com/author/9535168300/carolyn-s-calfee), [Shevin T.Jacob e f](https://www.sciencedirect.com/author/23568269600/shevin-t-jacob), [Yonathan Freund g h](https://www.sciencedirect.com/author/36128479400/yonathan-freund), [Nathan I.Shapiro i](https://www.sciencedirect.com/author/7103180208/nathan-i-shapiro), [Olivier Barraud b j](https://www.sciencedirect.com/author/36149878500/o-barraud), [Guillaume Monneret k l](https://www.sciencedirect.com/author/7003291558/guillaume-monneret), [Tom van der Poll m](https://www.sciencedirect.com/author/7101676266/tom-van-der-poll), Yeleen Fromage b, [Bruno François b d j](https://www.sciencedirect.com/author/8635472700/bruno-francois)
+
+Show more
+
+Add to Mendeley
+
+Share
+
+Cite
+
+[https://doi.org/10.1016/j.eclinm.2026.103864](https://doi.org/10.1016/j.eclinm.2026.103864 "Persistent link using digital object identifier")[Get rights and content](https://s100.copyright.com/AppDispatchServlet?publisherName=ELS&contentID=S2589537026001112&orderBeanReset=true)View accessibility information
+
+Under a Creative Commons [license](http://creativecommons.org/licenses/by-nc/4.0/)
+
+Open access
+
+## Summary
+
+In this narrative review, we aimed to provide a comprehensive overview of emerging diagnostic strategies and precision medicine approaches in sepsis, while explicitly acknowledging the heterogeneity of clinical contexts. In the Emergency Department (ED), timely recognition of infection and sepsis represents one of the most frequent and challenging tasks, which may delay management directly increasing morbidity and mortality. Even if very popular and widely used, traditional scores and routine biomarkers remain of limited interest to confirm diagnosis and predict deterioration. Nevertheless, emerging point-of-care tools hold promise such as “real-time microbiology”, bedside immune profiling, and echocardiography for on-time hemodynamic phenotyping. More advanced strategies, such as omics technologies and transcriptomic signatures, offer deeper biological precision, while machine learning and artificial intelligence can integrate high-dimensional ED data to anticipate deterioration and capture the dynamic evolution of sepsis subphenotypes. Many of these tools are already feasible at the bedside and only await integration into routine ED workflows. Embedding them within dedicated sepsis pathways and multidisciplinary teams could optimize global patient care and accelerate the transition toward precision medicine in acute sepsis. Sustainable improvements in sepsis outcomes will most likely not come from isolated devices but from their integration into coordinated and sepsis-specific pathways.
+
+*   [Previous article in issue](https://www.sciencedirect.com/science/article/pii/S2589537026000830)
+*   [Next article in issue](https://www.sciencedirect.com/science/article/pii/S2589537026001276)
+
+## Keywords
+
+Sepsis
+
+Diagnosis
+
+Artificial intelligence
+
+Phenotypes
+
+Emergency department
+
+Sorry, something went wrong. Please try again and make sure cookies are enabled
+
+Recommended articles
+
+## Cited by (0)
+
+© 2026 The Author(s). Published by Elsevier Ltd.
+
+## Recommended articles
+
+Recommended articles cannot be displayed at this time.
+
+## Article Metrics
+
+### Citations
+
+*   Citation Indexes 10
+
+### Captures
+
+*   Mendeley Readers 44
+
+![Image 5: PlumX Metrics Logo](https://www.sciencedirect.com/us-east-1/prod/c758b2554fc6883471a043f73e706f88723eacbf/logo/plumx-logo.png)[View details](https://plumx.elsevier.com/plum/a/?doi=10.1016%2Fj.eclinm.2026.103864&theme=plum-sciencedirect-theme&hideUsage=true)
+
+[![Image 6: Elsevier logo with wordmark](https://www.sciencedirect.com/shared-assets/47/images/elsevier-non-solus-new-with-wordmark.svg)](https://www.elsevier.com/)
+
+*   [About ScienceDirect](https://www.elsevier.com/solutions/sciencedirect)
+*   [Remote access](https://www.sciencedirect.com/user/institution/login?targetURL=%2Fscience%
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada

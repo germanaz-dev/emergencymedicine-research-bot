@@ -1,0 +1,106 @@
+[
+  {
+    "pmid": "43103198",
+    "title": "Sepsis response team architecture in the emergency department: A systematic review of process reliability and patient outcomes.",
+    "journal": "The American journal of emergency medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ajem.2026.11.031",
+    "abstract": "Implementation gaps in emergency departments remain substantial despite widespread dissemination of evidence-based sepsis bundles. Early recognition and timely initiation of evidence-based interventions while engaging front line staff are critical to improving outcomes, yet the contribution of organized sepsis response teams remains incompletely understood. To evaluate the impact of sepsis teams on the four main items of sepsis bundle compliance in the ED and clinical outcomes of sepsis patients. A systematic review done according to PRISMA 2020 guidelines was conductedincluding studies between 2010 and 2025 that evaluated team organizational interventions in adult emergency department settings. The searches were performed in PubMed, Cochrane Library (CENTRAL), Scopus, and CINAHL databases, supplemented by gray literature sources. The primary outcome was adherence to the sepsis bundle (lactate measurement, blood culture, antibiotic administration, fluid resuscitation). Secondary outcomes include length of stay, hospital and ICU mortality and resource utilization. A qualitative narrative synthesis was adopted given heterogeneity in study designs. 19 studies met the inclusion criteria. Interventions were grouped inductively in four categories based on 1) sepsis identification; 2) team activation; 3) task delegation, and 4) treatment delivery. Sepsis response teams and nurse-driven protocols were associated with improved bundle adherence and shorter time to antibiotics, particularly in settings with low baseline compliance. Effects on clinical outcomes such as mortality, ICU admission, and length of stay were inconsistent across studies. There was no data on the long-term sustainability of teams' training and impact on the outcomes. Sepsis response teams appear to improve the reliability and timeliness of evidence-based care, especially in lactate measurement, blood cultures, antibiotics, and fluids. However, the effects on mortality, ICU admission, length of stay, and costs are inconsistent, maybe due to large variations in team composition, activation criteria, authority, training, and sustainability. Future studies should preferentially adopt the Sepsis-3 definitions, and include a clear description of the team, and evaluate impacts by severity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103198/"
+  },
+  {
+    "pmid": "43090808",
+    "title": "Interference of Type 2 Diabetes Mellitus in the Early Diagnosis of Sepsis: Clinical Challenges and Biomarkers.",
+    "journal": "Journal of clinical medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.3390/nu15183973",
+    "abstract": "Background/Objectives: Type 2 diabetes mellitus (T2DM) increases the risk of infection and sepsis while modifying host immune responses, clinical presentation, and biomarker performance. This review summarizes the mechanisms through which T2DM interferes with early sepsis recognition and evaluates conventional and emerging biomarkers in this population. Methods: A narrative literature review was conducted using PubMed/MEDLINE, Scopus, and Web of Science, complemented by Google Scholar. Original studies, systematic reviews, meta-analyses, and international guidelines addressing T2DM, sepsis, immune dysfunction, and sepsis biomarkers were critically analyzed. Results: Chronic hyperglycemia induces immune dysregulation, endothelial dysfunction, and low-grade inflammation, resulting in atypical infection presentations. However, evidence that T2DM reduces the diagnostic performance of clinical screening tools remains limited. Baseline elevations and altered kinetics of C-reactive protein, procalcitonin, interleukin-6, and other inflammatory biomarkers may reduce diagnostic specificity, although diabetes-specific accuracy data are scarce. Lactate retains prognostic value but requires cautious interpretation in diabetic ketoacidosis and metabolic disturbances, which may increase levels independently of sepsis. Emerging biomarkers, including presepsin, pro-adrenomedullin, soluble urokinase plasminogen activator receptor, cell-free DNA, and 16S rRNA, show potential, although evidence in diabetic populations remains limited. Conclusions: T2DM represents a context in sepsis that requires biomarker interpretation. Biomarkers should be interpreted alongside clinical and metabolic findings and according to their intended purpose, distinguishing infection assessment from organ dysfunction and prognostic evaluation. Multimarker strategies integrating clinical, metabolic, and laboratory data may improve early sepsis recognition; however, validation studies involving patients with T2DM are needed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43090808/"
+  },
+  {
+    "pmid": "43075279",
+    "title": "Cutaneous warning signs of cardiac implantable electronic device infection: a pictorial guide for clinicians.",
+    "journal": "Frontiers in cardiovascular medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1161/CIRCEP.126.014850.",
+    "abstract": "Cardiac implantable electronic device (CIED) infections are potentially life-threatening complications of pacemakers, implantable cardioverter-defibrillators, and cardiac resynchronization therapy devices. Although fever, bacteremia, and infective endocarditis may occur, the earliest-and sometimes only-manifestations are cutaneous abnormalities overlying the generator pocket. These findings may be subtle and mistaken for postoperative changes, hematoma, contact dermatitis, mechanical irritation, or impaired wound healing. Because patients may initially present to general practitioners, internists, emergency physicians, or dermatologists, early recognition is essential. This pictorial review illustrates the spectrum of cutaneous manifestations of CIED infection, ranging from localized erythema, swelling, pain, and delayed wound healing to erosion, sinus tract formation, purulent drainage, necrosis, and hardware exposure. It also highlights practical warning signs, appropriate referral pathways, and interventions that should be avoided before specialist assessment. Infection may extend from the pocket along the intravascular leads to the bloodstream and cardiac structures, leading to bacteremia, endocarditis, sepsis, and death. Any persistent or progressive abnormality over a CIED pocket warrants prompt evaluation, whereas purulent drainage, sinus formation, or hardware exposure should be considered evidence of device infection and require urgent electrophysiology assessment, even in the absence of systemic symptoms.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43075279/"
+  },
+  {
+    "pmid": "42956713",
+    "title": "Rural Pathologies: A Late Presentation Special.",
+    "journal": "Emergency medicine Australasia : EMA",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1111/1742-6723.70381",
+    "abstract": "Patients in rural and remote Australia often present later and with more advanced disease compared to major and regional cities. Drawing on experience as a junior doctor in the Cape and in rural emergency departments, this article explores how geographic isolation, limited resources, health literacy challenges and inequities in access shape these presentations. Cases include a critically unwell patient managed overnight in a makeshift intensive care bay when weather delayed retrieval, a family of young children with Norwegian Scabies, and a partial finger amputation complicated by weekend staffing shortages. The article reviews Australian evidence on sepsis, scabies and its link to rheumatic heart disease and trauma outcomes, all of which tend to be more challenging to manage. Timely care in rural and remote communities depends on early recognition, clear communication and close collaboration between rural generalists, FACEMs, retrieval services and specialist teams.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42956713/"
+  },
+  {
+    "pmid": "42939783",
+    "title": "Spleen Tyrosine Kinase in Malignancies and Sepsis: Pathophysiological Roles and Biomarker Potential-A Narrative Review.",
+    "journal": "Biomolecules",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.3390/biomedicines14061271",
+    "abstract": "Spleen tyrosine kinase is a non-receptor tyrosine kinase that couples receptor engagement to cellular survival, immune responses, and tissue injury. This narrative review compares its biology in malignancies and sepsis to examine how cellular compartment, receptor architecture, activation state, and signaling duration alter the meaning of a common signaling hub. A structured narrative search of PubMed/MEDLINE, Scopus, and Web of Science covered English-language publications from January 2000 to August 2026, supplemented by older seminal studies. In several hematological malignancies, sustained receptor signaling or oncogenic cooperation supports malignant-cell persistence; solid tumors show both tumor-promoting and tumor-suppressive functions. In sepsis, dynamically changing immune and vascular responses link spleen tyrosine kinase to pathogen recognition, inflammatory and oxidative responses, endothelial dysfunction, and organ injury. Oncology includes mechanistic studies, human cohorts, and early clinical therapeutic trials, whereas sepsis evidence remains predominantly experimental, with limited human observational and ex vivo validation. Transcript abundance, total protein, and phosphorylation are distinct biomarker endpoints whose interpretation requires identification of the cellular source and sampling context. Kinase inhibitors have shown clinical activity in selected malignancies and protection in experimental sepsis, but these findings do not establish a validated predictive biomarker or clinical efficacy in sepsis. Translation requires disease-specific validation, standardized cellular assessment, and attention to treatment timing and preservation of host defense.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42939783/"
+  },
+  {
+    "pmid": "42846226",
+    "title": "Septic shock in the era of precision medicine: rethinking fluids, vasopressors, and immunomodulation.",
+    "journal": "Frontiers in medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1186/s13054-024-05020-z",
+    "abstract": "Septic shock remains a high-mortality syndrome despite advances in early recognition, antimicrobial therapy, source control, and protocolized resuscitation. A major limitation of current practice is that septic shock is often managed as a single clinical entity, whereas patients meeting the same diagnostic criteria may differ substantially in hemodynamic phenotype, endothelial injury, microcirculatory function, immune state, coagulation activation, fluid tolerance, and vasopressor responsiveness. These differences help explain why biologically plausible therapies frequently fail when tested in unselected populations. This narrative review synthesizes evidence supporting a precision-oriented approach to septic shock across three therapeutic domains-fluid therapy, vasopressor support, and immunomodulation-supported by two cross-cutting precision layers: biological phenotyping and bedside precision tools. We distinguish bedside clinical phenotypes from biological endotypes and explain how this framework can refine resuscitation decisions. Fluid therapy is reframed as a titrated intervention requiring assessment of both fluid responsiveness and fluid tolerance. Vasopressor therapy is discussed beyond a uniform mean arterial pressure target, with emphasis on timing, agent selection, tissue perfusion, and individualized weaning. Immune, endothelial, and coagulation phenotyping are presented as biological bridges between bedside physiology and targeted therapy, while immunomodulation is considered a promising but still investigational frontier requiring patient stratification. Finally, we propose a pragmatic precision-resuscitation framework that integrates lactate kinetics, capillary refill time, point-of-care ultrasound, congestion assessment, and immune/endothelial biomarkers where available. Precision care should not delay time-critical sepsis interventions; rather, it should mature protocolized management into a dynamic process of early treatment, repeated reassessment, and phenotype-directed adjustment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42846226/"
+  },
+  {
+    "pmid": "42796359",
+    "title": "Contemporary Evidence on Interhospital Neonatal Transport as a Potentially Sepsis-Relevant Care Interval: A Scoping Review.",
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "date": "2026",
+    "publication_types": [
+      "Scoping Review",
+      "Journal Article"
+    ],
+    "doi": "10.3390/children12040423",
+    "abstract": "Background and Objectives: Neonatal sepsis is time-sensitive, yet the role of interhospital transport in its early care pathway is poorly characterised. This scoping review systematically identified and classified contemporary neonatal transport variables, interventions, and organisational practices potentially relevant to early sepsis care, examined the evidentiary proximity of the available literature to neonatal sepsis, and identified priorities for direct investigation. Materials and Methods: PubMed/MEDLINE, Embase, Scopus, Web of Science, and the Cochrane Library were searched for English-language, peer-reviewed reports published from 1 January 2020 to 30 June 2026. Google Scholar, an academic search engine, and backward citation searching supplemented the database search. Two reviewers independently screened records; a third author charted data using a predefined matrix. Findings were reported according to PRISMA-ScR and synthesised descriptively because the mapping question and non-comparable concepts and outcomes did not support a pooled estimate. Results: Thirty-nine sources of evidence were included. They covered system organisation; respiratory and procedural stabilisation; haemodynamic, metabolic, and thermal management; medication and fluid use; adverse events; environmental exposures; and communication. Evidence was predominantly indirect: 24 sources were classified as indirect clinical, seven as indirect organisational, four as indirect technical, one as indirect experiential, and three as direct transport-process/indirect sepsis-outcome evidence. Few reports addressed infection-related processes, and none established that a transport intervention independently improved sepsis-specific outcomes. Antimicrobial timing, culture status, perfusion trajectories, and structured sepsis handover were rarely reported. Conclusions: Contemporary neonatal transport research identifies measurable care processes that may matter when sepsis is suspected, but the sepsis-specific effect of transport remains unproven. Prospective multicentre studies should directly link transport-phase processes with infection-defined populations and outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42796359/"
+  },
+  {
+    "pmid": "42794222",
+    "title": "Serum Cystatin C as an Early Predictive Biomarker for Acute Kidney Injury (AKI) in Neonates: A PRISMA-DTA Systematic Review.",
+    "journal": "Children (Basel, Switzerland)",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.3389/fped.2023.1270200",
+    "abstract": "Acute kidney injury (AKI) affects 12-40% of critically ill newborns and significantly increases mortality risk. Diagnosis currently relies on serum creatinine (sCr), which rises only after substantial renal damage, so early biomarkers are needed in this vulnerable population. Serum cystatin C (sCysC) is a candidate because it is produced at a constant rate by all nucleated cells. The study aimed to investigate the diagnostic performance of sCysC for early detection of neonatal AKI. This systematic review followed the PRISMA-DTA guidelines and is registered with PROSPERO (CRD420261302574). We searched four databases for studies measuring sCysC in neonates (0-28 days) with validated assays and creatinine-based AKI definitions as the reference standard. Studies were categorized by sampling timing as concurrent diagnostic or early predictive, and appraised with QUADAS-2 and QUIPS, respectively. Thirteen studies were included. In the early predictive group, sCysC was elevated at scheduled timepoints preceding creatinine-defined AKI, with AUC values of 0.670-1.000. The concurrent diagnostic studies reported sensitivities of 84.8-88.5%, specificities of 61.8-75.0%, and AUC values of 0.844-0.849. Reported cut-offs ranged from 0.60 to 2.87 mg/L, with one sepsis-associated AKI study reporting 9.4 mg/L. sCysC is a promising adjunctive biomarker whose earlier elevation may support earlier recognition of neonatal AKI. Standardized assays and validated population-specific thresholds are required before routine clinical use.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42794222/"
+  }
+]
