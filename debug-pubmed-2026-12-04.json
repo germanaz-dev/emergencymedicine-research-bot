@@ -1,0 +1,110 @@
+[
+  {
+    "pmid": "43121300",
+    "title": "Cerebral protective effect of selective head mild hypothermia combined with target vessel cold saline infusion on acute ischemic stroke patients undergoing endovascular mechanical thrombectomy: a randomized controlled trial.",
+    "journal": "Frontiers in neurology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.3389/fneur.2024.1408111",
+    "abstract": "Ischemia/reperfusion injury significantly contributes to poor outcomes in acute ischemic stroke (AIS) patients undergoing endovascular mechanical thrombectomy (EMT). This study investigates the neuroprotective effect of mild head hypothermia combined with cold saline infusion during EMT. This randomized controlled trial enrolled 73 patients with middle cerebral artery (MCA) M1 occlusion. Patients were randomized to either the hypothermia group (Group M), receiving mild head hypothermia plus cold saline infusion, or the control group (Group C), receiving standard EMT. The primary analysis was the change in NIHSS score from baseline (ΔNIHSS); the categorical total effective rate, pre-specified at trial registration, was retained as a secondary, exploratory endpoint. A total of 37 patients in Group M and 36 patients in Group C were included in the analysis, with 33 and 32 completing the 90-day follow-up, respectively. Group M showed significantly better outcomes than Group C, with lower NIHSS scores at postoperative day 4 (9.65 ± 6.03 vs. 13.06 ± 6.88, p = 0.027) and a higher effective treatment rate (81.1% vs. 47.2%, p = 0.002). At 90 days, mRS scores were similar between groups (p = 0.651), with comparable rates of good outcomes (mRS 0-2: 33.3% vs. 33.3%, p = 1.0). However, the rate of neurological deterioration within 90 days was lower in Group M (8.3% vs. 27.8%, p = 0.028). Target hypothermia was successfully achieved, as evidenced by significantly lower nasopharyngeal temperature (NPT) levels in Group M at target vessel (T1) and 15 min after successful thrombectomy (T2) (p < 0.001). No significant between-group differences were observed in S100β or NSE levels at any time point (all p > 0.05). Complication rates were similar. Neuroprotective effects could not be corroborated by the measured biomarkers, and infarct volume was not assessed. Mild head hypothermia combined with cold saline infusion was associated with improved early neurological recovery and reduced early neurological deterioration, without significantly improving long-term functional outcomes or increasing perioperative complications; however, the absence of a sham saline control precludes separating the effect of hypothermia from the mechanical flushing effect of intra-arterial saline. https://www.chictr.org.cn/searchprojEN.html, ChiCTR2200057982.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121300/"
+  },
+  {
+    "pmid": "43113812",
+    "title": "Rescue endovascular thrombectomy for early neurological deterioration in mild large vessel occlusion stroke: a meta-analysis.",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.1016/j.ijsu.2021.105906",
+    "abstract": "For patients with mild large vessel occlusion (LVO) ischemic stroke who experience early neurological deterioration (END) despite best medical therapy (BMT), rescue endovascular thrombectomy (EVT) is a potential salvage strategy, but its safety and efficacy are not well established. We conducted a systematic review and meta-analysis to compare outcomes of rescue EVT versus continued BMT in this population. A search of MEDLINE, SCOPUS and the Cochrane Library identified observational cohort and single-arm studies. Data were pooled using a random-effects model to assess reperfusion, functional outcome (modified Rankin Scale [mRS]), symptomatic intracranial hemorrhage (sICH), and mortality. Ten studies (6 single-arm, 4 cohort) involving 499 patients were included. In single-arm analyses, rescue EVT achieved successful reperfusion in 88% (95% CI, 83-92%) of patients. Excellent outcome was observed in 49% (95% CI, 36-63%), and functional independence in 65% (95% CI, 56-75%). The rates of sICH and mortality were 4% (95% CI, 0-8%) and 8% (95% CI, 5-11%), respectively. In comparative cohort studies, rescue EVT was associated with a higher probability of excellent outcome (RR 3.60; 95% CI 1.88-6.89; P < 0.001) and functional independence (RR 2.04; 95% CI 1.42-2.94; P < 0.001) compared with continued BMT. No significant between-group differences were observed in sICH or mortality. Among selected patients with mild LVO who developed END after initial BMT, rescue EVT was associated with improved functional outcomes compared with continued BMT in retrospective observational studies. However, these findings should be interpreted cautiously. Prospective, multicenter trials with standardized END definitions and treatment protocols are required.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113812/"
+  },
+  {
+    "pmid": "43083410",
+    "title": "Adjunctive Intra-Arterial Thrombolysis After Successful Endovascular Thrombectomy for Acute Ischemic Stroke: A Systematic Review, Meta-Analysis, and Trial Sequential Analysis.",
+    "journal": "Neurology international",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1007/s00415-025-13289-5",
+    "abstract": "Background: Successful endovascular thrombectomy does not always result in optimal neurological recovery in patients with acute ischemic stroke, likely because macrovascular recanalization may not fully restore distal or microvascular perfusion. Adjunctive intra-arterial thrombolysis (IAT) has emerged as a potential strategy to enhance reperfusion after thrombectomy, but its efficacy and safety remain uncertain. Methods: We conducted a systematic review and meta-analysis of randomized controlled trials comparing adjunctive intra-arterial thrombolysis after successful endovascular reperfusion versus standard care or placebo in acute ischemic stroke. We searched PubMed, Scopus, Web of Science, and Embase from inception to August 2026. Meta-analysis was performed using Review Manager (RevMan 5.4). Outcomes included excellent functional outcome (modified Rankin Scale [mRS] 0-1), functional independence (mRS 0-2), mortality, Barthel Index, EuroQol five-dimension (EQ-5D) scores, intracranial hemorrhage (ICH), symptomatic ICH, and systemic bleeding. Subgroup analyses were conducted according to thrombolytic agent and circulation territory. Exploratory trial sequential analysis (TSA) assessed the accumulating evidence for selected outcomes under specified assumptions. Results: Nine trials contributed data on 2810 patients. Adjunctive intra-arterial thrombolysis increased the likelihood of excellent functional outcome at 90 days compared with control (risk ratio [RR] 1.23, 95% confidence interval [CI] 1.13-1.35; p < 0.00001), with low statistical heterogeneity (I2 = 17%). TSA supported this finding under the specified assumptions, with the required information size of 1321 patients exceeded. Functional independence did not differ significantly (RR 1.03, 95% CI 0.96-1.10); its TSA remained inconclusive, with 2805 patients representing 8.2% of the required information size of 34,407. Mortality (RR 1.05, 95% CI 0.90-1.23), symptomatic ICH (RR 1.19, 95% CI 0.83-1.71), and systemic bleeding did not differ significantly; these findings do not exclude clinically important harm. Any ICH was more frequent with IAT (RR 1.17, 95% CI 1.03-1.32; p = 0.02), but TSA was inconclusive. EQ-5D scores did not differ significantly. Subgroup findings were exploratory. Conclusions: Adjunctive IAT after successful thrombectomy was associated with a higher likelihood of excellent functional recovery at 90 days. TSA supported this benefit under the stated assumptions but did not establish that future evidence cannot change the estimate. IAT was associated with a modest increase in any ICH that was not confirmed by TSA. Evidence for functional independence and symptomatic hemorrhage remains inconclusive, and nonsignificant safety comparisons should not be interpreted as equivalence. Further trials should evaluate efficacy, patient selection, agent and dose, circulation territory, and adequately powered safety outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083410/"
+  },
+  {
+    "pmid": "43027981",
+    "title": "Chemical Mechanisms of Cerebral Ischemia-Reperfusion Injury and Neuroprotection in the Thrombectomy Era.",
+    "journal": "International journal of molecular sciences",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1001/jamaneurol.2026.1074",
+    "abstract": "Mechanical thrombectomy has significantly improved outcomes for patients with large-vessel occlusion stroke. However, restoring the artery does not always re-establish full microvascular blood flow, tissue rescue, or a good neurological outcome. Ischemia-reperfusion injury varies over time, with distinct biochemical mechanisms dominating during ischemia, early reperfusion, and the subsequent hours. During ischemia, factors like adenosine triphosphate (ATP) depletion, ionic imbalance, calcium overload, mitochondrial dysfunction, acidosis, and metabolic changes such as succinate build-up render brain tissue highly vulnerable. When blood flow resumes, oxygen delivery to this stressed tissue can induce rapid mitochondrial redox shifts, electron leakage, reactive oxygen and nitrogen species formation, iron-dependent radical generation, and lipid peroxidation. Damage may then persist for hours through ongoing mitochondrial dysfunction, phospholipid hydroperoxide accumulation, reactive aldehydes, ferroptosis, blood-brain barrier breakdown, microvascular issues, and inflammation. Much of the mechanistic evidence supporting these processes derives from experimental studies, and their relevance to clinical outcomes after thrombectomy requires further validation. This narrative review tracks these chemical changes across the main phases of cerebral ischemia-reperfusion injury and connects them to modern thrombectomy practices. It also explores how the timing of each process may inform neuroprotective strategies, drug delivery methods, patient selection via imaging, and future clinical trial approaches.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43027981/"
+  },
+  {
+    "pmid": "43008260",
+    "title": "Severity-Based Triage for Direct Transportation to Nearest Comprehensive Stroke Center: A Systematic Review and Meta-Analysis.",
+    "journal": "Neurology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "doi": "10.1016/S1474-4422(20)30439-7",
+    "abstract": "The efficacy of endovascular thrombectomy (EVT) for acute ischemic stroke due to large vessel occlusion (LVO) is time dependent. Patients initially transported to a primary stroke center (PSC) may require secondary transfer, potentially delaying EVT. For severely affected patients, bypassing the PSC for direct transport to a comprehensive stroke center may expedite EVT but risks delaying IV thrombolysis. Effects of prehospital bypass strategies on functional outcomes are thus uncertain. For this systematic review and meta-analysis, PubMed and Web of Science were searched until December 2025. Randomized and nonrandomized studies comparing transport to the nearest stroke center with transport to a more distant comprehensive stroke center in patients with suspected stroke were included. Two investigators independently screened records, selected eligible studies, extracted summary data, and assessed risk of bias. Random-effects meta-analysis was used to quantify associations between prehospital bypass, endovascular therapy, and functional outcomes. Literature search identified 1,991 distinct reports. Of 18 eligible studies, 2 were randomized controlled trials (RCTs, n = 1,540 patients), 11 before-after studies (n = 11,837), and 5 cross-sectional studies (n = 1,139), comprising a total of 14,516 patients (52% men/48% women). Risk of bias was high in nonrandomized studies. Patients undergoing prehospital bypass and control patients had similar likelihoods of receiving EVT (odds ratio [OR] 1.52, 95% CI 0.98-2.35) or thrombolysis (OR 1.12, 0.92-1.35). Prehospital bypass was associated with earlier groin puncture (median difference -63.9 minutes, 95% CI -84.1 to -43.7). Time to needle in bypass patients was longer than in control patients in RCTs (median delay 34 minutes, 23.1-44.9 minutes), but similar in nonrandomized studies. Functional independence (modified Rankin Scale 0-2) at 90 days was more frequent in bypass patients (OR 1.23, 1.04-1.45). In patients with intracerebral hemorrhage, bypass was associated with increased mortality (risk ratio 1.30, 1.02-1.64). For patients with LVO stroke, benefits of expedited thrombectomy may outweigh possible risks associated with longer prehospital transport times. However, evidence is insufficient to recommend the routine implementation of prehospital bypass protocols. Further research is needed to determine circumstances under which direct access to comprehensive stroke centers should be prioritized for patients with severe stroke symptoms.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43008260/"
+  },
+  {
+    "pmid": "42997865",
+    "title": "Beyond Absolute Blood Pressure Targets During Endovascular Thrombectomy: A Narrative Review of Intraprocedural Hemodynamics.",
+    "journal": "Cureus",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.7759/cureus.117604",
+    "abstract": "Hemodynamic management is a central component of procedural care for acute ischemic stroke (AIS) during endovascular thrombectomy (EVT). Current guideline recommendations predominantly provide absolute blood pressure (BP) targets for intraprocedural management. Studies have also examined relative BP reduction, the magnitude and duration of hypotensive exposure, and blood pressure variability (BPV), providing additional measures of systemic hemodynamic exposure during EVT. However, definitions, baseline reference pressures, measurement intervals, and BPV metrics vary widely across studies, and associations with neurological outcomes are inconsistent. Importantly, these systemic BP parameters do not directly establish cerebral perfusion. This limitation supports investigating cerebral autoregulation as a complementary, patient-specific assessment. Evidence linking individualized autoregulatory limits to outcomes remains predominantly post-EVT, with very limited evidence during the pre-recanalization phase under anesthesia. This review examines intraprocedural BP during EVT under anesthesia beyond absolute pressure targets. It considers relative BP reduction, the magnitude and duration of hypotensive exposure, pressure-time burden, BPV, and individualized autoregulatory limits in relation to cerebral perfusion. A narrative literature search was conducted in PubMed for studies evaluating hemodynamics during EVT under anesthesia, supplemented by screening of selected reference lists. Studies examining intraprocedural BP targets, relative changes, hypotension duration, pressure-time burden, and BPV in relation to neurological or imaging outcomes under anesthesia were prioritized, with emphasis on the pre-recanalization period. Post-EVT hemodynamic studies were not included in the primary synthesis, except where they informed the discussion of cerebral autoregulation and future research. Intraprocedural hemodynamic variables during EVT characterize different aspects of systemic arterial-pressure exposure that may be relevant to cerebral perfusion in the ischemic penumbra. Absolute pressure, relative change, magnitude and duration of hypotension, pressure-time burden, and BPV should be regarded as complementary rather than interchangeable measures. Differences in reference pressures, definitions, measurement intervals, exposure periods relative to recanalization, and anesthesia techniques limit comparisons and standardization across studies. Future prospective studies, particularly during general anesthesia (GA), should integrate clearly defined systemic BP metrics with dynamic cerebral autoregulation. This may help determine which parameters or combinations best reflect cerebral physiological vulnerability. Individualized autoregulation-guided BP targets remain investigational and require prospective validation before they can inform routine clinical hemodynamic management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42997865/"
+  },
+  {
+    "pmid": "42996467",
+    "title": "The reliability conundrum of DWI-ASPECTS in stroke assessment: a systematic review of agreement on DWI-ASPECTS in anterior circulation stroke.",
+    "journal": "Frontiers in neurology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "doi": "10.1212/WNL.0000000000011096",
+    "abstract": "The DWI-ASPECT score (DWI-ASPECTS) can aid patients' selection for thrombectomy. This systematic review aimed to evaluate clinicians' interrater and intrarater agreement on DWI-ASPECTS for anterior circulation stroke patients. We conducted a broad search of electronic databases (CINAHL, EBM Reviews, MEDLINE, EMBASE & EMBASE Classic) between January 1st, 2000, and September 9th, 2026. Our primary outcome was to collect data on any available measures of agreement for DWI-ASPECTS. Measures of agreement collected included ICC (intraclass correlation coefficient), weighted or unweighted kappa. Out of 3,658 articles screened, nineteen studies reporting 37 measures of agreement were included in the review. Populations, methods, analyses, and results were heterogeneous (poor to excellent agreement), precluding a meta-analysis. For interrater agreement, measures of agreement using full scale ICC ranged from strong to excellent, ranged from poor to strong using unweighted kappa, and ranged from moderate to excellent using weighted kappa. Only four studies offered interrater agreement values on DWI-ASPECTS<6. Only two studies offered information on intrarater agreement values. Data on the reliability of DWI-ASPECTS in acute ischemic stroke is scant, while the methodologies and results in the studies assessed are heterogeneous. More robust studies are required, particularly for strokes with DWI-ASPECTS <6.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42996467/"
+  },
+  {
+    "pmid": "42984968",
+    "title": "Brain cytoprotection in acute ischemic stroke in the reperfusion era: neuroimmune networks, clinical evidence, and translational barriers.",
+    "journal": "Frontiers in immunology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "doi": "10.3389/fphar.2026.1843513",
+    "abstract": "Intravenous thrombolysis and mechanical thrombectomy have transformed acute ischemic stroke (AIS) care, yet angiographic recanalization does not guarantee adequate tissue reperfusion or long-term functional independence. Brain cytoprotection has therefore expanded from neuron-centered rescue to preservation of the ischemic penumbra, neurovascular unit, blood-brain barrier (BBB), and microcirculation. Using a systems-immunology perspective, this clinically oriented narrative review examines ischemia-reperfusion injury as a dynamic network linking danger-associated molecular pattern sensing, microglia and astrocytes, circulating leukocytes, platelets and complement, endothelium and pericytes, cytokine signaling, edema, no-reflow, and regulated cell-death programs. We integrate classic and recent evidence for excitotoxic, redox and mitochondrial, inflammatory, barrier, microvascular, and cell-death targets; evaluate representative pharmacologic and nonpharmacologic interventions; and distinguish negative primary endpoints from exploratory subgroup or surrogate signals. Confirmatory excitotoxicity trials have remained negative overall. Selected multitarget agents have shown benefit in specific Chinese populations, whereas immune-, edema-, and no-reflow-directed approaches have yielded stage-specific but inconsistent safety, imaging, and functional results. Statins, nitric oxide donors, and phosphodiesterase inhibition have plausible vascular or immunomodulatory actions, but available trials do not establish them as acute cytoprotective therapies. Future development should align the right mechanism, tissue phenotype, treatment time, exposure, target-engagement measure, and patient-centered endpoint, followed by multicenter preclinical testing and independent cross-regional clinical replication. This end-to-end framework reframes brain cytoprotection as precision modulation of a spatially and temporally evolving neuroimmune-vascular system rather than a single undifferentiated treatment class.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42984968/"
+  }
+]
