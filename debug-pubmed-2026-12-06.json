@@ -1,0 +1,106 @@
+[
+  {
+    "pmid": "43125917",
+    "title": "2026 guideline updates for acute pulmonary embolism.",
+    "journal": "The American journal of emergency medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ajem.2026.11.033",
+    "abstract": "Acute pulmonary embolism (PE) is a common condition evaluated and managed in the emergency department setting with a broad spectrum of disease severity, ranging from asymptomatic to lethal. In 2026, the American Heart Association and American College of Cardiology published the first dedicated joint guidelines on acute PE. This guideline provides recommendations concerning evaluation and management, risk stratification, laboratory testing and imaging, and management. These guidelines incorporate the age-adjusted D dimer and YEARS algorithm and a new classification system for acute PE: category A (subclinical), category B (symptomatic but low clinical severity score), category C (symptomatic with elevated severity score), category D (incipient cardiopulmonary failure), and category E (cardiopulmonary failure). Among patients with high clinical severity scores (C/D), the guidelines also recommend laboratory testing with troponin, BNP, and lactate and the use of PE response teams to guide choices of interventions. Treatment includes low-molecular-weight heparin for the majority of patients who require parenteral anticoagulation rather than unfractionated heparin. Direct oral anticoagulants are recommended for most patients who are appropriate for discharge. For those requiring hemodynamic support, vasopressors such as norepinephrine should be used, and systemic thrombolysis is reasonable (Class 2a update per guideline alignment when surgical or mechanical circulatory support is unavailable or contraindicated). Sedation and mechanical ventilation should be avoided for patients with right ventricular dysfunction unless clinically necessary. Following discharge, patients should follow up within the first week of discharge for further education, address any barriers to anticoagulation, evaluate treatment adherence, and detect bleeding complications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125917/"
+  },
+  {
+    "pmid": "43119049",
+    "title": "Mapping endovascular therapy for acute pulmonary embolism onto the 2026 AHA/ACC clinical categories: Evidence, technique selection, and persisting gaps-A critical narrative synthesis.",
+    "journal": "Current problems in cardiology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.cpcardiol.2026.103516",
+    "abstract": "Acute pulmonary embolism (PE) is the third leading cause of cardiovascular death, and its mortality reflects right ventricular (RV) failure rather than thrombus bulk. Systemic thrombolysis is recommended in unstable patients, on four trials of 224 patients, but increases major bleeding and stroke in normotensive patients with RV dysfunction - the limitation that prompted catheter-based reperfusion. The 2026 AHA/ACC guideline replaces blood-pressure-based classification with five categories (A-E) grading cardiopulmonary failure physiologically. Narrative review. MEDLINE was searched through PubMed to November 2026 for acute PE, risk stratification, catheter-directed thrombolysis (CDT) and mechanical thrombectomy (MT); the manuscript was self-appraised against the six SANRA items. HI-PEITHO is the first trial in which a catheter-based therapy reduced a clinical composite against anticoagulation alone, driven by fewer decompensations, not fewer deaths; STORM-PE is the first randomized comparison of MT with anticoagulation alone, on an imaging endpoint. PEERLESS favored MT over CDT on a win ratio driven by intensive-care use; excluding that component the estimate was imprecise (1.34; 95% CI 0.78-2.35), neither showing nor excluding a non-resource advantage. Device trials improve the RV/LV ratio and pulmonary pressures early, yet none has shown lower mortality; STORM-PE improved 90-day walking distance but not quality of life. Category E1 carries the strongest recommendation (Class 2a), though the randomized evidence sits in C3; C remains the zone of greatest overtreatment risk. Progress depends less on new devices than on identifying, before intervention, the phenotypes in which reperfusion changes an outcome patients value.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119049/"
+  },
+  {
+    "pmid": "43083076",
+    "title": "Transcatheter Directed Interventions in Pulmonary Embolism: Recent Evidence, Guidelines and Challenges.",
+    "journal": "Journal of cardiovascular development and disease",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.jacadv.2026.102957",
+    "abstract": "Acute pulmonary embolism (PE) is a major cause of cardiovascular mortality, and managing patients at risk of deterioration despite anticoagulation is challenging. Transcatheter interventions, including catheter-directed thrombolysis (CDT) and mechanical thrombectomy (MT), aim to rapidly unload the right ventricle while limiting the bleeding risk of systemic thrombolysis. Their use long preceded robust evidence, but recent randomised trials have changed this. In normotensive patients with right ventricular dysfunction and elevated cardiac biomarkers, low-dose CDT, with or without ultrasound, reduced early clinical deterioration in two trials with differing eligibility criteria: HI-PEITHO required troponin elevation and at least two additional markers of cardiorespiratory compromise, whereas PRAGUE-26 required troponin or natriuretic peptide elevation. No statistically significant difference in major bleeding was detected, although mortality did not improve and intracranial haemorrhage occurred. MT accelerated right ventricular recovery versus anticoagulation and, in an open-label trial against CDT, improved a composite driven by deterioration and intensive care use. Guidelines predate most of these data and differ between continents: the 2019 European Society of Cardiology guideline and European consensus documents reserve transcatheter treatment mainly for high-risk PE with contraindicated or failed thrombolysis and for rescue after deterioration, whereas the 2026 American Heart Association/American College of Cardiology guideline allows its consideration in incipient cardiopulmonary failure. This review summarises techniques, evidence and recommendations, and it discusses patient selection, comparative effectiveness and long-term outcomes. Pending updates, decisions should be individualised by multidisciplinary PE response teams.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083076/"
+  },
+  {
+    "pmid": "43070664",
+    "title": "Interventional reperfusion for pulmonary embolism.",
+    "journal": "JAAPA : official journal of the American Academy of Physician Assistants",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1097/01.JAA.0000000000000402",
+    "abstract": "The management of patients with intermediate-risk pulmonary embolism (PE) has evolved in recognition of this unique population's potential for circulatory collapse. Systemic thrombolysis, catheter-directed thrombolysis (CDT), and mechanical thrombectomy are reperfusion therapies typically reserved for patients with high-risk PE. Intermediate-risk PE represents a dynamic pathophysiologic state, whereby right ventricular dysfunction (RVD) may progress to cardiogenic shock in minutes to hours. More recent evidence suggests that early reperfusion for patients with intermediate-risk PE can have a profound impact on mortality (and adverse bleeding events) compared with anticoagulation alone. Anticoagulation is paramount in PE management, although recent trends highlight a reliance on unfractionated heparin despite evidence favoring alternative anticoagulation strategies. Modern perspectives on PE management emphasize early identification of RVD and escalation to interventional reperfusion, using vasoactive medications as a bridge to therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070664/"
+  },
+  {
+    "pmid": "43048849",
+    "title": "How to identify patients with low-risk acute pulmonary embolism: clinical implications and knowledge gaps.",
+    "journal": "Cardiology journal",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.17219/acem/187187",
+    "abstract": "Acute pulmonary embolism (APE) is a common disease, affecting 75-269 out of 100,000 people each year. The clinical spectrum of APE is broad, ranging from asymptomatic or mild dyspnea to shock and cardiac arrest. A significant number of patients could be treated on an outpatient basis; however, there are no clear criteria for selecting individuals who could be safely treated at home. Although there is evidence of the safety and effectiveness of selection for home treatment based on the simplified Pulmonary Embolism Severity Index (sPESI) or the Hestia criteria, further analyses showed the benefits of combining these criteria with assessment of right ventricular dysfunction (RVD) on imaging and laboratory biomarker testing (troponins and N-terminal pro-B-type natriuretic peptide [NT-proBNP]). Another issue that should not be neglected is the assessment of bleeding risk associated with anticoagulant treatment initiation. This state-of-the-art review provides a comprehensive overview of risk stratification in patients with APE, focusing particularly on low-risk patients who can be safely treated at home.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43048849/"
+  },
+  {
+    "pmid": "42977387",
+    "title": "Temporary Mechanical Circulatory Support in Pulmonary Embolism.",
+    "journal": "Clinics in chest medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ccm.2026.07.013",
+    "abstract": "This article highlights the limitations of thrombolysis in high-risk pulmonary embolism and the emerging role of temporary mechanical circulatory support, especially venoarterial extracorporeal membrane oxygenation, as a bridge to recovery or definitive therapy. The pathophysiology of right ventricular failure in pulmonary embolism, risk stratification strategies, and decision-making frameworks for initiating mechanical circulatory support are reviewed. Further, we cover practical considerations, including device selection, circuit management during thrombectomy, and the imperative for preanesthesia planning in risk mitigation. Finally, this article highlights the importance of conducting prospective and randomized studies on device choice, timing, and integration with reperfusion strategies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977387/"
+  },
+  {
+    "pmid": "42977378",
+    "title": "Intensive Care Unit Management of the Hemodynamically Significant Pulmonary Embolism.",
+    "journal": "Clinics in chest medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ccm.2026.07.004",
+    "abstract": "Acute pulmonary embolism remains a major cause of cardiovascular morbidity and mortality, with prognosis determined by right ventricular (RV) adaptation to the abrupt rise in pulmonary vascular resistance. Although most cases can be managed outside the intensive care unit, patients with RV failure, hemodynamic instability, or cardiac arrest require advanced monitoring and intervention. Management in this setting emphasizes rapid diagnosis and risk stratification, timely initiation of reperfusion therapies, and carefully tailored hemodynamic and respiratory support. Optimal outcomes rely on multidisciplinary collaboration, early escalation of care, and individualized, evidence-based decision-making.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977378/"
+  },
+  {
+    "pmid": "42977377",
+    "title": "Advances in Risk Stratification of Pulmonary Embolism.",
+    "journal": "Clinics in chest medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ccm.2026.07.003",
+    "abstract": "Normotensive patients with pulmonary embolism (PE) experience highly variable outcomes. Despite advances in clinical prediction tools, echocardiography, and computed tomographic imaging, there is no universally agreed upon strategy to identify which normotensive patients with PE are at risk of decompensation. This article reviews the current state of evidence and recent advances in risk prediction tools, echocardiography, and imaging to predict clinical deterioration.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977377/"
+  }
+]
