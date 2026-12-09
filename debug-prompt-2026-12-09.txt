@@ -1,0 +1,526 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: undifferentiated shock in emergency medicine
+
+PAPERS RECUPERADOS DE PUBMED:
+No se recuperaron resultados relevantes de PubMed.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: In adult Emergency Department patients with undifferentiated shock, does point-of-care ultrasound improve diagnostic accuracy compared with standard clinical assessment alone? – bestBETs
+URL: https://www.bestbets.org/bets/in-adult-emergency-department-patients-with-undifferentiated-shock-does-point-of-care-ultrasound-improve-diagnostic-accuracy-compared-with-standard-clinical-assessment-alone
+Score: 0.71869314
+
+Texto:
+# In adult Emergency Department patients with undifferentiated shock, does point-of-care ultrasound improve diagnostic accuracy compared with standard clinical assessment alone?
+
+Date First Published:
+
+July 17, 2026
+
+Last Updated:
+
+July 17, 2026
+
+Report by:
+
+Malik awan, Momina Shafique, SPR, CF (TAMESIDE AND GLOSSOP NHS TRUST)
+
+Search checked by:
+
+Malik Awan, SPR
+
+Three-Part Question:
+
+In adult patients presenting to the Emergency Department with undifferentiated shock, does point-of-care ultrasound (POCUS) improve diagnostic accuracy and reduce time to diagnosis compared with standard clinical assessment alone?
+
+Clinical Scenario:
+
+A 72-year-old man presents to the Emergency Department with hypotension, tachycardia, and confusion. Clinical examination suggests shock, but the underlying cause remains unclear. Differential diagnoses include septic shock, cardiogenic shock, hypovolaemic shock, and obstructive shock. Rapid identification of the aetiology is essential to guide treatment. You wonder whether bedside POCUS can improve the accuracy and speed of diagnosis compared with standard assessment based on history, physical examination, ECG, laboratory investigations, and conventional imaging.
+
+Search Strategy:
+
+("point-of-care ultrasound" OR POCUS OR bedside ultrasound
+
+OR focused cardiac ultrasound OR FoCUS OR RUSH protocol)
+
+AND
+
+(shock OR hypotension OR undifferentiated shock)
+
+AND
+
+(emergency department OR emergency medicine
+
+OR emergency service)
+
+OR focused cardiac ultrasound OR FoCUS OR RUSH protocol)
+
+AND
+
+(shock OR hypotension OR undifferentiated shock)
+
+AND
+
+(emergency department OR emergency medicine
+
+OR emergency service)
+
+Search Details:
+
+A comprehensive literature search was performed on 7 July 2026 using PubMed/MEDLINE, Embase, Cochrane Library, Scopus, Web of Science, BMJ Evidence Search, BestBETs, and Google Scholar. Search terms included “point-of-care ultrasound”, “POCUS”, “bedside ultrasound”, “focused cardiac ultrasound”, “RUSH protocol”, “shock”, “hypotension”, “undifferentiated shock”, and “emergency department”. Human adult studies published in English between 2000 and 2026 were included. Reference lists of relevant articles and reviews were manually searched to identify additional studies. Relevant emergency medicine ultrasound guidelines were also reviewed.
+
+Outcome:
+
+The search yielded multiple studies and reviews examining the role of POCUS in patients with undifferentiated shock.
+
+Emergency ultrasound guidelines published by the American College of Emergency Physicians identify POCUS as a core component of Emergency Medicine and support its use in evaluating suspected shock states. These guidelines report improved diagnostic accuracy across a range of clinical presentations including dyspnoea, shock, and cardiac pathology. \[ijsra.net], \[cureus.com]
+
+Recent narrative reviews have concluded that multi-organ POCUS protocols incorporating cardiac, lung, abdominal, and inferior vena cava assessment provide rapid bedside information that assists differentiation between cardiogenic, hypovolaemic, obstructive, and distributive shock.
+
+Emergency ultrasound guidelines published by the American College of Emergency Physicians identify POCUS as a core component of Emergency Medicine and support its use in evaluating suspected shock states. These guidelines report improved diagnostic accuracy across a range of clinical presentations including dyspnoea, shock, and cardiac pathology. \[ijsra.net], \[cureus.com]
+
+Recent narrative reviews have concluded that multi-organ POCUS protocols incorporating cardiac, lung, abdominal, and inferior vena cava assessment provide rapid bedside information that assists differentiation between cardiogenic, hypovolaemic, obstructive, and distributive shock.
+
+Relevant Paper(s):
+
+| Study Title | Patient Group | Study type (level of evidence) | Outcomes | Key results | Study Weaknesses |
+|---|---|---|---|---|---|
+| Sonography in Hypotension and Cardiac Arrest (SHoC): Rates of Abnormal Findings in Undifferentiated Hypotension and During Cardiac Arrest as a Basis for Consensus on a Hierarchical Point of Care Ultrasound Protocol James Milne 1, Paul Atkinson 2,3,✉, David Lewis 3, Jacqueline Fraser 2,4, Laura Diegelmann 5, Paul Olszynski 6, Melanie Stander 7, Hein Lamprecht 8 April, 2016 Canada | Adult patients presenting with undifferentiated hypotension/shock and patients in cardiac arrest. Data were derived from published studies evaluating point-of-care ultrasound findings in these patient groups. | Systematic Review and Consensus-Based Protocol Development Study. The study reviewed the frequency of abnormal ultrasound findings in hypotension and cardiac arrest to develop a hierarchical SHoC (Sonography in Hypotension and Cardiac Arrest) ultrasound protocol. | Identification of common ultrasound abnormalities in shock and cardiac arrest; development of a prioritised ultrasound protocol to guide clinicians during resuscitation. | The study found that the most frequently reported and clinically relevant abnormalities involved the heart, including pericardial effusion, right ventricular strain, poor left ventricular function, and cardiac standstill. Based on these findings, the authors proposed a hierarchical SHoC protocol prioritising core cardiac views followed by targeted lung, IVC, and abdominal ultrasound examinations. The protocol aimed to improve diagnostic efficiency and reduce unnecessary scanning during time-critical resuscitation | Not a primary prospective diagnostic study. Relied on data from previously published studies with varying methodologies and patient populations. Significant heterogeneity among included studies. No direct assessment of diagnostic accuracy, mortality, or patient-centred outcomes. Recommendations were partly based on expert consensus rather than high-level comparative evidence. Operator dependency remains a potential limitation. |
+| The diagnostic accuracy of a point-of-care ultrasound protocol for shock etiolo
+
+--- FUENTE WEB ---
+Título: POCUS in Undifferentiated Shock: A Narrative Review - POCUS Journal
+URL: https://pocusjournal.com/article/20704
+Score: 0.7001653603786904
+
+Texto:
+*Shiona Maria Fernandes, MD1\*; Anjana Krishna2; Yousra Anwar2; Anoud Salim Fodkar3; Mubassir Shah Awan3; Fathima Abdul Kareem, MD4; Aishwarya Velineni, MD5; Iman Ibrahim Bhaldar, MD1; Anon Jo Bracy1*
+
+*(1) Ivane Javakhishvili Tbilisi State University, Tbilisi, Georgia*
+
+*(2) David Tvildiani Medical University, Tbilisi, Georgia*
+
+*(3) The University of Georgia, Tbilisi, Georgia*
+
+*(4) Caucasus International University, Tbilisi, Georgia*
+
+*(5) Tbilisi State Medical University, Tbilisi, Georgia*
+
+\*Corresponding Author: Dr. Shiona Maria Fernandes (email: fernandesshiona18@gmail.com)
+
+[Download article PDF – POCUS Journal 2026;11(2):80-86](https://ojs.library.queensu.ca/index.php/pocus/article/view/20704/13570)
+
+DOI: [https://doi.org/10.24908/pocusj.v11i02.20704](https://doi.org/10.24908/pocusj.v11i02.20704)
+
+**Abstract**
+
+**Background**: Undifferentiated shock is a common emergency presentation. Clinical signs alone are not sufficient to identify its cause, which can delay treatment and worsen outcomes. **Methods**: A narrative review of the literature was completed from 2010–2025 on point of care ultrasound (POCUS) protocols, diagnostic accuracy, and outcomes in undifferentiated shock. **Results**: POCUS improved diagnostic accuracy (45–60% to 80–89%) and hemodynamic endpoints in septic shock. However, large randomized controlled trials (FATE-ICU, SHoC-ED) showed no mortality benefit from routine use in unselected populations. Newer tools (VExUS, artificial intelligence-assisted analysis) require further validation. Cost-effectiveness data remain limited. **Conclusions**: POCUS improves diagnostic accuracy and guides targeted treatment, but mortality benefit is context-dependent. It should be applied strategically by trained operators and integrated with clinical assessment rather than as universal screening.
+
+**Introduction**
+
+Undifferentiated shock is defined by inadequate tissue perfusion relative to metabolic demand. Patients typically present with hypotension, tachycardia, altered mental status, and reduced urine output. These features are common across all shock subtypes, which makes early identification of the cause difficult \[1]. Delays in diagnosis are associated with increased morbidity and mortality \[1].
+
+Standard investigations such as computed tomography (CT) and laboratory tests take time and require a degree of patient stability. Point of care ultrasound (POCUS) avoids these limitations by providing real-time bedside imaging without interrupting resuscitation \[2]. A 2022 systematic review found that adding POCUS to clinical assessment improved diagnostic accuracy from 45–60% to 80–89% in emergency department patients with undifferentiated shock \[3]. A 2026 systematic review of 14 studies further confirmed that POCUS-guided resuscitation in septic shock improved hemodynamic outcomes, including mean arterial pressure and lactate clearance \[4].
+
+This review summarizes the current evidence on POCUS in undifferentiated shock, covering protocols, organ-specific findings, diagnostic accuracy, limitations, and emerging advances.
+
+**Methods**
+
+A narrative review of English-language literature on POCUS in undifferentiated shock was completed. PubMed, Embase, and Scopus were searched from January 2010 to March 2026 using terms including “point-of-care ultrasound,” “POCUS,” “shock,” “undifferentiated hypotension,” “RUSH protocol,” and “VExUS.” Systematic reviews, meta-analyses, and randomized controlled trials were prioritized. Selected articles were reviewed for diagnostic accuracy, hemodynamic outcomes, and mortality data. Emerging technologies, including artificial intelligence (AI)-assisted image analysis, were evaluated based on 2023–2026 validation studies.
+
+**Pathophysiology of Shock**
+
+Shock is divided into four main types: hypovolemic, distributive, cardiogenic, and obstructive. All result in inadequate tissue perfusion, but have different causes \[1].
+
+Hypovolemic shock results from loss of intravascular volume through hemorrhage or dehydration, reducing preload and cardiac output. Distributive shock occurs when peripheral vasodilation redistributes blood flow, most commonly in sepsis or anaphylaxis. Cardiogenic shock results from impaired myocardial contractility or mechanical failure. Obstructive shock occurs when something physically blocks cardiac filling or outflow, such as pulmonary embolism or tension pneumothorax \[1,5].
+
+Because these subtypes present similarly on examination, POCUS is particularly valuable for rapid bedside differentiation.
+
+**Principles of POCUS in Shock**
+
+POCUS provides real-time bedside imaging that allows cardiac function, volume status, lung pathology, and vascular abnormalities to be assessed without moving the patient or pausing resuscitation \[2]. It can be repeated serially to track changes over time and guide treatment adjustments.
+
+Its main limitation is operator-dependent study quality. Image quality and interpretation vary with training and experience \[5,6]. Standardized protocols and structured teaching are therefore important for reliable use. A 2024 systematic review of 81 studies confirmed that POCUS accurately diagnoses a broad range of emergency conditions and guides procedural interventions when performed by trained clinicians \[7].
+
+**POCUS Protocols for Shock**
+
+*RUSH Protocol*
+
+The Rapid Ultrasound in Shock (RUSH) protocol uses a pump, tank, and pipes framework. It assesses cardiac function, volume status, and vascular integrity in a structured sequence \[8]. It is the most widely used and validated bedside shock protocol. A 2023 systematic review found that multi-organ POCUS protocols had high sensitivity and positive likelihood ratios for identifying each shock subtype, with the strongest results for obstructive shock \[9] (Figure 1).
+
+![](https://pocusjournal.com/wp-content/uploads/2026/11/20704-Fernandes-et-al-Figure-1-611x1024.avif)
+
+*ACES and SHoC Protocols*
+
+The Abdominal and Cardiac Evaluation with Sonography (A
+
+--- FUENTE WEB ---
+Título: Guideline of the Week - by Emergency Medicine Update
+URL: https://diarmaidmcmenamin.substack.com/p/guideline-of-the-week-010
+Score: 0.6843325275523927
+
+Texto:
+[National Institute of Allergy and Infectious Diseases](https://unsplash.com/@niaid)on
+
+[Unsplash](https://unsplash.com)
+
+The bag of 0.9% saline. The qSOFA score on the whiteboard. The three-hour antibiotic target on every sepsis proforma. You’ve done this hundreds of times.
+
+The Surviving Sepsis Campaign just told us to reconsider all of it.
+
+Published March 2026, the SSC’s latest adult guidelines are the most substantial update since 2021 — 129 statements, 46 of them brand new, published simultaneously in Intensive Care Medicine and Critical Care Medicine and endorsed by 24 professional societies. The nuances that have shifted will affect your next shift.
+
+## Why Was This Guideline Produced?
+
+Sepsis kills approximately 50,000 people a year in the UK. The 2021 SSC guidelines moved away from rigid bundle targets, but five years of new evidence in fluid strategy, antibiotic optimisation, vasopressor timing, and screening tool performance had accumulated — applied inconsistently. The 2026 update sets out to convert conditional suggestions into definitive recommendations. Areas that stayed soft in 2021 — balanced crystalloids, prolonged beta-lactam infusions, peripheral vasopressor initiation — have been re-examined and, where evidence supports it, upgraded.
+
+## New Guideline or Update? What’s Changed?
+
+This is a major update, not a new document. The headline changes: balanced crystalloids are now recommended over 0.9% saline; prolonged beta-lactam infusions are now a recommendation rather than a suggestion; NEWS or NEWS2 is formally endorsed over qSOFA for screening; peripheral vasopressors are explicitly supported; antibiotic timing is stratified by severity; and MAP targets are age-stratified for the first time. These formalise what the evidence has been pointing toward for years. The significance is that they change how protocols are written, how trainees are taught, and how audit standards are set.
+
+## The Top 10 Clinical Points
+
+**1. Switch to balanced crystalloids — and mean it**
+
+For adults with sepsis or septic shock, balanced crystalloids (Hartmann’s, Plasma-Lyte) are now formally recommended over 0.9% saline. Normal saline causes hyperchloraemic acidosis, impairs renal tubular function, and carries a measurable mortality cost. The SMART trial sepsis subgroup showed 31.2% vs 26.3% in-hospital mortality in favour of balanced crystalloids. Audit your department’s default resuscitation fluid.
+
+**2. Tiered antibiotic timing: 1 hour for shock, 3 hours for sepsis**
+
+For septic shock: antimicrobials immediately, ideally within one hour of recognition. For sepsis without shock: within three hours. For low clinical suspicion with no haemodynamic compromise, deferral pending further workup is now supported. This deliberately moves away from a blanket one-hour target for all patients — a change designed to reduce empiric over-prescribing in undifferentiated presentations.
+
+**3. Prolong your beta-lactam infusions**
+
+Extended or continuous infusion of beta-lactams is now a recommendation for maintenance dosing after an initial loading dose. The pharmacokinetic rationale is time-dependent killing: sustained drug levels above MIC outperform bolus dosing. The BLING III trial was neutral on 90-day mortality but showed improved clinical cure; a subsequent meta-analysis confirmed a mortality benefit. The science supports the upgrade even if BLING III alone wouldn’t have made the case.
+
+**4. De-escalate when cultures come back**
+
+Antimicrobial de-escalation based on confirmed microbiological diagnosis has been upgraded from suggestion to recommendation. Broad empirical therapy maintained beyond culture return is no longer the safe default. Stewardship is patient safety — and it’s now stated as such.
+
+**5. Start vasopressors peripherally — don’t wait for central access**
+
+In adults with septic shock, initiate noradrenaline peripherally rather than delaying MAP restoration until a central line is in. Use a large peripheral vein at or proximal to the antecubital fossa. Extravasation rate in the relevant systematic review was 3.4%. The risk of delayed MAP restoration exceeds that. This is what good resus teams already do — it’s now formally endorsed.
+
+**6. NEWS2 over qSOFA for screening**
+
+The guidelines formally recommend NEWS, NEWS2, MEWS, or SIRS over qSOFA as a sole screening tool. qSOFA has poor sensitivity — a study of 36,000 ED patients showed NEWS &gt;5 sensitivity of 86% vs 34% for qSOFA ≥2. For UK practice, this changes nothing operationally since NEWS2 is already embedded in NHS workflows. But it formally closes the door on qSOFA and validates current UK practice.
+
+**7. Lower MAP targets in patients aged 65 and over**
+
+An initial MAP target of 60–65 mmHg is now suggested over the standard ≥65 mmHg in older patients with septic shock. The 65 trial showed no increase in 90-day mortality with permissive hypotension in this group, with lower vasopressor doses and no additional adverse events. Automatic titration to ≥65 mmHg in elderly patients is now evidence-poor — individualise the target.
+
+**8. Use dynamic measures to guide fluid resuscitation**
+
+Passive leg raise, pulse pressure variation, and formal fluid challenge are recommended over static measures such as CVP. CVP as a resuscitation guide has been functionally abandoned at the evidence level for a decade. Its continued use as a primary decision tool is now indefensible.
+
+**9. Plan for fluid removal after resuscitation**
+
+This is a new topic area. Once haemodynamically stable, active fluid removal — via diuresis or ultrafiltration — should be planned, not passively awaited. Positive fluid balance is an independent predictor of worse outcomes. De-resuscitation is now an explicit therapeutic goal, not an afterthought.
+
+**10. Consider prehospital antibiotics when transfer time exceeds one hour**
+
+For patients with definite or probable sepsis with hypotension, antibiotics should be considered prehospital if in-hospital evaluation will take mor
+
+--- FUENTE WEB ---
+Título: The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion | International Journal of Emergency Medicine | Springer Nature Link
+URL: https://link.springer.com/article/10.1186/s12245-024-00660-y
+Score: 0.6628423246263927
+
+Texto:
+## Abstract
+
+Acute circulatory shock is a life-threatening emergency requiring an efficient and timely management plan, which varies according to shock etiology and pathophysiology. Specific guidelines have been developed for each type of shock; however, there is a need for a clear timeline to promptly implement initial life-saving interventions during the early phase of shock recognition and management. A simple, easily memorable bundle of interventions could facilitate standardized management with clear targets and specified timeline. The authors propose the “MINUTES” acronym which summarizes essential interventions which should be performed within the first 30 min following shock recognition. All the interventions in the MINUTES bundle are suitable for any patient with undifferentiated shock. In addition to the acronym, we suggest a timeline for each step, balancing the feasibility and urgency of each intervention. The MINUTES acronym includes seven sequential steps which should be performed in the first 30 min following shock recognition: **M**aintain “ABCs”, **IN**fuse vasopressors and/or fluids (to support hemodynamic/perfusion) and **IN**vestigate with simple blood tests, **U**ltrasound to detect the type of shock, **T**reat the underlying **E**tiology, and **S**tabilize organ perfusion.
+
+### Similar content being viewed by others
+
+## Background
+
+Acute circulatory shock is a life-threatening and highly time-sensitive emergency \[[1](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR1)]. For its acute nature, circulatory shock is usually managed by frontline physicians, who are, sometimes, of limited knowledge and experience. Moreover, they may work in limited resource settings. Hence, having a clear, timely, easily memorizable approach may facilitate their performance and finally improve patient’s management.
+
+According to the type of shock, clinical guidelines have been developed and are regularly updated to optimize patient’s management. Once the specific diagnosis of shock has been made, evidence-based management for each type (e.g., septic, hemorrhagic, cardiogenic shock) is well established by international guidelines \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. However, it is critical to minimize the time between shock recognition and initiation of shock- or disease-specific therapies. Currently, specific recommendations for the management of shock due to any etiology in the initial few minutes are lacking.
+
+All physicians, especially junior staff, may benefit from a common pathway to manage patients with undifferentiated shock during the first minutes. Such a common pathway should be applicable to all patients, independently of what type of shock is subsequently diagnosed. In case of rapid clinical deterioration, it is widely accepted that provision of basic and advanced life support must be the first priority \[[7](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR7)]. However, it is unclear how these first steps should be implemented, specifically regarding their timing and order.
+
+The aim of this review is to propose a simplified bundle for the initial management of patients with undifferentiated shock. Based on pathophysiological knowledge and scientific evidence, the expert panel suggests an acronym that could help acute care physicians in this task by applying a bundle of sequential interventions. The acronym “MINUTES” was intentionally selected to summarize not only the most important and initial actions but also to focus on the importance of a timely and sequential approach for the main supportive and diagnostic steps. We believe that under most circumstances, the bundle can be accomplished within the first 30 min after shock recognition.
+
+## Do the current guidelines cover the early phase of shock adequately?
+
+Despite the presence of dedicated guidelines for several types of shock, most of these represent recommendations in separate statements without specific order of interventions nor a timeframe for achieving each management step \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. For instance, the Surviving Sepsis Campaign considers several interventions according to different sections (hemodynamic, infection, initial resuscitation, etc.), but a timely approach is not present for all interventions. Moreover, actions should be undertaken to stabilize the patient and decrease mortality and morbidity before the cause of shock is recognized.
+
+Indeed, several guidelines focus on the management of the cause of shock. A summary of the existing guidelines for different types of circulatory shock and the recommendations of its initial management is shown in Table [1](https://link.springer.com/article/10.1186/s12245-024-00660-y#Tab1). Considering the identified potential gap in clinically-oriented guidelines for the initial management of undifferentiated shock, the expert panel thinks that more attention is required towards common major supportive steps. We think that the proposed first management steps should be implemented independently from the cause of shock and before diagnosis is made, in order to reduce the period of “under-perfusion” and organ damage. Notably, the expert panel also suggests a timeframe for the accomplishment of each phase.
+
+**Table 1 Guidelines for different types of circulatory shock and recommendations to be implemented within the first 30 min**
+
+## The rationale of prioritizing an intervention over other in the bundle
+
+The initial management of patients with undifferentiated shock needs a clear timeline with a pragmatic approach focusing on both the urgency of the interventions as well as the feasibility of such interventions within given time frames. For example, emergency physicians, intensivists, and anesthesiologists who care for patients
+
+--- FUENTE WEB ---
+Título: Circulatory shock in adults in emergency... : Turkish Journal of Emergency Medicine
+URL: https://journals.lww.com/tjem/fulltext/2023/23030/circulatory_shock_in_adults_in_emergency.2.aspx
+Score: 0.6495033585709342
+
+Texto:
+## Introduction
+
+Shock is a common life-threatening condition in emergency and critical care, resulting from many heterogeneous disease processes.\[,] Early management prevents the progression of reversible organ dysfunction to an irreversible state of multiorgan failure. Management of shock can broadly be summarized into four components – (1) prompt recognition of shock; (2) assessment of the type of shock; (3) resuscitation with ventilation, intravenous fluids, and pressor therapy; and (4) diagnosis and treatment of the underlying etiology.
+
+## Definition
+
+Shock is a clinical manifestation of circulatory failure causing tissue hypoperfusion and inadequate cellular oxygen supply. Tissue hypoperfusion is central to the definition of shock, which is clinically apparent through the three “windows” of the body – skin, kidney, and brain and biochemically with hyperlactatemia indicating impaired oxidative phosphorylation \[[Box 1](#T1)].\[] Hypotension is typically present with accompanying tachycardia. Systolic blood pressure (SBP) &lt;90 mmHg or the mean arterial pressure (MAP) &lt;70 mmHg usually defines hypotension, which, however, may not be applied to persons with long-standing hypertension, where the magnitude of reduction in the blood pressure is more important.\[,,]
+
+[Open image in a new tab](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ftable1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/1200.webp)
+
+![](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ftable1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/710.png)
+
+## Box 1
+
+Open image in a new tab
+
+Parameters for prompt recognition of tissue hypoperfusion for shock
+
+## Pathophysiology and Classification of Shock
+
+The major determinants of tissue oxygen supply are cardiac output (CO), which is a product of stroke volume (SV) and heart rate (HR) (i.e., CO = SV x HR), and arterial oxygen content. The SV mainly depends on three parameters – (1) *C*ontractility of cardiac muscles; (2) *A*fterload, i.e., the force against which ventricles must contract (the systemic vascular resistance); and (3) *P*reload, i.e., length of the myocardial muscle at the onset of contraction (the ventricular end-diastolic volume) (can be remembered as an acronym SV-*CAP*). Thus, derangement of one or more of these parameters determining tissue oxygen supply can cause shock and also categorize shock into four major types \[[Figure 1](#F1)].\[,]
+
+[Open image in a new tab](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ffigure1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/1200.webp)
+
+![](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ffigure1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/710.png)
+
+## Figure 1
+
+Open image in a new tab
+
+Etiopathogenesis of four major types of shock. CO: Cardiac output, GI: Gastrointestinal, SV: Stroke volume, SVR: Systemic vascular resistance
+
+## Resuscitation
+
+Early resuscitation aiming for adequate hemodynamic stabilization is essential to prevent the progression of tissue hypoperfusion and multiorgan failure. Resuscitation consists of three main components – *V*entilation, *I*ntravenous fluids (IVFs), and *P*ressor therapy, which can be easily remembered as “*VIP* resuscitation.”\[,,] Ventilation (mask, high-flow nasal cannula, or endotracheal intubation) provides adequate oxygen delivery to the organs, IVF therapy maintains adequate intravascular volume, and pressor support (vasopressors and/or inotropes) increases MAP to improve tissue perfusion.
+
+MAP is the primary driver of CO and remains the essential determinant of mean systemic filling pressure.\[,] Thus, an increase in MAP usually results in increased tissue perfusion. The measurement using a noninvasive cuff tends to be inaccurate and unreliable. Therefore, invasive arterial blood pressure monitoring with an intra-arterial catheter should be done unless the shock is rapidly reversed.\[,] The arterial catheter can also facilitate sampling for ABG or lactate. Serial lactate measurement may help in predicting the adequacy of resuscitation.\[,] A central venous catheter (CVC) is frequently required to administer large amounts of IVF, vasoactive drugs, and other medications (e.g., antimicrobial agents in septic shock). The CVC can also monitor central venous pressure (CVP) (to guide fluid therapy) and obtain central venous oxygen saturation (ScvO2). The ScvO2 is a surrogate of mixed venous oxygen saturation; thus, serial monitoring can provide adequacy of oxygen delivery.\[,] For example, targeting ScvO2 &gt;70% has improved survival in septic shock, but recent data question its compulsory use.\[]
+
+## Ventilation
+
+Because tissue oxygen supply depends on arterial oxygen content, oxygen supplementation is required in patients with hypoxemia to maintain an arterial saturation of 94-96%.\[,,,] Hypoxemia may be related to the cause of shock (e.g., pneumonia, heart failure, pulmonary embolism, or pneumothorax) or the effect of shock (e.g., development of acute respiratory distress syndrome in all types of shock). Endotracheal intubation with mechanical ventilation is required in patients with persistence or worsening of hypoxemia, dyspnea, or metabolic acidosis.\[,,] Additionally, invasive ventilation decreases tissue oxygen demand of respiratory muscles and decreases afterload by increasing intrathoracic pressure. The sedative and neuromuscular blocking agents in mechanically ventilated patients should be minimum and intermittent (rather than continuous) to avoid worsening of hypotension.\[,]
+
+## Intravenous Fluids
+
+All types of shock require IVF to restore blood flow in the microvascular bed and intravascular volume.\[,] Even cardiogenic shock should
+
+--- FUENTE WEB ---
+Título: REBEL Cast Ep58 - Would you be SHoC-ED if POCUS did not Improve Clinical Outcomes in Patients with Undifferentiated Shock? - REBEL EM - Emergency Medicine Blog
+URL: https://rebelem.com/rebel-cast-ep58-would-you-be-shoc-ed-if-pocus-did-not-improve-clinical-outcomes-in-patients-with-undifferentiated-shock
+Score: 0.6358874052535004
+
+Texto:
+[Skip to content](#content "Skip to content")
+
+[![](https://i0.wp.com/rebelem.com/wp-content/uploads/2019/01/rebelEM-lightbg.png?fit=800%2C186&ssl=1)](https://rebelem.com)
+
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2018/08/Screen-Shot-2018-07-20-at-1.29.49-PM.png?fit=900%2C504&ssl=1)
+
+# REBEL Cast Ep58 – Would you be SHoC-ED if POCUS did not Improve Clinical Outcomes in Patients with Undifferentiated Shock?
+
+* [Written by Salim Rezaie](https://rebelem.com/author/srrezaie/)
+* REBEL Cast
+* Medical Category:  [Resuscitation](https://rebelem.com/medical-category/resuscitation/)
+* [Resuscitation](https://rebelem.com/tag/resuscitation/), [SHoC-ED](https://rebelem.com/tag/shoc-ed/)
+
+**![](https://i0.wp.com/rebelem.com/wp-content/uploads/2018/08/Screen-Shot-2018-07-20-at-1.29.49-PM.png?resize=300%2C168&ssl=1)Background:**POCUS has been touted as the stethoscope 2.0, a true game changer in patient care.  There is no patient population that this statement should hold more true for, than in patients with undifferentiated shock (SBP <100mmHg or SI > 1). Everyone has a story about how ultrasound changed their management or even saved a patient’s life. Unfortunately, the plural of anecdote is not data.  To date, there have not been any prospective randomized controlled trials examining POCUS outcomes on survival in this population.  Enter the Sonography in Hypotension and Cardiac Arrest in the Emergency Department (SHoC-ED) trial.
+
+## REBEL Cast Episode 58 – Would you be SHoC-ED if POCUS did not Improve Clinical Outcomes in Patients with Undifferentiated Shock?
+
+[Click here for Direct Download of Podcast](http://traffic.libsyn.com/rebelcast/FINAL_REBEL_Cast_Ep57_-_Would_you_be_SHoC-ED_if_POCUS_did_not_Improve_Clinical_Outcomes_in_Patients_with_Undifferentiated_Shock-.mp3)
+
+**What They Did:** This was an international, multicenter, randomized controlled trial from 6 centers (3 centers in North America and 3 centers in South Africa) of patients with undifferentiated hypotension (SBP <100mmHg or Shock Index > 1) in the ED randomized to an early POCUS protocol + standard care vs standard care without POCUS evaluating survival and clinical outcomes.
+
+### **POCUS Protocols Used (Combination of):**
+
+* Abdominal and Cardiac Evaluation with sonography in Shock (ACES)
+* Rapid Ultrasound for Shock and Hypotension (RUSH)
+
+### **Outcomes:**
+
+* Primary: Survival at 30d or hospital discharge
+* Secondary:
+  + Initial treatment (inotrope and IV fluid administration)
+  + Investigations (rates of CT use)
+  + Admissions (Hospital and ICU)
+  + Length of stay (Hospital and ICU)
+
+### **Inclusion:**
+
+* Sustained SBP <100mmHg
+* Shock index > 1.0 + SBP < 120mmHg
+* ≥19 years of age
+
+### **Exclusion:**
+
+* Pregnant
+* Necessity of cardiopulmonary resuscitation or other advanced cardiac life support interventions (i.e. defibrillation, emergency pacing, insertion of ventricular assist device)
+* History of significant trauma in the past 24 hours
+* 12 lead ECG diagnostic of acute myocardial infarction
+* Obvious cause for hypotension or shock
+* Previously known diagnosis from another hospital (for transferred patients)
+* A vagal episode as cause of hypotension
+* Low blood pressure considered to be non-pathologic (normal variant or other)
+
+### **Results:**
+
+* Follow up completed for 270 out of 273 patients
+  + Most common category of shock = non-cardiogenic (87.6%)
+  + Most common diagnosis = occult sepsis (52%)
+* Survival at 30d or Hospital Discharge:
+  + Early POCUS + Standard Care: 76.5%
+  + Standard Care Without POCUS: 76.1%
+  + 95% CI: -10.2% – 11%
+* Survival at 30d or Hospital Discharge in North America:
+  + Early POCUS + Standard Care: 85.4%
+  + Standard Care Without POCUS: 81.8%
+  + 95% CI -8.1% – 15.3%
+* Survival at 30d or Hospital Discharge in South Africa:
+  + Early POCUS + Standard Care: 59.6%
+  + Standard Care Without POCUS: 65.2%
+  + 95% CI: -15.2% – 26.0%
+* No differences in rates of CT scanning, inotrope use, intravenous fluid use, ICU admissions, or total length of stay
+
+### **Strengths:**
+
+* This study asks an important clinical question about the use of POCUS in shock patients and evaluates patient oriented outcomes
+* Several North American investigating physicians visited South Africa, and vice versa, to confirm that competency standards were comparable at all locations
+* Categories of shock and diagnoses were established by independent chart review by 2 clinicians, blinded to the initial sonographer, POCUS findings, initial and revised diagnoses
+* Baseline demographics and vital signs were similar between groups
+
+### **Limitations:**
+
+* Exclusion of “clear cause of shock.” Would have been useful information to know how many times there was a “clear cause” and then POCUS changed that diagnosis
+* This was a convenience sample of eligible patients only when appropriately trained staff were immediately available in the ED. As we have discussed before on the blog, the issue with convenience sampling is that the sample represented in the study is not representative of an entire population.  How do we know that the patients not enrolled that would have been eligible would not have altered the results of the study?
+* The definition of sustained hypotension of <100mmHg is not clear from the paper.Is this 2 minutes, 5 minutes, 30 minutes, etc?
+* POCUS scans were performed within the first 60 minutes of the patient visit, and all findings were recorded immediately after each step. In both groups physicians performed a secondary clinical assessment and recorded their revised impressions at 60 minutes. POCUS is typically done within minutes of arrival in clinical practice, so 60 minutes of the wrong treatment is not going to result in beneficial outcomes.
+* Although the physicians using POCUS are trained in POCUS at the 6 different sites there was no inter-observer evaluation to see if what was read on the ultrasound would be read by someone else the same way
+* This was a very small study. A huge issue with this study
+
+--- FUENTE WEB ---
+Título: A Systemic Review on the Diagnostic Accuracy of Point-of-Care Ultrasound in Patients With Undifferentiated Shock in the Emergency Department
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9009815
+Score: 0.6107197448590114
+
+Texto:
+# A Systemic Review on the Diagnostic Accuracy of Point-of-Care Ultrasound in Patients With Undifferentiated Shock in the Emergency Department
+
+Ingvar Berg, Kris Walpot, Hein Lamprecht, Maxime Valois, Jean-François Lanctôt, Nadim Srour, Crispijn van den Brand
+
+Cureus · 2022-03-15 · 14(3):e23188 · DOI: 10.7759/cureus.23188 · PMID: 35444920 · PMCID: PMC9009815
+
+## Abstract
+
+Early identification of the shock type and correct diagnosis is associated with better outcomes. Previous studies have suggested that point-of-care ultrasound (POCUS) increases the diagnostic accuracy of patients in undifferentiated shock. However, a complete overview of the diagnostic accuracy of POCUS and the related treatment changes when compared to standard care is still limited. Our objective was to compare POCUS against standard practice regarding the diagnostic accuracy and specific therapeutic management changes (fluid volume administration and vasopressor use) in patients with undifferentiated shock in the emergency department (ED).
+
+We conducted a systematic review in concordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses. A systematic search was performed using Embase, PubMed, Cochrane Central Register for Controlled Trials, and clinicaltrials.gov. Two physicians independently selected the articles and assessed the quality of the studies independently with the Quadas-2 tool. All included studies used POCUS in adult patients in undifferentiated shock and described diagnostic accuracy or specific therapeutic management changes (fluid volume administration or vasopressor use) and compared this to standard care. The primary outcome was diagnostic accuracy. Secondary outcomes were the amount of fluid administered and vasopressor use in the ED. Only articles published after 1996 were included.
+
+There were 10,805 articles found of which 6 articles were included. Four out of six studies reported diagnostic accuracy, three reported on fluid administration and vasopressors. We found that the diagnostic accuracy improved through the use of POCUS when compared to the standard care group, increasing overall diagnostic accuracy from 45-60% to 80-89% when combined with clinical information. There was no significant difference in fluid administration or vasopressor use between the groups.
+
+In our systematic review, we found that the use of POCUS in patients that presented with undifferentiated shock in the ED improved the diagnostic accuracy of the shock type and final diagnosis. POCUS resulted in no changes in fluid administration or vasopressor use when compared to standard care. However, the results should be interpreted within the limitations of some of the studies that were included in the review.
+
+## Keywords
+
+resuscitation, pocus, ultrasound, hypotension, shock
+
+## Introduction and background
+
+Shock represents 0.4% to 1.3% of all emergency department (ED) presentations and up to one-third of all intensive care unit (ICU) admissions [1-3]. It is associated with high morbidity and in-hospital mortality of up to 48% [1,4-6]. Early recognition by the use of shock alerting systems has been shown to decrease mortality. Therefore, it seems reasonable to assume that rapid and accurate detection of the cause of shock has the potential to improve patient outcomes further [7].
+
+While physical examination alone is unreliable to accurately determine the correct cause of hypotension [8,9], evidence suggests that point-of-care ultrasound (POCUS) has the potential to obtain good diagnostic accuracy in patients with hypotension in the ED [10,11]. The use of POCUS has gained widespread acceptance in recent years and is progressively becoming the standard of care in the evaluation of critically ill patients [12]. Pneumothorax, pericardial tamponade, fluid hypovolemia, left ventricular failure, and right ventricular strain can all be detected by POCUS [13,14]. As a result, many approaches to optimize and organize the use of POCUS in shock have been described [4,15-22]. However, there is a lack of overview of the diagnostic accuracy of POCUS in undifferentiated shock patients that present to the ED.
+
+Therefore, the objective of this systematic review is to compare POCUS against standard practice regarding the diagnostic accuracy and specific therapeutic management changes (fluid volume administration and vasopressor use) in patients with undifferentiated shock in the ED.
+
+## Review
+
+Materials and methods
+
+Literature Review
+
+The reporting of the present review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement [23].
+
+Search Strategy
+
+A search strategy was constructed with medical subject headings and keywords focusing on "POCUS," "shock," and "emergency department" (Appendices: Table 4). An initial search was conducted on September 14, 2015, and a follow-up search was conducted on November 27, 2020. The following databases were searched: EMBASE through OVID (January 1, 1996 to November 27, 2020), PubMed (January 1, 1996 to November 27, 2020), and Cochrane Central Register for Controlled Trials (May 24, 2019). We searched the reference lists of appropriate studies, most relevant guidelines and consulted the clinicaltrials.gov registry (April 12, 2020), after which we contacted the authors of all ongoing trials on this topic for preliminary results.
+
+Inclusion and Exclusion Criteria
+
+We included studies that used POCUS in adult patients in undifferentiated shock, described diagnostic accuracy or specific therapeutic management changes (fluid volume administration or vasopressor use), and compared this to standard care. The following studies were excluded: (i) studies conducted outside of an ED setting, (ii) differentiated shock (e.g. trauma, septic shock), (iii) studies that included pregnant patients or patients <18 years old, (iv) studies that did not use ultrasound as a diagnostic tool to determine or exclude the cause of shock in a clinical setting, (v) stu
+
+--- FUENTE WEB ---
+Título: (PDF) LO43: Does point of care ultrasound improve resuscitation markers in emergency department patients with undifferentiated hypotension? The first Sonography in Hypotension and Cardiac Arrest in the Emergency Department (SHOC-ED 1) Study; an international randomized controlled trial
+URL: https://www.academia.edu/97222512/LO43_Does_point_of_care_ultrasound_improve_resuscitation_markers_in_emergency_department_patients_with_undifferentiated_hypotension_The_first_Sonography_in_Hypotension_and_Cardiac_Arrest_in_the_Emergency_Department_SHOC_ED_1_Study_an_international_randomized_controlled_trial
+Score: 0.5940180773670057
+
+Texto:
+![Academia.edu](//a.academia-assets.com/images/academia-logo-redesign-2015-A.svg)
+![Academia.edu](//a.academia-assets.com/images/academia-logo-redesign-2015.svg)
+
+Outline
+
+![First page of “LO43: Does point of care ultrasound improve resuscitation markers in emergency department patients with undifferentiated hypotension? The first Sonography in Hypotension and Cardiac Arrest in the Emergency Department (SHOC-ED 1) Study; an international randomized controlled trial”](https://0.academia-photos.com/attachment_thumbnails/98904151/mini_magick20230220-1-1tmg79a.png?1676903312)
+![PDF Icon](//a.academia-assets.com/images/single_work_splash/adobe_icon.svg)
+
+Download Free PDF
+
+# LO43: Does point of care ultrasound improve resuscitation markers in emergency department patients with undifferentiated hypotension? The first Sonography in Hypotension and Cardiac Arrest in the Emergency Department (SHOC-ED 1) Study; an international randomized controlled trial
+
+![Profile image of D. Fredericks](//a.academia-assets.com/images/tiny_no_pic.png)
+
+2017, CJEM
+
+…
+
+1 page
+
+![](//a.academia-assets.com/images/academia-logo-capital-white.svg)
+
+#### Sign up for access to the world's latest research
+
+## Abstract
+
+Introduction: Point of Care Ultrasound (PoCUS) protocols are commonly used to guide resuscitation for emergency department (ED) patients with undifferentiated non-traumatic hypotension. While PoCUS has been shown to improve early diagnosis, there is a minimal evidence for any outcome benefit. We completed an international multicenter randomized controlled trial (RCT) to assess the impact of a PoCUS protocol on key resuscitation markers in this group. We report diagnostic impact and mortality elsewhere. Methods: The SHoC-ED1 study compared the addition of PoCUS to standard care within the first hour in the treatment of adult patients presenting with undifferentiated hypotension (SBP&lt;100 mmHg or a Shock Index &gt;1.0) with a control group that did not receive PoCUS. Scans were performed by PoCUS-trained physicians. 4 North American, and 3 South African sites participated in the study. Resuscitation outcomes analyzed included volume of fluid administered in the ED, changes in shock ...
+
+## Related papers
+
+Canadian Journal of Emergency Medicine
+
+CJEM, 2019
+
+ABSTRACTObjectivesPoint-of-care ultrasound (POCUS) is used increasingly during resuscitation. The aim of this study was to assess whether combining POCUS and electrocardiogram (ECG) rhythm findings better predicts outcomes during cardiopulmonary resuscitation in the emergency department (ED).MethodsWe completed a health records review on ED cardiac arrest patients who underwent POCUS. Primary outcome measurements included return of spontaneous circulation (ROSC), survival to hospital admission, and survival to hospital discharge.ResultsPOCUS was performed on 180 patients; 45 patients (25.0%; 19.2%–31.8%) demonstrated cardiac activity on initial ECG, and 21 (11.7%; 7.7%–17.2%) had cardiac activity on initial POCUS; 47 patients (26.1%; 20.2%–33.0%) achieved ROSC, 18 (10.0%; 6.3%–15.3%) survived to admission, and 3 (1.7%; 0.3%–5.0%) survived to hospital discharge. As a predictor of failure to achieve ROSC, ECG had a sensitivity of 82.7% (95% CI 75.2%–88.7%) and a specificity of 46.8% (...
+
+Cardiology Journal
+
+Background: Echocardiography in the setting of resuscitation can provide information as to the cause of the cardiac arrest, as well as indicators of futility. This systematic review and meta-analysis were performed to determine the value of point-of-care ultrasonography (PoCUS) in the assessment of survival for adult patients with cardiac arrest. Methods: This meta-analysis was performed in adherence to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. PubMed, EMBASE, Web of Science, Cochrane have been searched from databases inception until March 2 nd 2021. The search was limited to adult patients with cardiac arrest and without publication dates or country restrictions. Papers were chosen if they met the required criteria relating to the sensitivity, specificity, accuracy, positive predictive value, and negative predictive value of this diagnostic technique concerning resuscitation outcomes. Results: This systematic review identified 20 studies. Overall, for survival to hospital discharge, PoCUS was 6.2% sensitivity (95% confidence interval [CI] 4.7% to 8.0%) and 2.1% specific (95% CI 0.8-4.2%). PoCUS sensitivity and specificity for return of spontaneous circulation were 23.8% (95% CI 21.4-26.4%) and 50.7% (95% CI 45.8-55.7%) respectively, and for survival to admission 13.8% (95% CI 12.2-15.5%) and 20.1% (95% CI 16.2-24.3%), respectively. Conclusions: The results do not allow unambiguous recommendation of PoCUS as a predictor of resuscitation outcomes and further studies based on a large number of patients with full standardization of operators, their training and procedures performed were necessary.
+
+Cureus, 2019
+
+Open Access Original Article
+
+Annals of emergency medicine, 2018
+
+Point-of-care ultrasonography protocols are commonly used in the initial management of patients with undifferentiated hypotension in the emergency department (ED). There is little published evidence for any mortality benefit. We compare the effect of a point-of-care ultrasonography protocol versus standard care without point-of-care ultrasonography for survival and clinical outcomes. This international, multicenter, randomized controlled trial recruited from 6 centers in North America and South Africa and included selected hypotensive patients (systolic blood pressure &lt;100 mm Hg or shock index &gt;1) randomized to early point-of-care ultrasonography plus standard care versus standard care without point-of-care ultrasonography. Diagnoses were recorded at 0 and 60 minutes. The primary outcome measure was survival to 30 days or hospital discharge. Secondary outcome measures included initial treatment and investigations, admissions, a
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
