@@ -1,0 +1,657 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: right ventricular dysfunction in pulmonary embolism
+
+PAPERS RECUPERADOS DE PUBMED:
+--- PAPER PUBMED ---
+Título: 2026 guideline updates for acute pulmonary embolism.
+Revista: The American journal of emergency medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43125917
+DOI: 10.1016/j.ajem.2026.11.033
+URL: https://pubmed.ncbi.nlm.nih.gov/43125917/
+
+Abstract:
+Acute pulmonary embolism (PE) is a common condition evaluated and managed in the emergency department setting with a broad spectrum of disease severity, ranging from asymptomatic to lethal. In 2026, the American Heart Association and American College of Cardiology published the first dedicated joint guidelines on acute PE. This guideline provides recommendations concerning evaluation and management, risk stratification, laboratory testing and imaging, and management. These guidelines incorporate the age-adjusted D dimer and YEARS algorithm and a new classification system for acute PE: category A (subclinical), category B (symptomatic but low clinical severity score), category C (symptomatic with elevated severity score), category D (incipient cardiopulmonary failure), and category E (cardiopulmonary failure). Among patients with high clinical severity scores (C/D), the guidelines also recommend laboratory testing with troponin, BNP, and lactate and the use of PE response teams to guide choices of interventions. Treatment includes low-molecular-weight heparin for the majority of patients who require parenteral anticoagulation rather than unfractionated heparin. Direct oral anticoagulants are recommended for most patients who are appropriate for discharge. For those requiring hemodynamic support, vasopressors such as norepinephrine should be used, and systemic thrombolysis is reasonable (Class 2a update per guideline alignment when surgical or mechanical circulatory support is unavailable or contraindicated). Sedation and mechanical ventilation should be avoided for patients with right ventricular dysfunction unless clinically necessary. Following discharge, patients should follow up within the first week of discharge for further education, address any barriers to anticoagulation, evaluate treatment adherence, and detect bleeding complications.
+
+--- PAPER PUBMED ---
+Título: Mapping endovascular therapy for acute pulmonary embolism onto the 2026 AHA/ACC clinical categories: Evidence, technique selection, and persisting gaps-A critical narrative synthesis.
+Revista: Current problems in cardiology
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43119049
+DOI: 10.1016/j.cpcardiol.2026.103516
+URL: https://pubmed.ncbi.nlm.nih.gov/43119049/
+
+Abstract:
+Acute pulmonary embolism (PE) is the third leading cause of cardiovascular death, and its mortality reflects right ventricular (RV) failure rather than thrombus bulk. Systemic thrombolysis is recommended in unstable patients, on four trials of 224 patients, but increases major bleeding and stroke in normotensive patients with RV dysfunction - the limitation that prompted catheter-based reperfusion. The 2026 AHA/ACC guideline replaces blood-pressure-based classification with five categories (A-E) grading cardiopulmonary failure physiologically. Narrative review. MEDLINE was searched through PubMed to November 2026 for acute PE, risk stratification, catheter-directed thrombolysis (CDT) and mechanical thrombectomy (MT); the manuscript was self-appraised against the six SANRA items. HI-PEITHO is the first trial in which a catheter-based therapy reduced a clinical composite against anticoagulation alone, driven by fewer decompensations, not fewer deaths; STORM-PE is the first randomized comparison of MT with anticoagulation alone, on an imaging endpoint. PEERLESS favored MT over CDT on a win ratio driven by intensive-care use; excluding that component the estimate was imprecise (1.34; 95% CI 0.78-2.35), neither showing nor excluding a non-resource advantage. Device trials improve the RV/LV ratio and pulmonary pressures early, yet none has shown lower mortality; STORM-PE improved 90-day walking distance but not quality of life. Category E1 carries the strongest recommendation (Class 2a), though the randomized evidence sits in C3; C remains the zone of greatest overtreatment risk. Progress depends less on new devices than on identifying, before intervention, the phenotypes in which reperfusion changes an outcome patients value.
+
+--- PAPER PUBMED ---
+Título: Transcatheter Directed Interventions in Pulmonary Embolism: Recent Evidence, Guidelines and Challenges.
+Revista: Journal of cardiovascular development and disease
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43083076
+DOI: 10.1016/j.jacadv.2026.102957
+URL: https://pubmed.ncbi.nlm.nih.gov/43083076/
+
+Abstract:
+Acute pulmonary embolism (PE) is a major cause of cardiovascular mortality, and managing patients at risk of deterioration despite anticoagulation is challenging. Transcatheter interventions, including catheter-directed thrombolysis (CDT) and mechanical thrombectomy (MT), aim to rapidly unload the right ventricle while limiting the bleeding risk of systemic thrombolysis. Their use long preceded robust evidence, but recent randomised trials have changed this. In normotensive patients with right ventricular dysfunction and elevated cardiac biomarkers, low-dose CDT, with or without ultrasound, reduced early clinical deterioration in two trials with differing eligibility criteria: HI-PEITHO required troponin elevation and at least two additional markers of cardiorespiratory compromise, whereas PRAGUE-26 required troponin or natriuretic peptide elevation. No statistically significant difference in major bleeding was detected, although mortality did not improve and intracranial haemorrhage occurred. MT accelerated right ventricular recovery versus anticoagulation and, in an open-label trial against CDT, improved a composite driven by deterioration and intensive care use. Guidelines predate most of these data and differ between continents: the 2019 European Society of Cardiology guideline and European consensus documents reserve transcatheter treatment mainly for high-risk PE with contraindicated or failed thrombolysis and for rescue after deterioration, whereas the 2026 American Heart Association/American College of Cardiology guideline allows its consideration in incipient cardiopulmonary failure. This review summarises techniques, evidence and recommendations, and it discusses patient selection, comparative effectiveness and long-term outcomes. Pending updates, decisions should be individualised by multidisciplinary PE response teams.
+
+--- PAPER PUBMED ---
+Título: Interventional reperfusion for pulmonary embolism.
+Revista: JAAPA : official journal of the American Academy of Physician Assistants
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43070664
+DOI: 10.1097/01.JAA.0000000000000402
+URL: https://pubmed.ncbi.nlm.nih.gov/43070664/
+
+Abstract:
+The management of patients with intermediate-risk pulmonary embolism (PE) has evolved in recognition of this unique population's potential for circulatory collapse. Systemic thrombolysis, catheter-directed thrombolysis (CDT), and mechanical thrombectomy are reperfusion therapies typically reserved for patients with high-risk PE. Intermediate-risk PE represents a dynamic pathophysiologic state, whereby right ventricular dysfunction (RVD) may progress to cardiogenic shock in minutes to hours. More recent evidence suggests that early reperfusion for patients with intermediate-risk PE can have a profound impact on mortality (and adverse bleeding events) compared with anticoagulation alone. Anticoagulation is paramount in PE management, although recent trends highlight a reliance on unfractionated heparin despite evidence favoring alternative anticoagulation strategies. Modern perspectives on PE management emphasize early identification of RVD and escalation to interventional reperfusion, using vasoactive medications as a bridge to therapy.
+
+--- PAPER PUBMED ---
+Título: How to identify patients with low-risk acute pulmonary embolism: clinical implications and knowledge gaps.
+Revista: Cardiology journal
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43048849
+DOI: 10.17219/acem/187187
+URL: https://pubmed.ncbi.nlm.nih.gov/43048849/
+
+Abstract:
+Acute pulmonary embolism (APE) is a common disease, affecting 75-269 out of 100,000 people each year. The clinical spectrum of APE is broad, ranging from asymptomatic or mild dyspnea to shock and cardiac arrest. A significant number of patients could be treated on an outpatient basis; however, there are no clear criteria for selecting individuals who could be safely treated at home. Although there is evidence of the safety and effectiveness of selection for home treatment based on the simplified Pulmonary Embolism Severity Index (sPESI) or the Hestia criteria, further analyses showed the benefits of combining these criteria with assessment of right ventricular dysfunction (RVD) on imaging and laboratory biomarker testing (troponins and N-terminal pro-B-type natriuretic peptide [NT-proBNP]). Another issue that should not be neglected is the assessment of bleeding risk associated with anticoagulant treatment initiation. This state-of-the-art review provides a comprehensive overview of risk stratification in patients with APE, focusing particularly on low-risk patients who can be safely treated at home.
+
+--- PAPER PUBMED ---
+Título: Temporary Mechanical Circulatory Support in Pulmonary Embolism.
+Revista: Clinics in chest medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42977387
+DOI: 10.1016/j.ccm.2026.07.013
+URL: https://pubmed.ncbi.nlm.nih.gov/42977387/
+
+Abstract:
+This article highlights the limitations of thrombolysis in high-risk pulmonary embolism and the emerging role of temporary mechanical circulatory support, especially venoarterial extracorporeal membrane oxygenation, as a bridge to recovery or definitive therapy. The pathophysiology of right ventricular failure in pulmonary embolism, risk stratification strategies, and decision-making frameworks for initiating mechanical circulatory support are reviewed. Further, we cover practical considerations, including device selection, circuit management during thrombectomy, and the imperative for preanesthesia planning in risk mitigation. Finally, this article highlights the importance of conducting prospective and randomized studies on device choice, timing, and integration with reperfusion strategies.
+
+--- PAPER PUBMED ---
+Título: Intensive Care Unit Management of the Hemodynamically Significant Pulmonary Embolism.
+Revista: Clinics in chest medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42977378
+DOI: 10.1016/j.ccm.2026.07.004
+URL: https://pubmed.ncbi.nlm.nih.gov/42977378/
+
+Abstract:
+Acute pulmonary embolism remains a major cause of cardiovascular morbidity and mortality, with prognosis determined by right ventricular (RV) adaptation to the abrupt rise in pulmonary vascular resistance. Although most cases can be managed outside the intensive care unit, patients with RV failure, hemodynamic instability, or cardiac arrest require advanced monitoring and intervention. Management in this setting emphasizes rapid diagnosis and risk stratification, timely initiation of reperfusion therapies, and carefully tailored hemodynamic and respiratory support. Optimal outcomes rely on multidisciplinary collaboration, early escalation of care, and individualized, evidence-based decision-making.
+
+--- PAPER PUBMED ---
+Título: Advances in Risk Stratification of Pulmonary Embolism.
+Revista: Clinics in chest medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42977377
+DOI: 10.1016/j.ccm.2026.07.003
+URL: https://pubmed.ncbi.nlm.nih.gov/42977377/
+
+Abstract:
+Normotensive patients with pulmonary embolism (PE) experience highly variable outcomes. Despite advances in clinical prediction tools, echocardiography, and computed tomographic imaging, there is no universally agreed upon strategy to identify which normotensive patients with PE are at risk of decompensation. This article reviews the current state of evidence and recent advances in risk prediction tools, echocardiography, and imaging to predict clinical deterioration.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | Circulation
+URL: https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415
+Score: 0.7442848
+
+Texto:
+# 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines
+
+This article has been corrected.
+
+[VIEW CORRECTION](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001462)
+
+## Abstract
+
+### AIM
+
+The “2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults” is a de novo guideline that provides comprehensive recommendations for the evaluation, management, and follow-up of adult patients (≥18 years of age) with acute pulmonary embolism (PE). A key feature of this guideline is the introduction of the AHA/ACC Acute Pulmonary Embolism Clinical Categories, which enhance the precision of severity classification, prognosis assessment, and evidence-based therapeutic decision-making.
+
+### METHODS
+
+A comprehensive literature search was conducted from February 2024 to October 2024 to identify clinical studies, reviews, and other evidence conducted on human subjects that were published in English from MEDLINE (through PubMed), EMBASE, the Cochrane Library, Agency for Healthcare Research and Quality, and other selected databases relevant to this guideline. Select key studies published until April 2025 were added by the guideline writing committee as appropriate.
+
+### STRUCTURE
+
+The focus of this clinical practice guideline is an evidence-based and patient-centered approach for acute PE evaluation and management of the adult patient. This guideline encompasses the period from the onset of symptoms through clinical follow-up, focusing on risk outcomes assessment, clinical diagnosis of acute PE, appropriate use of adjunctive cardiovascular testing, and management in both the acute and early post-acute phases of PE. It addresses evidence-based diagnostic and management strategies (including pharmacological therapies, advanced interventional therapies, and in-hospital support) for acute PE and associated outcomes.
+
+## Table of Contents
+
+3\.
+
+3.1.
+
+3.2.
+
+4\.
+
+4.1.
+
+4.2.
+
+5\.
+
+## Top Take-Home Messages
+
+1\.
+
+A new clinical classification scheme is presented, entitled “Acute Pulmonary Embolism Clinical Categories,” with 5 categories (A-E) and subcategories, ranging from low to high risk for adverse outcomes, in order to enhance the precision of severity classification, prognosis assessment, and evidence-based therapeutic decision-making for patients presenting with acute pulmonary embolism (PE).
+
+2\.
+
+Patients with acute PE who are asymptomatic (AHA/ACC PE Category A) can safely be discharged home from the emergency room and do not need to be hospitalized.
+
+3\.
+
+Early hospital discharge is generally recommended for patients with acute PE who are symptomatic but have a low clinical severity score (AHA/ACC PE Category B).
+
+4\.
+
+Symptomatic patients with acute PE and an elevated clinical severity score, including those with elevated biomarkers and/or right ventricular dysfunction (AHA/ACC PE Category C), incipient cardiopulmonary failure (AHA/ACC PE Category D), and those with cardiopulmonary failure characterized by persistent hypotension (AHA/ACC PE Category E) should be hospitalized to optimize treatment strategies.
+
+5\.
+
+Advanced therapies, including systemic thrombolysis, catheter-based thrombolysis, mechanical thrombectomy, and surgical embolectomy are reasonable for patients with acute PE in AHA/ACC PE Category E1 and can be considered for patients with acute PE in AHA/ACC PE Category D1-2.
+
+6\.
+
+PE response teams (PERTs) are recommended to improve timeliness of care.
+
+7\.
+
+In patients with acute PE who require initial parenteral anticoagulant therapy, low-molecular-weight heparin (LMWH) is recommended over unfractionated heparin (UFH).
+
+8\.
+
+In patients with acute PE who are eligible for oral anticoagulation, direct oral anticoagulants (DOACs) are recommended over vitamin K antagonists (VKAs), unless contraindicated, to prevent recurrent venous thromboembolism (VTE) and reduce major bleeding.
+
+9\.
+
+In patients with a first acute PE without a major reversible risk factor and in those with a persistent risk factor, continuing anticoagulation beyond the initial treatment phase (3-6 months) into the extended phase is recommended.
+
+10\.
+
+Patients who have had acute PE should be asked about PE-related symptoms and functional limitations at every visit for at least 1 year to screen for chronic thromboembolic pulmonary disease (CTEPD) or other causes of dyspnea and functional limitation.
+
+## Preamble
+
+Since 1980, the American College of Cardiology (ACC) and American Heart Association (AHA) have translated scientific evidence into clinical practice guidelines with recommendations to improve cardiovascular health. These guidelines, based on systematic methods to evaluate and classify evidence, provide a foundation for delivering high-quality cardiovascular care. When applicable, the guidelines also provide economic value statements that apply cost-effectiveness analyses. The methodology for these economic value statements can be found in the
+
+[AHA/ACC Statement on Cost Value Methodology](https://www.jacc.org/doi/10.1016/j.jacc.2025.05.009)publication.The[1](#core-collateral-R1)[ACC/AHA Guideline Core Principles and Development Process](https://www.jacc.org/doi/10.1016/j.jacc.2025.06.013)publication describes best practices for cardiology clinicians and additional background on the methodology used in the creation of guidelines.Details about the alignment between the US Food and Drug Administration approval processes for drugs and devices and AHA/ACC guideline methodology can be found in the[2](#core-collateral-R2)[Guidance for Incorporating FDA Processes](https://www.jacc.org/doi/10.1016/j.jacc.2025.05.006).[3](#core-collateral-R3)
+
+Guidelines are intended to define practices meeting the needs of patients in most, but not all, circumstances and
+
+--- FUENTE WEB ---
+Título: Managing right ventricular failure in the setting of pulmonary embolism | Cleveland Clinic Journal of Medicine
+URL: https://www.ccjm.org/content/92/5/301
+Score: 0.6889575252683215
+
+Texto:
+## ABSTRACT
+
+Pulmonary embolism (PE) has a significant impact on right-sided heart function. Clinical presentation can range from no involvement of the right ventricle to right ventricular dysfunction, cardiogenic shock, and even cardiac arrest. The authors explore the pathophysiology of PE-induced right ventricular failure, emphasizing the mechanisms by which PE contributes to dysfunction, current diagnostic tools for risk stratification, and the importance of timely diagnosis. The primary focus is on strategies for managing right ventricular failure secondary to PE, including medical, percutaneous interventional, and surgical options. Recent advances in the field are also noted, including emerging therapies and evolving treatment algorithms.
+
+- Inpatient mortality for patients with high-risk PE is as high as 42.1% and is primarily due to right ventricular dysfunction from a sudden rise in right ventricular afterload.
+- Risk of mortality is classified as low, intermediate (intermediate low-risk and intermediate high-risk), and high.
+- Management of PE with right ventricular involvement of varying severity requires prompt and concomitant integration of several approaches: management of hemodynamics (preload and afterload), reperfusion, pharmacologic support, supportive care, and, in refractory cases, use of mechanical circulatory support and advanced therapy.
+
+Pulmonary embolism (PE) significantly impacts right-sided heart function. Clinical presentation can range from no involvement of the right ventricle to right ventricular dysfunction, cardiogenic shock, and even cardiac arrest. In a retrospective subset from the Pulmonary Embolism Response Team Consortium Registry,[1](#ref-1) inpatient mortality was as high as 42.1% in patients with high-risk PE with hemodynamic collapse (termed *catastrophic* PE). Management requires critical evaluation, risk stratification, and multidisciplinary care that can include medical, percutaneous interventional, and surgical options. This article predominantly discusses patients classified as having intermediate- and high-risk PE, given the associated hemodynamics and involvement of the right ventricle.
+
+## RIGHT VENTRICULAR FAILURE IN ACUTE PE
+
+Acute PE is associated with an elevated risk of death, primarily due to acute right ventricular dysfunction resulting from a sudden rise in right ventricular afterload.[2](#ref-2) Vascular obstruction caused by thrombus in the pulmonary arterial circulation can lead to significant increases in pulmonary pressures and pulmonary vascular resistance, raising right ventricular afterload. In PE, hypoxemia and pulmonary vasoconstrictors also contribute to pulmonary vascular resistance. The crescent-shaped right ventricle, characterized by fine layers of myofibrils arranged in series for volume expansion and enhanced compliance compared with the left ventricle, is designed to tolerate preload changes and is compliant in low-pressure systems. It struggles to adapt rapidly to acute elevations in circulatory pressures and has limited capacity to adapt to sudden increases in afterload.
+
+During an acute PE, the right ventricle attempts to preserve right ventricle–pulmonary artery coupling and maintain stroke volume and cardiac output by dilating and altering its geometry.[3](#ref-3) However, the right ventricle cannot endure consistently elevated pressures, which leads to further right ventricular dilation and acute septal deviation toward the left ventricle, giving rise to altered ventricular interdependence—a phenomenon where the performance of one ventricle is influenced by the other due to the shared interventricular septum. Consequently, the right ventricle exerts pressure on the interventricular septum, impairing filling of the left ventricle, decreasing left ventricular preload, and reducing blood supply to the coronary arteries.
+
+The increase in right ventricular intramural pressure and wall tension also causes straightening of the wall of the right ventricle, leading to decreased right coronary artery perfusion and right ventricular ischemia, even in individuals without preexisting coronary disease.[2](#ref-2) Furthermore, with persistent right ventricular dilation and enlargement, the tricuspid valve annulus may expand, resulting in inadequate closure of the valve leaflets and subsequent secondary tricuspid regurgitation. These effects create a cycle of ischemia, compounded by decreased oxygenation from obstructive thrombotic material, resulting in a drop in blood pressure and hemodynamic changes, all of which may manifest as syncope, hypotension, cardiogenic shock, and cardiac arrest ([Figure 1](#F1)).[2](#ref-2),[4](#ref-4) Moreover, this dysfunction permits retrograde blood flow into the right atrium, compromising right ventricular filling, elevating right atrial pressure, and contributing to progressive venous congestion.
+
+![Illustration of the pathophysiology and development of right ventricular (RV) failure in the setting of acute increase in afterload caused by pulmonary embolism. LV = left ventricular Based on information from references 2 and 4.](https://www.ccjm.org/content/ccjom/92/5/301/F1.medium.gif)
+
+## DIAGNOSTIC AND PROGNOSTIC TOOLS IN ACUTE PE
+
+Signs of right ventricular involvement can be observed through laboratory and imaging studies. Computed tomography pulmonary angiography has been a cornerstone in the diagnosis of acute PE due to its detailed contrast enhancement of pulmonary vasculature. It is also a valuable tool in assessment of the right ventricle. Per the 2019 European Respiratory Society (ERS) guidelines, an increase in the right ventricle-to-left ventricle diameter ratio greater than 1 found with computed tomography pulmonary angiography ([Figure 2](#F2)) is indicative of acute right ventricular dysfunction, and is associated with increased risk of adverse outcomes and all-cause and PE-related mortality.[5](#ref-5)–[7](#ref-7) Additional findings that may be supportive of acute right v
+
+--- FUENTE WEB ---
+Título: Mechanical thrombectomy in intermediate-high risk pulmonary embolism: progress, promise, and remaining uncertainty - Sapir - Journal of Thoracic Disease
+URL: https://jtd.amegroups.org/article/view/120316/html
+Score: 0.6771830154398413
+
+Texto:
+# Mechanical thrombectomy in intermediate-high risk pulmonary embolism: progress, promise, and remaining uncertainty
+
+## Introduction
+
+Intermediate-high risk pulmonary embolism (PE) represents one of the most clinically challenging and debated areas in cardiovascular medicine. These patients are, by definition, hemodynamically stable, yet they carry objective evidence of right ventricular (RV) dysfunction and myocardial injury, a combination that places them at elevated risk for clinical deterioration. The stakes are high, with mortality ranging from 3 to 15% in this group compared with approximately 1% with low risk PE and exceeding 25% in those presenting with hemodynamic instability due to acute PE ([1](#B1),[2](#B2)). Even among those who survive the acute episode, residual disease imposes a significant long-term burden. Up to 50% of survivors experience persistent dyspnea and/or functional impairment despite 3 months of therapeutic anticoagulation, coined post-PE syndrome and reflecting persistent pulmonary vascular impairment due to unresolved thromboembolic obstruction ([3](#B3),[4](#B4)).
+
+Anticoagulation is the foundation of PE treatment and is highly effective at stopping clot propagation and preventing recurrence. It does not, however, directly dissolve existing thrombus or rapidly unload the RV, and in a condition where hemodynamic deterioration can unfold over hours, that distinction matters. Systemic thrombolysis offers rapid clot dissolution and has been shown to reduce the rate of hemodynamic decompensation however, this benefit is offset by a substantial increase in major bleeding, including hemorrhagic stroke (2% *vs.* 0.2%), as demonstrated in the PEITHO trial ([5](#B5)). As a result, clinicians managing intermediate-high risk PE face a difficult dilemma: intervene early and accept procedural or bleeding risk or manage conservatively and accept the risk of potential deterioration.
+
+Catheter-based therapies have emerged as an attempt to navigate this therapeutic gap. The appeal is straightforward: achieve more rapid hemodynamic improvement while limiting systemic exposure to fibrinolytics. Over the past decade, multiple studies have demonstrated improvements in right ventricle/left ventricle (RV/LV) ratio and physiological parameters using catheter-directed thrombolysis and mechanical thrombectomy ([6](#B6)-[11](#B11)). Most of these studies, however, lacked a randomized comparison against anticoagulation alone, the very therapy these approaches are meant to supplement or replace.
+
+The STORM-PE trial was designed to address that gap directly. It is the first randomized controlled trial to compare mechanical thrombectomy plus anticoagulation head-to-head against anticoagulation alone in intermediate-high risk PE, and its results are a key step forward for the field.
+
+## Key findings and clinical implications
+
+STORM-PE is a multicenter, international randomized controlled trial enrolling 100 patients with intermediate-high risk PE across 22 sites in the United States, Canada, New Zealand, and Poland. Patients were randomized 1:1 to computer-assisted vacuum thrombectomy (CAVT) using the Lightning Flash 16F catheter system (Penumbra, Inc.) plus anticoagulation, versus anticoagulation alone. The primary endpoint was the change in RV/LV ratio at 48 hours, measured by repeat computed tomography pulmonary angiography (CTPA) and adjudicated by a blinded independent imaging core laboratory. Secondary endpoints included a composite of major adverse events within 7 days and a range of additional physiological parameters. Longer-term outcomes including functional status, quality of life, and the 6-minute walk test are being collected through 90 days and will be reported separately ([12](#B12)).
+
+CAVT led to a greater reduction in RV/LV diameter at 48 hours compared with anticoagulation alone (0.52±0.37 *vs.* 0.24±0.40), reflecting more effective early RV unloading. The between-group difference was 0.27 \[95% confidence interval (CI): 0.12 to 0.43; P&lt;0.001]. Notably, 39.1% of patients in the CAVT arm achieved RV/LV ratio normalization (≤1.0) at 48 hours versus only 13.5% in the anticoagulation arm (P=0.005). This three-fold difference in normalization rate, and the overall magnitude of RV/LV improvement with CAVT, represent the largest reported reductions among mechanical thrombectomy trials measured by CTPA ([12](#B12)).
+
+The benefit of thrombectomy was consistently reflected across multiple physiological parameters, supporting a broad and coherent physiological effect. In addition to RV/LV improvement, patients undergoing thrombectomy demonstrated greater reductions in pulmonary artery obstruction (refined modified Miller score reduction of 42.1% *vs.* 15.6%, P≤0.001), faster resolution of tachycardia (100% *vs.* 56.5% of patients with baseline tachycardia resolved at 48 hours, P=0.006), greater reduction in supplemental oxygen requirements (P=0.003), and improved National Early Warning Score 2 (NEWS2, a bedside score reflecting overall physiologic stability; P=0.034) ([12](#B12)).
+
+Procedural outcomes were favorable. Mechanical thrombectomy was technically successful in all 47 patients (100%), with a median thrombectomy time of 25 minutes and no access-site complications. Real-time intraprocedural hemodynamics confirmed the physiological impact, with systolic pulmonary arterial pressure falling from 50.0 to 39.4 mmHg (P≤0.001) and mean pulmonary arterial pressure from 30.9 to 23.0 mmHg (P&lt;0.001) during the procedure ([12](#B12)).
+
+Safety outcomes were reassuring. Only 6 of 100 patients experienced a major adverse event within 7 days, including 2 (4.3%) in the CAVT arm and 4 (7.5%) in the anticoagulation arm (P=0.681). Two PE-related deaths occurred in the CAVT arm, both independently adjudicated as unrelated to the procedure or device, most probably underscoring the severity of the underlying disease rather than procedural harm. Not surprisingly, the CAVT arm showed a greate
+
+--- FUENTE WEB ---
+Título: Management of acute pulmonary embolism 2019: what is new in the updated European guidelines? | Internal and Emergency Medicine | Springer Nature Link
+URL: https://link.springer.com/article/10.1007/s11739-020-02340-0
+Score: 0.6768758303566319
+
+Texto:
+## Abstract
+
+Pulmonary embolism (PE) is the third most frequent acute cardiovascular syndrome. Annual PE incidence and PE-related mortality rates rise exponentially with age, and consequently, the disease burden imposed by PE on the society continues to rise as the population ages worldwide. Recently published landmark trials provided the basis for new or changed recommendations included in the 2019 update of the European Society of Cardiology Guidelines (developed in cooperation with the European Respiratory Society). Refinements in diagnostic algorithms were proposed and validated, increasing the specificity of pre-test clinical probability and d-dimer testing, and thus helping to avoid unnecessary pulmonary angiograms. Improved diagnostic strategies were also successfully tested in pregnant women with suspected PE. Non-vitamin K antagonist oral anticoagulants (NOACs) are now the preferred agents for treating the majority of patients with PE, both in the acute phase (with or without a brief lead-in period of parenteral heparin or fondaparinux) and over the long term. Primary reperfusion is reserved for haemodynamically unstable patients. Besides, the 2019 Guidelines endorse multidisciplinary teams for coordinating the acute-phase management of high-risk and (in selected cases) intermediate-risk PE. For normotensive patients, physicians are advised to include the assessment of the right ventricle on top of clinical severity scores in further risk stratification, especially if early discharge of the patient is envisaged. Further important updates include guidance (1) on extended anticoagulation after PE, taking into account the improved safety profile of NOACs; and (2) on the overall care and follow-up of patients who have suffered PE, with the aim to prevent, detect and treat late sequelae of venous thromboembolism.
+
+### Similar content being viewed by others
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1186%2Fs43044-026-00771-2/MediaObjects/43044_2026_771_Fig1_HTML.png)
+
+## Acute pulmonary embolism: magnitude of the problem
+
+Venous thromboembolism (VTE), clinically presenting as deep vein thrombosis (DVT) or acute pulmonary embolism (PE), is the third most frequent acute cardiovascular syndrome after myocardial infarction and stroke \[[1](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR1)]. Annual incidence rates for PE lie between 39 and 115 per 100,000 population; for DVT, the rates are 53–162 per 100,000 \[[2](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR2)]. The incidence of VTE is almost eight times higher in individuals aged 80 years or older than in the fifth decade of life \[[2](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR2)]; consequently, and as society’s age, longitudinal studies keep showing a rising tendency in annual PE incidence rates \[[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR6)] over time.
+
+A recent analysis of vital registration data from the World Health Organisation (WHO) Mortality Database (2000–2015) reported an average of 38,929 PE-related deaths each year in 41 states of the WHO European Region (which includes Central Asia) with a total population of approximately 651 million \[[7](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR7)]. Between 2000 and 2015, annual age-standardised PE-related mortality rates decreased by almost 50% (from 12.7 to 6.5 deaths per 100,000 population) without substantial sex-specific differences. Despite this overall favourable trend, the study also showed (1) that PE-related mortality continues to rise exponentially with age, reaching or even exceeding 80 deaths per 100,000 population among the elderly; and (2) that PE also remains a relatively important cause (compared to other causes) of death among younger women, in whom it accounted for up to 13 cases per 1000 deaths \[[7](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR7)].
+
+The PE Guidelines of the European Society of Cardiology (ESC), developed in cooperation with the European Respiratory Society (ERS), were updated in 2019 \[[8](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR8)]. This article reviews the most important new or changed recommendations along with the recent evidence that provided their rationale and has begun to change clinical practice in several aspects of PE management.
+
+## Refinements in established diagnostic algorithms, and extension of their use to suspected pulmonary embolism in pregnancy
+
+Although the diagnostic steps in the proposed algorithms for the work-up of suspected acute PE have largely remained unchanged since the 2008 ESC Guidelines, refinements continue to be made to increase the specificity of pre-test clinical probability and d-dimer testing with the aim of limiting unnecessary computed tomography pulmonary angiography (CTPA). In particular, the following approaches were successfully validated in recent multicentre management trials:
+
+- Since the specificity of d-dimer testing in suspected PE decreases steadily with age [
+  
+  [9](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR9)], a multinational prospective cohort study evaluated a previously developed age-adjusted cut-off (age × 10 µg/L for patients older than 50 years) in a cohort of 3346 patients \[[10](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR10)]. Patients with a normal age-adjusted d-dimer value did not undergo CTPA, but were left without anticoagulation and followed for a 3-month period. In patients aged &gt; 75 years, using the age-adjusted (instead of the standard 500 µg/L) d-dimer cut-off increased the number of patients in whom PE could be excluded from 6.4% to 30%, without adding false-negative findings \[[10](https://link.springer.com/article/10.1007/s11739-020-02340-0#ref-CR10)].
+- Another prospective manage
+
+--- FUENTE WEB ---
+Título: Prevalence of long-term right ventricular dysfunction after acute pulmonary embolism: a systematic review and meta-analysis - eClinicalMedicine
+URL: https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(23)00330-9/fulltext
+Score: 0.6625671592188256
+
+Texto:
+# Prevalence of long-term right ventricular dysfunction after acute pulmonary embolism: a systematic review and meta-analysis
+
+### Affiliations & Notes
+
+### Article Info
+
+[10.1016/j.eclinm.2023.102153 External Link](https://doi.org/10.1016/j.eclinm.2023.102153)Also available on
+
+[ScienceDirect External Link](https://www.sciencedirect.com/science/article/pii/S2589537023003309)
+
+### Accessibility
+
+Need an accessible version of this article?
+
+[Request accessible article', opens in a new tab'](https://elsevier.support/journals-afr/contact)
+
+[accessibility statement', opens in a new tab'](https://www.elsevier.com/about/accessibility)for further information on JBS accessibility.
+
+### Linked Articles (0)
+
+![Cover Image - eClinicalMedicine, Volume 62, Issue undefined](https://www.thelancet.com/cms/asset/e25650eb-7a30-4a8b-bf68-6be6115d9d74/cov200h.gif)
+
+## Keywords
+
+## Evidence before this study
+
+## Added value of this study
+
+## Implications of all the available evidence
+
+## Introduction
+
+1
+
+**2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS)**
+
+*Eur Heart J.*2020;
+
+**41**(4):543-603
+
+1–4
+
+**2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS)**
+
+*Eur Heart J.*2020;
+
+**41**(4):543-603
+
+**Right ventricular failure**
+
+*N Engl J Med.*2023;
+
+**388**(12):1111-1125
+
+**Prognostic value of echocardiography-derived right ventricular dysfunction in haemodynamically stable pulmonary embolism: a systematic review and meta-analysis**
+
+*Eur Respir Rev.*2022;
+
+**31**(166), 220120
+
+**Prognostic value of right ventricular dysfunction or elevated cardiac biomarkers in patients with low-risk pulmonary embolism: a systematic review and meta-analysis**
+
+*Eur Heart J.*2019;
+
+**40**(11):902-910
+
+5–7
+
+**Right ventricle assessment in patients with pulmonary embolism at low risk for death based on clinical models: an individual patient data meta-analysis**
+
+*Eur Heart J.*2021;
+
+**42**(33):3190-3199
+
+**Detection of right ventricular dysfunction in acute pulmonary embolism by computed tomography or echocardiography: a systematic review and meta-analysis**
+
+*J Thromb Haemostasis.*2021;
+
+**19**(10):2504-2513
+
+**Prognostic significance of computed tomography-assessed right ventricular enlargement in low-risk patients with pulmonary embolism: systematic review and meta-analysis**
+
+*Thromb Res.*2021;
+
+**197**:48-55
+
+1
+
+**2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS)**
+
+*Eur Heart J.*2020;
+
+**41**(4):543-603
+
+2
+
+**Right ventricular failure**
+
+*N Engl J Med.*2023;
+
+**388**(12):1111-1125
+
+8
+
+**Optimal follow-up after acute pulmonary embolism: a position paper of the European society of Cardiology working group on pulmonary circulation and right ventricular function, in collaboration with the European society of Cardiology working group on atherosclerosis and vascular biology, endorsed by the European respiratory society**
+
+*Eur Heart J.*2022;
+
+**43**(3):183-189
+
+6
+
+**Detection of right ventricular dysfunction in acute pulmonary embolism by computed tomography or echocardiography: a systematic review and meta-analysis**
+
+*J Thromb Haemostasis.*2021;
+
+**19**(10):2504-2513
+
+9
+
+**Quality of life and functional limitations after pulmonary embolism and its prognostic relevance**
+
+*J Thromb Haemostasis.*2019;
+
+**17**(11):1923-1934
+
+10
+
+**Persistent right ventricular dysfunction, functional capacity limitation, exercise intolerance, and quality of life impairment following pulmonary embolism: systematic review with meta-analysis**
+
+*Vasc Med.*2017;
+
+**22**(1):37-43
+
+## Methods
+
+### Study design
+
+11
+
+**The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate healthcare interventions: explanation and elaboration**
+
+*BMJ.*2009;
+
+**21**(339):b2700
+
+### Search strategy and selection criteria
+
+[Supplementary Table S1](#app-1). An additional manual search of potentially eligible studies within references of the included studies, international guidelines and relevant (systematic) reviews was conducted. Articles in the search were limited to English language involving humans. Search results were screened independently by two reviewers (X.Z and D.W) for the relevance of titles/abstracts and full texts of the studies fulfilling the inclusion criteria. Potential disagreements were solved by a third reviewer (G.F).
+
+### Data extraction and quality assessment
+
+12
+
+**The Newcastle-Ottawa Scale (NOS) for assessing the quality of nonrandomised studies in meta-analyses**
+
+13
+
+**Assessing the quality of reports of randomized clinical trials: is blinding necessary?**
+
+*Control Clin Trials.*1996;
+
+**17**(1):12
+
+[Supplementary Table S2](#app-1).
+
+### Outcome definition
+
+[Supplementary Table S3](#app-1). Determinate RVD was considered when RVD was not defined by the original article but could be estimated from explicit measurement by calculation (see details in Statistical analysis) and then defined through any of the following guidelines: 2019 ESC Guidelines
+
+1
+
+**2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS)**
+
+*Eur Heart J.*2020;
+
+**41**(4):543-603
+
+14
+
+**Echocardiographic assessment of the right heart in adults: a practical guideline from the British Society of Echocardiography**
+
+*Echo Res Pract.*2020;
+
+**7**(1):G19-G41
+
+15
+
+**Guidelines for the echocardiographic assessment of the right heart in adults: a report from the American Society of Echocardiography endorsed by the European Association of Echocardiography, a registered branch of the European Society of Cardiology, and the Canadian Society of Echocardiography**
+
+*J Am Soc Echocardiogr.*2010;
+
+**23**(7):685-713
+
+16
+
+**Fibrinolysis for patients with interme
+
+--- FUENTE WEB ---
+Título: Pulmonary Embolism and Right Ventricular Dysfunction: Mechanism and Management
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11443303
+Score: 0.6354578122252419
+
+Texto:
+# Pulmonary Embolism and Right Ventricular Dysfunction: Mechanism and Management
+
+Ogbonnaya N Ajah
+
+Cureus · 2024-09-30 · 16(9):e70561 · DOI: 10.7759/cureus.70561 · PMID: 39355468 · PMCID: PMC11443303
+
+## Abstract
+
+Pulmonary embolism (PE) occurs when thrombi from deep vein thrombosis dislodge and obstruct pulmonary arteries, raising pulmonary artery pressure and straining the right ventricle. This strain can lead to right ventricular dysfunction (RVD), characterized by reduced cardiac output, impaired contractility, and potential development of chronic thromboembolic pulmonary hypertension. Clinically, PE may present with symptoms such as dyspnea, pleuritic chest pain, and tachycardia. Diagnosis is typically confirmed through computed tomography pulmonary angiography, biomarkers like D-dimer and cardiac troponins, and clinical scoring systems. Acute management focuses on hemodynamic support, including intravenous fluids and vasopressors, and may involve anticoagulation with low-molecular-weight heparin or direct oral anticoagulants. Severe cases may require systemic anticoagulation, catheter-directed techniques, and surgeries like pulmonary endarterectomy. Long-term management involves continued anticoagulation tailored to individual risk factors, with ongoing monitoring to prevent recurrence. Effective early diagnosis and management are crucial, as severe PE can significantly increase mortality and lead to serious complications. This review explores the pathophysiology, diagnosis, and management of PE and RVD.
+
+## Keywords
+
+anticoagulants, hemodynamics, heart ventricles, management, mechanisms, right ventricular dysfunction, pulmonary embolism
+
+## Introduction and background
+
+Pulmonary embolism (PE) is a severe and frequently life-threatening condition resulting from the obstruction of a pulmonary artery or its branches, typically due to a thrombus that has migrated from deep vein thrombosis (DVT) [1]. This obstruction disrupts blood flow to the lungs, causing an acute elevation in pulmonary arterial pressure. The resultant increase in pressure imposes substantial strain on the right ventricle (RV), the cardiac chamber responsible for propelling blood into the pulmonary circulation. As the RV attempts to manage the heightened workload, it may become overwhelmed, leading to right ventricular dysfunction (RVD). This dysfunction compromises the heart's ability to pump blood effectively, potentially resulting in reduced cardiac output, hypotension, and further systemic circulatory impairment. Significant hemodynamic compromise can occur in up to 8% of patients with acute PE. This condition is linked to a substantial rise in mortality rates, ranging from 15% to 42%, primarily due to acute right ventricular failure [2]. Clinically, PE can present with acute symptoms such as sudden onset of dyspnea, sharp chest pain, tachycardia, and in severe cases, syncope or collapse [3]. Long-term complications, including chronic thromboembolic pulmonary hypertension (CTEPH), can arise when elevated pulmonary pressures persist, leading to sustained RV impairment and ongoing cardiovascular strain [4].
+
+The clinical significance of PE and RVD is substantial due to their impact on patient outcomes and healthcare systems. PE is a common disorder with an estimated yearly incidence of 0.7 to 1 per 1000 inhabitants in the Western world [5]. It is a leading cause of cardiovascular morbidity and mortality globally, with prevalence influenced by variables such as age, underlying health conditions, and lifestyle factors. RVD plays a critical role in the severity of PE and is associated with increased mortality and adverse outcomes. Patients exhibiting RVD face a higher risk of severe complications, including shock and death, and often require more intensive therapeutic interventions. In-hospital mortality due to PE ranges from 22.0% to 31.8%, increasing up to 65% in cases of cardiac arrest [6], with most deaths occurring within the first hour [7]. This highlights the critical need for early recognition and treatment. Research indicates that the presence of RVD is correlated with poorer prognosis and can complicate the management of PE, underscoring the importance of early detection and timely treatment [8]. A comprehensive understanding of the prevalence and impact of RVD in PE patients is essential for developing effective treatment strategies and enhancing patient outcomes. This review aims to comprehensively evaluate the mechanisms and management strategies associated with PE and RVD by analyzing the evidence from the current available literature. The objectives include examining the pathophysiological processes through which PE induces RVD, assessing the clinical impact of RVD on patient outcomes, and reviewing current treatment approaches.
+
+## Review
+
+Discussion
+
+Pathophysiology and Mechanism
+
+Pulmonary embolism: Most PEs arise from thrombi in the deep veins of the lower extremities, primarily in the calf veins, followed by the femoropopliteal veins, and less frequently in the iliac veins. Thrombosis often occurs in areas with reduced blood flow, such as near valve cusps and at bifurcations, and can be exacerbated by local hypercoagulability due to factors like hypoxia and hemoconcentration [9]. A smaller fraction of emboli originates from upper extremity veins, typically associated with central venous catheters, intracardiac devices such as pacemakers and defibrillators, malignancy, or trauma related to activity. Additionally, DVT in the pelvic veins can lead to PEs, especially when accompanied by risk factors such as pelvic infections, surgeries, or pregnancy. Central DVTs in the lower extremities are more likely to result in PE for 15%-32%, while those in the upper extremities have a lower incidence of PE approximately 6% [9].
+
+PE occurs when clots formed in the deep venous system break loose and travel to block the pulmonary arteries. Smaller PEs may resolve on their own, but larger clots can cause a rapid a
+
+--- FUENTE WEB ---
+Título: Acute PE Guideline Offers More Nuanced Risk Stratification
+URL: https://consultqd.clevelandclinic.org/guideline-for-acute-pe-offers-nuanced-risk-stratification
+Score: 0.5851931095118464
+
+Texto:
+New framework better distinguishes stable from critically ill patients
+
+**Image content:** This image is available to view online.
+
+View image online (https://assets.clevelandclinic.org/transform/17d43410-964f-4244-9615-e34749b00a74/Pulmonary-Embolism-Labeled)
+
+clot in a lung passageway with an arrow pointing at it
+
+Recent months saw the release of the first-ever comprehensive, multidisciplinary clinical guideline in the U.S. on the evaluation and management of adults with acute pulmonary embolism (PE).
+
+Advertisement
+
+Cleveland Clinic is a non-profit academic medical center. Advertising on our site helps support our mission. We do not endorse non-Cleveland Clinic products or services.[Policy](https://health.clevelandclinic.org/advertising)
+
+The [document](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415), issued by a multispecialty group of 10 medical societies spearheaded by the American Hospital Association (AHA) and the American College of Cardiology (ACC), provides a welcome alternative to the [most recent (2019) acute PE guidelines](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/acute-pulmonary-embolism-diagnosis-and-management-of/) from the European Society of Cardiology (ESC), which U.S. physicians found insufficient to meet clinical needs.
+
+“The ESC guidelines divide patients with PE into three risk categories: low, intermediate and high,” says Cleveland Clinic vascular medicine physician [Leben Tefera, MD](https://providers.clevelandclinic.org/provider/leben-tefera/4271953), who served on the writing committee for the AHA/ACC/Multisociety guideline. “A general classification system like that makes it hard to know which patients are critically ill and might benefit from evolving technology. We wanted a more clinically appropriate classification that would be helpful in differentiating patients who are stable enough to go home the same day from those who are very sick. Now we have it.”
+
+PE may be managed by various types of clinicians — pulmonologists, critical care specialists, vascular medicine physicians, cardiologists, emergency medicine physicians, interventional radiologists and others — which has rendered it somewhat of an orphan disease.
+
+Dr. Tefera suspects that this ambiguity about the specialty to which PE “belongs” may be a key reason why medical organizations have been hesitant to claim ownership of the disease and take up its cause. Fortunately, the AHA and ACC stepped in to fill the need. Nevertheless, developing the guideline proved to be a multiyear process that involved dozens of multidisciplinary experts.
+
+The central feature of the new AHA/ACC/Multisociety guideline — which is jointly published in [*Circulation*](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415) and the [*Journal of the American College of Cardiology*](https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005) — is an updated classification system consisting of five clinical categories of acute PE, ranging from lowest risk (A) to highest risk (E) for adverse outcomes. Categories are divided into subcategories, as detailed in the summary of the classification below.
+
+Patients in Categories A and B have no or mild symptoms and a low risk of severe complications; they typically can be safely discharged from the emergency department. Categories C-E include people with symptoms of acute PE who are at higher risk of adverse outcomes and require hospitalization.
+
+| Essentials of the Classification System |
+|---|
+| CATEGORY A. Subclinical (incidental and asymptomatic) |
+| CATEGORY B. Symptomatic (low clinical severity score) |
+| B1. Subsegmental (single/multiple) |
+| B2. Non-subsegmental |
+| CATEGORY C. Symptomatic (elevated clinical severity score) |
+| C1. Normal right ventricle and normal biomarkers |
+| C2. Abnormal right ventricle or ≥1 abnormal biomarker |
+| C3. Abnormal right ventricle and ≥1 abnormal biomarker |
+| ± R. Respiratory modifier (O2 &lt;90%, respiratory rate ≥30, need supplemental O2) |
+| CATEGORY D. Incipient Cardiopulmonary Failure |
+| D1. Transient hypotension |
+| D2. Normotensive shock |
+| ± R. Respiratory modifier (&gt;6 L nasal cannula or use of a nonrebreather mask) |
+| CATEGORY E. Cardiopulmonary Failure |
+| E1. Recurrent or persistent hypotension with cardiogenic shock |
+| E2. Refractory cardiogenic shock or cardiac arrest |
+| ± R. Respiratory modifier (hypoxemic respiratory failure or ventilatory failure) |
+| Essentials of the Classification System |
+| CATEGORY A. Subclinical (incidental and asymptomatic) |
+| CATEGORY B. Symptomatic (low clinical severity score) |
+| B1. Subsegmental (single/multiple) |
+| B2. Non-subsegmental |
+| CATEGORY C. Symptomatic (elevated clinical severity score) |
+| C1. Normal right ventricle and normal biomarkers |
+| C2. Abnormal right ventricle or ≥1 abnormal biomarker |
+| C3. Abnormal right ventricle and ≥1 abnormal biomarker |
+| ± R. Respiratory modifier (O2 &lt;90%, respiratory rate ≥30, need supplemental O2) |
+| CATEGORY D. Incipient Cardiopulmonary Failure |
+| D1. Transient hypotension |
+| D2. Normotensive shock |
+| ± R. Respiratory modifier (&gt;6 L nasal cannula or use of a nonrebreather mask) |
+| CATEGORY E. Cardiopulmonary Failure |
+| E1. Recurrent or persistent hypotension with cardiogenic shock |
+| E2. Refractory cardiogenic shock or cardiac arrest |
+| ± R. Respiratory modifier (hypoxemic respiratory failure or ventilatory failure) |
+
+“These categories provide much better stratification of patients who are sick and who are not sick,” Dr. Tefera says. “They make it easier to decide whether to treat a patient with anticoagulation alone versus a more advanced therapy like thrombectomy, catheter-based thrombolysis or surgical embolectomy.”
+
+In addition to improving patient care in the short term, the expanded clinical classification system is expected to have a long-term impact on clinical trials.
+
+“A very narrow classification system makes it hard to know which patients are bes
+
+--- FUENTE WEB ---
+Título: New Pulmonary Embolism Guidelines Highlight Progress, Encourage Research, With Mark Creager, MD
+URL: https://www.youtube.com/watch?v=vSGiVBxIgHY
+Score: 0.5632570154302025
+
+Texto:
+# New Pulmonary Embolism Guidelines Highlight Progress, Encourage Research, With Mark Creager, MD
+
+On February 19, 2026, the American College of Cardiology (ACC) and American Heart Association (AHA) released a clinical practice guideline for acute pulmonary embolism (PE) treatment, the first of its kind from these institutions.
+Prominent among this guideline is a new clinical classification scheme, dividing patients into 5 main categories A through E, equivalent to low to high risk of adverse outcomes. Category A includes patients exhibiting incidental and asymptomatic embolism, with no subgroups. Category B includes symptomatic patients with a low clinical severity score and is divided into B1, which includes subsegmental presentations, and B2, which includes non-subsegmental presentations.
+Category C includes patients with an elevated clinical severity score and is comprised of three subgroups. C1 includes those with normal RV and normal biomarkers; C2 includes abnormal RV or ≥1 abnormal biomarker; C3 includes patients with both abnormal RV and ≥1 abnormal biomarker. Category D includes patients with incipient cardiopulmonary failure: D1 includes patients with transient hypotension, while D2 includes those with normotensive shock. Finally, Category E is cardiopulmonary failure, with E1 including recurrent or persistent hypotension with cardiogenic shock and E2 including refractory cardiogenic shock or cardiac arrest.
+Now, in an interview with HCPLive, Mark Creager, director emeritus of the heart and vascular center at Dartmouth University and chair of the committee, discussed the high points of these guidelines and the research that still needs to be done.
+
+“This is a new clinical categorization of acute pulmonary embolism, and we’re using this to help guide clinicians who are managing patients with acute pulmonary embolism in how they can manage these patients most effectively and most safely,” Creager told HCPLive.
+
+Key Timestamps
+00:00:01 Intro
+00:00:09 Guideline overview
+00:06:58 Anticoagulation in complex situations
+00:07:44 Interdisciplinary teams
+00:10:06 Evidence gaps and future research
+00:13:24 Next steps
+
+#cardiology #pulmonaryembolism
+
+- **Author:** HCPLive
+- **Channel:** <https://www.youtube.com/@HCPLiveNews>
+- **Published:** 2026-02-25
+- **View count:** 2,424 views
+
+## Transcript
+
+[music] First, I I do want to stress the fact that these these this is a new clinical categorization of acute pulmonary embolism and we're using this to help guide clinicians uh who are managing patients with acute pulmonary embolism. uh and how they can manage these patients most effectively and most safely. So we we have the five clinical categories and I'm happy to elucidate them a little bit now if you would like. Um so uh we've lettered them A, B, C, D, and E. And let me uh just remind uh everyone listening to this that this is not the first time clinical categorization has uh been proposed for managing acute pulmonary ambolism. The American Heart Association did over a decade ago and the European Society of Cardiology uh did more recently. But this is a a refinement of what we've seen previously uh based on where we are in terms of assessing pulmonary embolism and the options we have for therapeutic uh strategies. So the five categories are A, B, C, D and E. I'll just briefly uh uh summarize what each of them are about. Uh A are those who are least sick. Uh these would typically be patients in whom a pulmonary embolism was picked up incidentally perhaps when someone has had a chest CT scan for another reason like modern uh lung cancer and a pulmonary ambolism is seen but they're asymptomatic. Uh those patients uh if they're otherwise feeling well do not have to stay in the emergency room or they can be discharged from the emergency room. They don't have to be hospitalized. the hospitalization would really be predicated on other problems that they were having. Uh category B is really uh patients who are mildly symptomatic and when doing a clinical severity assessment with one of the tools that are available are turn are are are deemed to have a good prognosis. Uh in other words, they they have a low clinical severity and we anticipate that they would do well. Uh and they can typically be discharged home from an emergency department and and managed you know with anti-coagulants and in the outpatient study. Category C are patients who are symptomatic perhaps more than category B uh but they they rank higher on the clinical severity score whichever tool is being used. So there is concerns about their uh initial prognosis and in general we would be hospitalizing those patients and we've divided category C into really three components C1, C2, C3. Uh so C1 are symptomatic patients who score uh in a higher level on the clinical uh severity assessment uh but don't have other uh concerning issues that would indicate a a less good prognosis. So their cardiac enzymes are normal that's troponin and uh uh BNP and uh their echo cardioraph does not show any evidence of rifle dysfunction C2 those individuals uh again have uh symptoms they've scored higher in the clinical severity score and their cardiac enzymes are elevated either troponin or BNP or probn category C3 these are individuals who uh have also demonstrated evidence of rifford trigger dysfunction typically by echo cardiography. Uh category D we're getting to fairly sick uh patients. Now uh we have two category subcategories within that. Uh
+
+D1 are those who have had transangent uh hypotension. So their their blood pressure has dropped in a worrisome manner. war has come back but we know that they're are kind of incipient cardopulmonary failure and uh D2 are those who have normotensive cardiogenic shock so they're quite ill and by measures of uh shock such as lactic acid uh uh even though they're normotensive we know their organs are not being profused adequately and the sickest category is E which we've also divided into E1 and E2 E1 would be pe
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
