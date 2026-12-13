@@ -20,8 +20,8 @@
     "axis": "cardinal_symptoms"
   },
   "shock_undifferentiated": {
-    "last_seen": "2026-12-11",
-    "times_reviewed": 52,
+    "last_seen": "2026-12-13",
+    "times_reviewed": 53,
     "axis": "critical_care"
   },
   "acute_coronary_syndrome_troponin": {
