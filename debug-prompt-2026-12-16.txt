@@ -1,521 +1,781 @@
 Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
 
-Tema de actualización: undifferentiated shock in emergency medicine
+Tema de actualización: acute ischemic stroke thrombectomy selection
 
 PAPERS RECUPERADOS DE PUBMED:
-No se recuperaron resultados relevantes de PubMed.
+--- PAPER PUBMED ---
+Título: Management of Acute Ischemic Stroke: A Clinical Primer.
+Revista: Circulation
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43186063
+DOI: 10.1161/CIRCULATIONAHA.126.080049
+URL: https://pubmed.ncbi.nlm.nih.gov/43186063/
+
+Abstract:
+Acute ischemic stroke is a leading cause of death and a major source of long-term disability in the United States and worldwide. The 2026 American Heart Association/American Stroke Association Guideline for the Early Management of Patients with Acute Ischemic Stroke recently published a revised framework that included several key recommendations for interventions to optimize outcomes. Key advances include tenecteplase as a formal alternative to alteplase for thrombolysis; extension of the time window for intravenous thrombolysis to 9 hours from last known well and to wake-up stroke and 24 hours in selected patients with large-vessel occlusion who cannot undergo thrombectomy, in selected patients with salvageable tissue on perfusion or diffusion-FLAIR imaging; expansion of endovascular thrombectomy eligibility to patients with large predicted ischemic cores; and the first dedicated pediatric reperfusion recommendations. Additional updates address blood pressure management after reperfusion, dual antiplatelet therapy, and early initiation of direct oral anticoagulants in patients with concurrent atrial fibrillation. This primer synthesizes the evidence base to provide a concise summary of time-sensitive treatment for the management of acute ischemic stroke.
+
+--- PAPER PUBMED ---
+Título: Cerebral protective effect of selective head mild hypothermia combined with target vessel cold saline infusion on acute ischemic stroke patients undergoing endovascular mechanical thrombectomy: a randomized controlled trial.
+Revista: Frontiers in neurology
+Fecha: 2026
+Tipo: Journal Article, Randomized Controlled Trial
+PMID: 43121300
+DOI: 10.3389/fneur.2024.1408111
+URL: https://pubmed.ncbi.nlm.nih.gov/43121300/
+
+Abstract:
+Ischemia/reperfusion injury significantly contributes to poor outcomes in acute ischemic stroke (AIS) patients undergoing endovascular mechanical thrombectomy (EMT). This study investigates the neuroprotective effect of mild head hypothermia combined with cold saline infusion during EMT. This randomized controlled trial enrolled 73 patients with middle cerebral artery (MCA) M1 occlusion. Patients were randomized to either the hypothermia group (Group M), receiving mild head hypothermia plus cold saline infusion, or the control group (Group C), receiving standard EMT. The primary analysis was the change in NIHSS score from baseline (ΔNIHSS); the categorical total effective rate, pre-specified at trial registration, was retained as a secondary, exploratory endpoint. A total of 37 patients in Group M and 36 patients in Group C were included in the analysis, with 33 and 32 completing the 90-day follow-up, respectively. Group M showed significantly better outcomes than Group C, with lower NIHSS scores at postoperative day 4 (9.65 ± 6.03 vs. 13.06 ± 6.88, p = 0.027) and a higher effective treatment rate (81.1% vs. 47.2%, p = 0.002). At 90 days, mRS scores were similar between groups (p = 0.651), with comparable rates of good outcomes (mRS 0-2: 33.3% vs. 33.3%, p = 1.0). However, the rate of neurological deterioration within 90 days was lower in Group M (8.3% vs. 27.8%, p = 0.028). Target hypothermia was successfully achieved, as evidenced by significantly lower nasopharyngeal temperature (NPT) levels in Group M at target vessel (T1) and 15 min after successful thrombectomy (T2) (p < 0.001). No significant between-group differences were observed in S100β or NSE levels at any time point (all p > 0.05). Complication rates were similar. Neuroprotective effects could not be corroborated by the measured biomarkers, and infarct volume was not assessed. Mild head hypothermia combined with cold saline infusion was associated with improved early neurological recovery and reduced early neurological deterioration, without significantly improving long-term functional outcomes or increasing perioperative complications; however, the absence of a sham saline control precludes separating the effect of hypothermia from the mechanical flushing effect of intra-arterial saline. https://www.chictr.org.cn/searchprojEN.html, ChiCTR2200057982.
+
+--- PAPER PUBMED ---
+Título: Rescue endovascular thrombectomy for early neurological deterioration in mild large vessel occlusion stroke: a meta-analysis.
+Revista: Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology
+Fecha: 2026
+Tipo: Journal Article, Meta-Analysis, Systematic Review, Review
+PMID: 43113812
+DOI: 10.1016/j.ijsu.2021.105906
+URL: https://pubmed.ncbi.nlm.nih.gov/43113812/
+
+Abstract:
+For patients with mild large vessel occlusion (LVO) ischemic stroke who experience early neurological deterioration (END) despite best medical therapy (BMT), rescue endovascular thrombectomy (EVT) is a potential salvage strategy, but its safety and efficacy are not well established. We conducted a systematic review and meta-analysis to compare outcomes of rescue EVT versus continued BMT in this population. A search of MEDLINE, SCOPUS and the Cochrane Library identified observational cohort and single-arm studies. Data were pooled using a random-effects model to assess reperfusion, functional outcome (modified Rankin Scale [mRS]), symptomatic intracranial hemorrhage (sICH), and mortality. Ten studies (6 single-arm, 4 cohort) involving 499 patients were included. In single-arm analyses, rescue EVT achieved successful reperfusion in 88% (95% CI, 83-92%) of patients. Excellent outcome was observed in 49% (95% CI, 36-63%), and functional independence in 65% (95% CI, 56-75%). The rates of sICH and mortality were 4% (95% CI, 0-8%) and 8% (95% CI, 5-11%), respectively. In comparative cohort studies, rescue EVT was associated with a higher probability of excellent outcome (RR 3.60; 95% CI 1.88-6.89; P < 0.001) and functional independence (RR 2.04; 95% CI 1.42-2.94; P < 0.001) compared with continued BMT. No significant between-group differences were observed in sICH or mortality. Among selected patients with mild LVO who developed END after initial BMT, rescue EVT was associated with improved functional outcomes compared with continued BMT in retrospective observational studies. However, these findings should be interpreted cautiously. Prospective, multicenter trials with standardized END definitions and treatment protocols are required.
+
+--- PAPER PUBMED ---
+Título: Adjunctive Intra-Arterial Thrombolysis After Successful Endovascular Thrombectomy for Acute Ischemic Stroke: A Systematic Review, Meta-Analysis, and Trial Sequential Analysis.
+Revista: Neurology international
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43083410
+DOI: 10.1007/s00415-025-13289-5
+URL: https://pubmed.ncbi.nlm.nih.gov/43083410/
+
+Abstract:
+Background: Successful endovascular thrombectomy does not always result in optimal neurological recovery in patients with acute ischemic stroke, likely because macrovascular recanalization may not fully restore distal or microvascular perfusion. Adjunctive intra-arterial thrombolysis (IAT) has emerged as a potential strategy to enhance reperfusion after thrombectomy, but its efficacy and safety remain uncertain. Methods: We conducted a systematic review and meta-analysis of randomized controlled trials comparing adjunctive intra-arterial thrombolysis after successful endovascular reperfusion versus standard care or placebo in acute ischemic stroke. We searched PubMed, Scopus, Web of Science, and Embase from inception to August 2026. Meta-analysis was performed using Review Manager (RevMan 5.4). Outcomes included excellent functional outcome (modified Rankin Scale [mRS] 0-1), functional independence (mRS 0-2), mortality, Barthel Index, EuroQol five-dimension (EQ-5D) scores, intracranial hemorrhage (ICH), symptomatic ICH, and systemic bleeding. Subgroup analyses were conducted according to thrombolytic agent and circulation territory. Exploratory trial sequential analysis (TSA) assessed the accumulating evidence for selected outcomes under specified assumptions. Results: Nine trials contributed data on 2810 patients. Adjunctive intra-arterial thrombolysis increased the likelihood of excellent functional outcome at 90 days compared with control (risk ratio [RR] 1.23, 95% confidence interval [CI] 1.13-1.35; p < 0.00001), with low statistical heterogeneity (I2 = 17%). TSA supported this finding under the specified assumptions, with the required information size of 1321 patients exceeded. Functional independence did not differ significantly (RR 1.03, 95% CI 0.96-1.10); its TSA remained inconclusive, with 2805 patients representing 8.2% of the required information size of 34,407. Mortality (RR 1.05, 95% CI 0.90-1.23), symptomatic ICH (RR 1.19, 95% CI 0.83-1.71), and systemic bleeding did not differ significantly; these findings do not exclude clinically important harm. Any ICH was more frequent with IAT (RR 1.17, 95% CI 1.03-1.32; p = 0.02), but TSA was inconclusive. EQ-5D scores did not differ significantly. Subgroup findings were exploratory. Conclusions: Adjunctive IAT after successful thrombectomy was associated with a higher likelihood of excellent functional recovery at 90 days. TSA supported this benefit under the stated assumptions but did not establish that future evidence cannot change the estimate. IAT was associated with a modest increase in any ICH that was not confirmed by TSA. Evidence for functional independence and symptomatic hemorrhage remains inconclusive, and nonsignificant safety comparisons should not be interpreted as equivalence. Further trials should evaluate efficacy, patient selection, agent and dose, circulation territory, and adequately powered safety outcomes.
+
+--- PAPER PUBMED ---
+Título: Chemical Mechanisms of Cerebral Ischemia-Reperfusion Injury and Neuroprotection in the Thrombectomy Era.
+Revista: International journal of molecular sciences
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43027981
+DOI: 10.1001/jamaneurol.2026.1074
+URL: https://pubmed.ncbi.nlm.nih.gov/43027981/
+
+Abstract:
+Mechanical thrombectomy has significantly improved outcomes for patients with large-vessel occlusion stroke. However, restoring the artery does not always re-establish full microvascular blood flow, tissue rescue, or a good neurological outcome. Ischemia-reperfusion injury varies over time, with distinct biochemical mechanisms dominating during ischemia, early reperfusion, and the subsequent hours. During ischemia, factors like adenosine triphosphate (ATP) depletion, ionic imbalance, calcium overload, mitochondrial dysfunction, acidosis, and metabolic changes such as succinate build-up render brain tissue highly vulnerable. When blood flow resumes, oxygen delivery to this stressed tissue can induce rapid mitochondrial redox shifts, electron leakage, reactive oxygen and nitrogen species formation, iron-dependent radical generation, and lipid peroxidation. Damage may then persist for hours through ongoing mitochondrial dysfunction, phospholipid hydroperoxide accumulation, reactive aldehydes, ferroptosis, blood-brain barrier breakdown, microvascular issues, and inflammation. Much of the mechanistic evidence supporting these processes derives from experimental studies, and their relevance to clinical outcomes after thrombectomy requires further validation. This narrative review tracks these chemical changes across the main phases of cerebral ischemia-reperfusion injury and connects them to modern thrombectomy practices. It also explores how the timing of each process may inform neuroprotective strategies, drug delivery methods, patient selection via imaging, and future clinical trial approaches.
+
+--- PAPER PUBMED ---
+Título: Treatment of Acute Ischemic Stroke: A Review.
+Revista: JAMA
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43018963
+DOI: 10.1001/jama.2026.19482
+URL: https://pubmed.ncbi.nlm.nih.gov/43018963/
+
+Abstract:
+Acute ischemic stroke, caused by thrombotic or embolic occlusion of a cervical or cerebral artery, leads to neurologic injury due to sudden disruption of blood flow to the brain. Ischemic stroke is a leading cause of disability and death and accounts for about 85% of strokes in the US. Symptoms of acute ischemic stroke vary based on the area of the affected brain. Common presentations include sudden arm or leg weakness, aphasia or slurred speech, sudden loss of balance or coordination, sudden visual difficulties, and/or facial drooping. Patients with suspected stroke should be transported to the nearest emergency department for urgent brain imaging, typically noncontrast computed tomography (CT). Based on 2026 American Heart Association/American Stroke Association (AHA/ASA) guidelines, first-line therapy for patients with acute ischemic stroke presenting within 4.5 hours from symptom onset with disabling symptoms (eg, affecting the ability to perform activities of daily living) is intravenous thrombolysis (tenecteplase or alteplase) in those without intracranial hemorrhage or other contraindications to thrombolysis. The treatment window can be extended to 9 hours-and up to 24 hours in patients with large vessel occlusion (eg, involving the internal carotid artery or proximal middle cerebral artery [M1 segment]) who are unable to receive thrombectomy-based on identification of salvageable tissue using perfusion imaging with CT perfusion or magnetic resonance imaging. In appropriately selected patients with acute ischemic stroke, pooled randomized trial data show an approximately 10% absolute increase in the probability of a better functional outcome with intravenous thrombolysis. Based on 2026 AHA/ASA guidelines, endovascular thrombectomy, which involves clot removal with an intra-arterial mechanical device, is recommended for patients with large vessel occlusion within 6 hours of stroke onset (class 1 recommendation) and is recommended in selected patients with large vessel occlusion within 24 hours of last known well (class 1 recommendation). Endovascular therapy should be performed after intravenous thrombolysis unless patients have contraindications to thrombolytic therapy. Compared with medical management, which includes intravenous thrombolysis when indicated, endovascular thrombectomy produces an approximately 20% absolute increase in functional independence. Acute ischemic stroke causes substantial disability and mortality. First-line therapy for patients with disabling acute stroke symptoms is intravenous thrombolysis (if no contraindications) within 4.5 hours of stroke onset and up to 24 hours in carefully selected patients not receiving mechanical thrombectomy; for large vessel occlusions, mechanical thrombectomy may be performed up to 24 hours after stroke onset in eligible patients.
+
+--- PAPER PUBMED ---
+Título: Severity-Based Triage for Direct Transportation to Nearest Comprehensive Stroke Center: A Systematic Review and Meta-Analysis.
+Revista: Neurology
+Fecha: 2026
+Tipo: Journal Article, Systematic Review, Meta-Analysis
+PMID: 43008260
+DOI: 10.1016/S1474-4422(20)30439-7
+URL: https://pubmed.ncbi.nlm.nih.gov/43008260/
+
+Abstract:
+The efficacy of endovascular thrombectomy (EVT) for acute ischemic stroke due to large vessel occlusion (LVO) is time dependent. Patients initially transported to a primary stroke center (PSC) may require secondary transfer, potentially delaying EVT. For severely affected patients, bypassing the PSC for direct transport to a comprehensive stroke center may expedite EVT but risks delaying IV thrombolysis. Effects of prehospital bypass strategies on functional outcomes are thus uncertain. For this systematic review and meta-analysis, PubMed and Web of Science were searched until December 2025. Randomized and nonrandomized studies comparing transport to the nearest stroke center with transport to a more distant comprehensive stroke center in patients with suspected stroke were included. Two investigators independently screened records, selected eligible studies, extracted summary data, and assessed risk of bias. Random-effects meta-analysis was used to quantify associations between prehospital bypass, endovascular therapy, and functional outcomes. Literature search identified 1,991 distinct reports. Of 18 eligible studies, 2 were randomized controlled trials (RCTs, n = 1,540 patients), 11 before-after studies (n = 11,837), and 5 cross-sectional studies (n = 1,139), comprising a total of 14,516 patients (52% men/48% women). Risk of bias was high in nonrandomized studies. Patients undergoing prehospital bypass and control patients had similar likelihoods of receiving EVT (odds ratio [OR] 1.52, 95% CI 0.98-2.35) or thrombolysis (OR 1.12, 0.92-1.35). Prehospital bypass was associated with earlier groin puncture (median difference -63.9 minutes, 95% CI -84.1 to -43.7). Time to needle in bypass patients was longer than in control patients in RCTs (median delay 34 minutes, 23.1-44.9 minutes), but similar in nonrandomized studies. Functional independence (modified Rankin Scale 0-2) at 90 days was more frequent in bypass patients (OR 1.23, 1.04-1.45). In patients with intracerebral hemorrhage, bypass was associated with increased mortality (risk ratio 1.30, 1.02-1.64). For patients with LVO stroke, benefits of expedited thrombectomy may outweigh possible risks associated with longer prehospital transport times. However, evidence is insufficient to recommend the routine implementation of prehospital bypass protocols. Further research is needed to determine circumstances under which direct access to comprehensive stroke centers should be prioritized for patients with severe stroke symptoms.
+
+--- PAPER PUBMED ---
+Título: Beyond Absolute Blood Pressure Targets During Endovascular Thrombectomy: A Narrative Review of Intraprocedural Hemodynamics.
+Revista: Cureus
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42997865
+DOI: 10.7759/cureus.117604
+URL: https://pubmed.ncbi.nlm.nih.gov/42997865/
+
+Abstract:
+Hemodynamic management is a central component of procedural care for acute ischemic stroke (AIS) during endovascular thrombectomy (EVT). Current guideline recommendations predominantly provide absolute blood pressure (BP) targets for intraprocedural management. Studies have also examined relative BP reduction, the magnitude and duration of hypotensive exposure, and blood pressure variability (BPV), providing additional measures of systemic hemodynamic exposure during EVT. However, definitions, baseline reference pressures, measurement intervals, and BPV metrics vary widely across studies, and associations with neurological outcomes are inconsistent. Importantly, these systemic BP parameters do not directly establish cerebral perfusion. This limitation supports investigating cerebral autoregulation as a complementary, patient-specific assessment. Evidence linking individualized autoregulatory limits to outcomes remains predominantly post-EVT, with very limited evidence during the pre-recanalization phase under anesthesia. This review examines intraprocedural BP during EVT under anesthesia beyond absolute pressure targets. It considers relative BP reduction, the magnitude and duration of hypotensive exposure, pressure-time burden, BPV, and individualized autoregulatory limits in relation to cerebral perfusion. A narrative literature search was conducted in PubMed for studies evaluating hemodynamics during EVT under anesthesia, supplemented by screening of selected reference lists. Studies examining intraprocedural BP targets, relative changes, hypotension duration, pressure-time burden, and BPV in relation to neurological or imaging outcomes under anesthesia were prioritized, with emphasis on the pre-recanalization period. Post-EVT hemodynamic studies were not included in the primary synthesis, except where they informed the discussion of cerebral autoregulation and future research. Intraprocedural hemodynamic variables during EVT characterize different aspects of systemic arterial-pressure exposure that may be relevant to cerebral perfusion in the ischemic penumbra. Absolute pressure, relative change, magnitude and duration of hypotension, pressure-time burden, and BPV should be regarded as complementary rather than interchangeable measures. Differences in reference pressures, definitions, measurement intervals, exposure periods relative to recanalization, and anesthesia techniques limit comparisons and standardization across studies. Future prospective studies, particularly during general anesthesia (GA), should integrate clearly defined systemic BP metrics with dynamic cerebral autoregulation. This may help determine which parameters or combinations best reflect cerebral physiological vulnerability. Individualized autoregulation-guided BP targets remain investigational and require prospective validation before they can inform routine clinical hemodynamic management.
 
 CONTEXTO WEB COMPLEMENTARIO:
 --- FUENTE WEB ---
-Título: In adult Emergency Department patients with undifferentiated shock, does point-of-care ultrasound improve diagnostic accuracy compared with standard clinical assessment alone? – bestBETs
-URL: https://www.bestbets.org/bets/in-adult-emergency-department-patients-with-undifferentiated-shock-does-point-of-care-ultrasound-improve-diagnostic-accuracy-compared-with-standard-clinical-assessment-alone
-Score: 0.71869314
+Título: Ahmed Sherif on Facebook: "🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE What to DO • Who gets thrombolysis • Who gets thrombectomy • …"
+URL: https://www.facebook.com/groups/151661228188147/posts/29479923291601885
+Score: 0.8025555
 
 Texto:
-# In adult Emergency Department patients with undifferentiated shock, does point-of-care ultrasound improve diagnostic accuracy compared with standard clinical assessment alone?
+# Ahmed Sherif on Facebook: "🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE What to DO • Who gets thrombolysis • Who gets thrombectomy • …"
 
-Date First Published:
+🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE
+What to DO • Who gets thrombolysis • Who gets thrombectomy • Imaging & BP targets • What changed
 
-July 17, 2026
+Albers GW, Heit JJ. Treatment of Acute Ischemic Stroke: A Review.
 
-Last Updated:
+JAMA. Published online 12 November 2026
 
-July 17, 2026
+DOI: 10.1001/jama.2026.19482 
 
-Report by:
+This JAMA review synthesizes the 2026 AHA/ASA acute ischemic stroke guideline plus major recent reperfusion trials. The major evolution is clear:
 
-Malik awan, Momina Shafique, SPR, CF (TAMESIDE AND GLOSSOP NHS TRUST)
+🧠 STROKE TREATMENT IS NO LONGER JUST “TIME-BASED”
 
-Search checked by:
+It is increasingly TIME + VESSEL + TISSUE based
 
-Malik Awan, SPR
+➡️ Is the deficit disabling?
 
-Three-Part Question:
+➡️ Is there an LVO?
 
-In adult patients presenting to the Emergency Department with undifferentiated shock, does point-of-care ultrasound (POCUS) improve diagnostic accuracy and reduce time to diagnosis compared with standard clinical assessment alone?
+➡️ How much core is already infarcted?
 
-Clinical Scenario:
+➡️ Is there salvageable penumbra?
 
-A 72-year-old man presents to the Emergency Department with hypotension, tachycardia, and confusion. Clinical examination suggests shock, but the underlying cause remains unclear. Differential diagnoses include septic shock, cardiogenic shock, hypovolaemic shock, and obstructive shock. Rapid identification of the aetiology is essential to guide treatment. You wonder whether bedside POCUS can improve the accuracy and speed of diagnosis compared with standard assessment based on history, physical examination, ECG, laboratory investigations, and conventional imaging.
+---
 
-Search Strategy:
+🚨 1️⃣ FIRST MINUTES — DON'T DELAY REPERFUSION
 
-("point-of-care ultrasound" OR POCUS OR bedside ultrasound
+Immediate:
 
-OR focused cardiac ultrasound OR FoCUS OR RUSH protocol)
+🫁 ABC / physiological stabilization
 
-AND
+🕒 Establish LAST KNOWN WELL
 
-(shock OR hypotension OR undifferentiated shock)
+🧠 Neurological assessment / NIHSS
 
-AND
+🩸 Glucose immediately
 
-(emergency department OR emergency medicine
+📞 Activate stroke team
 
-OR emergency service)
+🧠 Urgent noncontrast CT
 
-OR focused cardiac ultrasound OR FoCUS OR RUSH protocol)
+Why CT?
 
-AND
+Mainly to:
 
-(shock OR hypotension OR undifferentiated shock)
+✅ exclude ICH
 
-AND
+✅ assess major established infarction
 
-(emergency department OR emergency medicine
+Early noncontrast CT is not highly sensitive for early ischemia—reported sensitivity within the first 6 h is only ~40–60%. MRI DWI is substantially more sensitive, but CT is usually faster and more accessible. 
 
-OR emergency service)
+---
 
-Search Details:
+🩻 2️⃣ SUSPECT LVO? → GET VASCULAR IMAGING FAST
 
-A comprehensive literature search was performed on 7 July 2026 using PubMed/MEDLINE, Embase, Cochrane Library, Scopus, Web of Science, BMJ Evidence Search, BestBETs, and Google Scholar. Search terms included “point-of-care ultrasound”, “POCUS”, “bedside ultrasound”, “focused cardiac ultrasound”, “RUSH protocol”, “shock”, “hypotension”, “undifferentiated shock”, and “emergency department”. Human adult studies published in English between 2000 and 2026 were included. Reference lists of relevant articles and reviews were manually searched to identify additional studies. Relevant emergency medicine ultrasound guidelines were also reviewed.
+CTA / MRA
 
-Outcome:
+has >95% sensitivity for detecting LVO.
 
-The search yielded multiple studies and reviews examining the role of POCUS in patients with undifferentiated shock.
+Obtain urgently when LVO is suspected.
 
-Emergency ultrasound guidelines published by the American College of Emergency Physicians identify POCUS as a core component of Emergency Medicine and support its use in evaluating suspected shock states. These guidelines report improved diagnostic accuracy across a range of clinical presentations including dyspnoea, shock, and cardiac pathology. \[ijsra.net], \[cureus.com]
+⚠️ BUT:
 
-Recent narrative reviews have concluded that multi-organ POCUS protocols incorporating cardiac, lung, abdominal, and inferior vena cava assessment provide rapid bedside information that assists differentiation between cardiogenic, hypovolaemic, obstructive, and distributive shock.
+CTA should NOT delay IV thrombolysis
 
-Emergency ultrasound guidelines published by the American College of Emergency Physicians identify POCUS as a core component of Emergency Medicine and support its use in evaluating suspected shock states. These guidelines report improved diagnostic accuracy across a range of clinical presentations including dyspnoea, shock, and cardiac pathology. \[ijsra.net], \[cureus.com]
+if the patient is otherwise eligible.
 
-Recent narrative reviews have concluded that multi-organ POCUS protocols incorporating cardiac, lung, abdominal, and inferior vena cava assessment provide rapid bedside information that assists differentiation between cardiogenic, hypovolaemic, obstructive, and distributive shock.
+The practical imaging workflow is:
 
-Relevant Paper(s):
+NCCT → CTA ± CTP
 
-| Study Title | Patient Group | Study type (level of evidence) | Outcomes | Key results | Study Weaknesses |
-|---|---|---|---|---|---|
-| Sonography in Hypotension and Cardiac Arrest (SHoC): Rates of Abnormal Findings in Undifferentiated Hypotension and During Cardiac Arrest as a Basis for Consensus on a Hierarchical Point of Care Ultrasound Protocol James Milne 1, Paul Atkinson 2,3,✉, David Lewis 3, Jacqueline Fraser 2,4, Laura Diegelmann 5, Paul Olszynski 6, Melanie Stander 7, Hein Lamprecht 8 April, 2016 Canada | Adult patients presenting with undifferentiated hypotension/shock and patients in cardiac arrest. Data were derived from published studies evaluating point-of-care ultrasound findings in these patient groups. | Systematic Review and Consensus-Based Protocol Development Study. The study reviewed the frequency of abnormal ultrasound findings in hypotension and cardiac arrest to develop a hierarchical SHoC (Sonography in Hypotension and Cardiac Arrest) ultrasound protocol. | Identification of common ultrasound abnormalities in shock and cardiac arrest; development of a prioritised ultrasound protocol to guide clinicians during resuscitation. | The study found that the most frequently reported and clinically relevant abnormalities involved the heart, including pericardial effusion, right ventricular strain, poor left ventricular function, and cardiac standstill. Based on these findings, the authors proposed a hierarchical SHoC protocol prioritising core cardiac views followed by targeted lung, IVC, and abdominal ultrasound examinations. The protocol aimed to improve diagnostic efficiency and reduce unnecessary scanning during time-critical resuscitation | Not a primary prospective diagnostic study. Relied on data from previously published studies with varying methodologies and patient populations. Significant heterogeneity among included studies. No direct assessment of diagnostic accuracy, mortality, or patient-centred outcomes. Recommendations were partly based on expert consensus rather than high-level comparative evidence. Operator dependency remains a potential limitation. |
-| The diagnostic accuracy of a point-of-care ultrasound protocol for shock etiolo
+or:
+
+MRI DWI + MRA ± MR perfusion
+
+The figure on page 5 beautifully demonstrates the central concept:
+
+🔴 CORE = irreversibly injured tissue
+
+🟢 PENUMBRA = hypoperfused but potentially salvageable tissue. 
+
+---
+
+💉 3️⃣ IV THROMBOLYSIS — THE FIRST KEY QUESTION
+
+IS THE DEFICIT DISABLING?
+
+This is more important than the NIHSS number alone.
+
+A deficit is generally disabling if, if unchanged, it would prevent:
+
+- normal ADLs
+
+- return to work
+
+- meaningful usual function.
+
+Examples:
+
+🗣️ aphasia
+
+💪 functionally important weakness
+
+👁️ disabling visual deficit
+
+✋ dominant-hand dysfunction
+
+Therefore:
+
+LOW NIHSS ≠ AUTOMATICALLY “NO THROMBOLYSIS”
+
+If the deficit is disabling, a low NIHSS should not exclude treatment. 
+
+---
+
+⏱️ WITHIN 4.5 HOURS
+
+Eligible patient + disabling deficit + no contraindication:
+
+🥇 TENECTEPLASE OR ALTEPLASE
+
+💉 TENECTEPLASE
+
+0.25 mg/kg IV bolus
+
+MAX 25 mg
+
+Single bolus.
+
+💉 ALTEPLASE
+
+0.9 mg/kg — MAX 90 mg
+
+➡️ 10% as bolus
+
+➡️ remaining 90% over 60 min
+
+Tenecteplase has the major logistical advantage of a single 5–10 sec bolus, particularly useful when rapid transfer for thrombectomy is required. 
+
+---
+
+🎯 WHAT IS THE BENEFIT?
+
+Pooled thrombolysis data:
+
+Early alteplase:
+
+mRS 0–1: 33.8% vs 28.7%
+
+and treatment benefit is greatest when administered early.
+
+Among patients treated within 3 h:
+
+32.9% vs 23.1%
+
+achieved mRS 0–1.
+
+A useful way to remember the net benefit:
+
+🟢 ~10 MORE / 100 PATIENTS
+
+achieve an excellent functional outcome with early thrombolysis
+
+but approximately:
+
+🔴 2–3 MORE / 100
+
+develop symptomatic ICH. 
+
+🧠 MEMORY:
+
+TIME IS BRAIN — EVEN WITH MODERN IMAGING
+
+---
+
+🚫 4️⃣ MINOR NONDISABLING STROKE
+
+This is different.
+
+If symptoms are:
+
+minor + NONDISABLING
+
+routine IV thrombolysis is generally not recommended.
+
+➡️ Antiplatelet treatment is preferred when appropriate.
+
+The distinction is:
+
+DISABLING vs NONDISABLING
+
+not:
+
+❌ “NIHSS high vs low.” 
+
+---
+
+🌙 5️⃣ WAKE-UP STROKE / UNKNOWN ONSET
+
+🚫 DO NOT AUTOMATICALLY EXCLUDE THEM
+
+Use advanced imaging to ask:
+
+> Does this brain still look treatable?
+
+Two approaches:
+
+🧠 MRI
+
+DWI-positive / FLAIR-negative mismatch
+
+suggests recent ischemia.
+
+OR
+
+🩻 CT/MR perfusion
+
+demonstrates:
+
+small core + salvageable penumbra
+
+➡️ selected patients may receive IV thrombolysis.
+
+---
+
+⏱️ 4.5–9 HOURS
+
+Selected patients with:
+
+✅ disabling stroke
+
+✅ favorable perfusion-core mismatch
+
+may still receive IV thrombolysis.
+
+EXTEND:
+
+mRS 0–1:
+
+35.4% alteplase vs 29.5% placebo
+
+RR 1.44.
+
+But this is critical:
+
+Patients without salvageable tissue treated beyond 4.5 h did worse in pooled analyses—including mortality 17% vs 4%.
+
+🧠 AFTER 4.5 h:
+
+TISSUE SELECTION BECOMES CRUCIAL. 
+
+---
+
+⏰ 6️⃣ CAN IV THROMBOLYSIS GO BEYOND 9 HOURS?
+
+Yes—but this is highly selected, not “thrombolyse everyone to 24 h.”
+
+Recent trials support IV thrombolysis up to:
+
+24 HOURS
+
+in carefully selected patients with:
+
+🟢 salvageable tissue on perfusion imaging
+
+particularly where:
+
+an LVO is present but thrombectomy is unavailable.
+
+In one trial of LVO patients unable to access thrombectomy:
+
+Tenecteplase:
+
+mRS 0–1 33.0%
+
+vs standard treatment: 24.2%
+
+but sICH:
+
+3.0% vs 0.8%. 
+
+Important:
+
+🚨 THIS DOES NOT MEAN IV LYSIS SHOULD REPLACE AVAILABLE THROMBECTOMY.
+
+---
+
+🩸 7️⃣ BP TARGETS FOR THROMBOLYSIS
+
+Before IV thrombolysis:
+
+🎯 BP <185/110 mmHg
+
+After thrombolysis:
+
+🎯 BP <180/105 mmHg
+
+for the first 24 h
+
+Once BP is safely controlled:
+
+DO NOT unnecessarily delay reperfusion. 
+
+---
+
+🚫 8️⃣ MAJOR THROMBOLYSIS CONTRAINDICATIONS
+
+Key examples highlighted by the review:
+
+🩸 intracranial haemorrhage
+
+🩸 active internal bleeding
+
+🧠 major head trauma / haemorrhagic stroke / intracranial or spinal surgery within ~3 months
+
+🧠 high-risk intracranial structural lesion
+
+🩸 persistent BP >185/110 despite treatment
+
+🩸 platelets <100 ×10⁹/L
+
+🩸 INR >1.7
+
+🩸 recent heparin with elevated aPTT
+
+🧠 extensive established infarction.
+
+Do not delay treatment for unnecessary laboratory investigations when there is no clinical reason to suspect an abnormality. 
+
+---
+
+🧠 9️⃣ LARGE VESSEL OCCLUSION — THROMBECTOMY
+
+Classic major LVOs include:
+
+ICA
+
+M1 MCA
+
+Basilar artery
+
+For eligible proximal anterior-circulation LVO:
+
+⏱️ 0–6 h → EVT RECOMMENDED
+
+and in appropriately selected patients:
+
+⏱️ 6–24 h → EVT RECOMMENDED
+
+Advanced imaging becomes particularly important in the delayed window. 
+
+---
+
+💉 BRIDGING THROMBOLYSIS OR DIRECT EVT?
+
+For an IV-thrombolysis-eligibl
 
 --- FUENTE WEB ---
-Título: Guideline of the Week - by Emergency Medicine Update
-URL: https://diarmaidmcmenamin.substack.com/p/guideline-of-the-week-010
-Score: 0.6943754078959793
+Título: 2026 Acute Ischemic Stroke Guidelines: Key Updates for Clinical Practice - SCHILLER Americas
+URL: https://schillerus.com/2026-acute-ischemic-stroke-guidelines-key-updates-for-clinical-practice
+Score: 0.776395959178894
 
 Texto:
-[National Institute of Allergy and Infectious Diseases](https://unsplash.com/@niaid)on
+The 2026 AHA/ASA guidelines for acute ischemic stroke (AIS) introduce updated recommendations across prehospital stroke care, intravenous thrombolysis, endovascular thrombectomy, and post-reperfusion management. The recommendations reflect recent clinical evidence on treatment eligibility, therapeutic approaches, and strategies to improve functional outcomes in adults and selected pediatric patients.
 
-[Unsplash](https://unsplash.com)
+For cardiologists and other physicians involved in cardiovascular and cerebrovascular care, understanding these updates is essential to recognizing changes in acute stroke management and the evidence supporting current treatment recommendations.
 
-The bag of 0.9% saline. The qSOFA score on the whiteboard. The three-hour antibiotic target on every sepsis proforma. You’ve done this hundreds of times.
+This article summarizes the key take-home messages from the 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke, developed by the American Heart Association and the American Stroke Association (AHA/ASA).
 
-The Surviving Sepsis Campaign just told us to reconsider all of it.
+## Prehospital stroke care: Mobile stroke units and hospital destination
 
-Published March 2026, the SSC’s latest adult guidelines are the most substantial update since 2021 — 129 statements, 46 of them brand new, published simultaneously in Intensive Care Medicine and Critical Care Medicine and endorsed by 24 professional societies. The nuances that have shifted will affect your next shift.
+### Mobile stroke units enable earlier treatment
 
-## Why Was This Guideline Produced?
+Mobile stroke units (MSUs) enable rapid identification and treatment of patients with acute ischemic stroke who are eligible for thrombolysis. Recent studies have highlighted their benefits compared with conventional emergency medical services.
 
-Sepsis kills approximately 50,000 people a year in the UK. The 2021 SSC guidelines moved away from rigid bundle targets, but five years of new evidence in fluid strategy, antibiotic optimisation, vasopressor timing, and screening tool performance had accumulated — applied inconsistently. The 2026 update sets out to convert conditional suggestions into definitive recommendations. Areas that stayed soft in 2021 — balanced crystalloids, prolonged beta-lactam infusions, peripheral vasopressor initiation — have been re-examined and, where evidence supports it, upgraded.
+Based on evidence supporting their safety and benefit, the 2026 guidelines now include recommendations related to MSU implementation when these units are available.
 
-## New Guideline or Update? What’s Changed?
+### Selecting the appropriate hospital for suspected stroke
 
-This is a major update, not a new document. The headline changes: balanced crystalloids are now recommended over 0.9% saline; prolonged beta-lactam infusions are now a recommendation rather than a suggestion; NEWS or NEWS2 is formally endorsed over qSOFA for screening; peripheral vasopressors are explicitly supported; antibiotic timing is stratified by severity; and MAP targets are age-stratified for the first time. These formalise what the evidence has been pointing toward for years. The significance is that they change how protocols are written, how trainees are taught, and how audit standards are set.
+Identifying the appropriate transport destination for patients with suspected stroke remains challenging in the prehospital setting. Previous guidelines recommended transport to the nearest thrombolytic-capable facility. However, recent evidence supports considering the characteristics of the local stroke care system. In the absence of well-functioning systems with rapid interhospital transfer processes, the guidelines endorse considering direct transport to the closest hospital capable of performing endovascular thrombectomy (EVT).
 
-## The Top 10 Clinical Points
+## Intravenous thrombolysis: Updated treatment recommendations
 
-**1. Switch to balanced crystalloids — and mean it**
+Intravenous thrombolysis (IVT) remains a mainstay of medical management for patients with acute ischemic stroke. The 2026 guidelines update recommendations on thrombolytic agents, treatment timing, imaging selection, and patient eligibility.
 
-For adults with sepsis or septic shock, balanced crystalloids (Hartmann’s, Plasma-Lyte) are now formally recommended over 0.9% saline. Normal saline causes hyperchloraemic acidosis, impairs renal tubular function, and carries a measurable mortality cost. The SMART trial sepsis subgroup showed 31.2% vs 26.3% in-hospital mortality in favour of balanced crystalloids. Audit your department’s default resuscitation fluid.
+### Alteplase or tenecteplase within the 4.5-hour treatment window
 
-**2. Tiered antibiotic timing: 1 hour for shock, 3 hours for sepsis**
+Numerous international trials have demonstrated the noninferiority of intravenous tenecteplase compared with alteplase, with potential advantages associated with tenecteplase. Consequently, the 2026 guidelines endorse the use of either alteplase or tenecteplase for eligible patients within the 4.5-hour thrombolytic treatment window.
 
-For septic shock: antimicrobials immediately, ideally within one hour of recognition. For sepsis without shock: within three hours. For low clinical suspicion with no haemodynamic compromise, deferral pending further workup is now supported. This deliberately moves away from a blanket one-hour target for all patients — a change designed to reduce empiric over-prescribing in undifferentiated presentations.
+### Rapid thrombolysis for eligible patients with disabling deficits
 
-**3. Prolong your beta-lactam infusions**
+The guidelines emphasize rapid thrombolytic treatment in eligible patients presenting with disabling neurological deficits within the 4.5-hour window, regardless of their [National Institutes of Health Stroke Scale (NIHSS)](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale) score. For these patients, treatment should not be delayed for advanced imaging selection.
 
-Extended or continuous infusion of beta-lactams is now a recommendation for maintenance dosing after an initial loading dose. The pharmacokinetic rationale is time-dependent killing: sustained drug levels above MIC outperform bolus dosing. The BLING III trial was neutral on 90-day mortality but showed improved clinical cure; a subsequent meta-analysis confirmed a mortality benefit. The science supports the upgrade even if BLING III alone wouldn’t have made the case.
+### Extended-window thrombolysis for selected patients
 
-**4. De-escalate when cultures come back**
+The updated recommendations also support extended-window thrombolysis for selected patients with stroke of unknown onset or those presenting 4.5–9 hours after symptom onset. Eligibility is based on advanced imaging criteria, including diffusion-weighted imaging–fluid-attenuated inversion recovery (DWI-FLAIR) mismatch or perfusion-based mismatch.
 
-Antimicrobial de-escalation based on confirmed microbiological diagnosis has been upgraded from suggestion to recommendation. Broad empirical therapy maintained beyond culture return is no longer the safe default. Stewardship is patient safety — and it’s now stated as such.
+### Non-disabling neurological deficits: dual antiplatelet therapy preferred
 
-**5. Start vasopressors peripherally — don’t wait for central access**
+For patients presenting within the 4.5-hour window with non-disabling deficits, such as an isolated sensory syndrome, trials have failed to demonstrate a benefit from thrombolysis. In this population, dual antiplatelet therapy is preferred and recommended.
 
-In adults with septic shock, initiate noradrenaline peripherally rather than delaying MAP restoration until a central line is in. Use a large peripheral vein at or proximal to the antecubital fossa. Extravasation rate in the relevant systematic review was 3.4%. The risk of delayed MAP restoration exceeds that. This is what good resus teams already do — it’s now formally endorsed.
+### Adjunctive antithrombotic therapy is not recommended to enhance thrombolysis
 
-**6. NEWS2 over qSOFA for screening**
+New studies have evaluated adjunctive antithrombotic therapy. That includes argatroban and eptifibatide, administered concurrently with intravenous thrombolysis (IVT). These studies have shown no benefit. Therefore, adjunctive antithrombotic drugs are not recommended to enhance outcomes from thrombolytic therapy.
 
-The guidelines formally recommend NEWS, NEWS2, MEWS, or SIRS over qSOFA as a sole screening tool. qSOFA has poor sensitivity — a study of 36,000 ED patients showed NEWS &gt;5 sensitivity of 86% vs 34% for qSOFA ≥2. For UK practice, this changes nothing operationally since NEWS2 is already embedded in NHS workflows. But it formally closes the door on qSOFA and validates current UK practice.
+## Endovascular thrombectomy: expanded treatment eligibility
 
-**7. Lower MAP targets in patients aged 65 and over**
+Endovascular thrombectomy (EVT) is an established standard treatment for patients with acute ischemic stroke caused by large vessel occlusion (LVO). This treatment is supported by numerous randomized controlled trials. Recent evidence supports expanding EVT to patient populations previously considered ineligible. This includes selected patients with larger ischemic cores identified through diagnostic imaging.
 
-An initial MAP target of 60–65 mmHg is now suggested over the standard ≥65 mmHg in older patients with septic shock. The 65 trial showed no increase in 90-day mortality with permissive hypotension in this group, with lower vasopressor doses and no additional adverse events. Automatic titration to ≥65 mmHg in elderly patients is now evidence-poor — individualise the target.
+### EVT for large ischemic core stroke
 
-**8. Use dynamic measures to guide fluid resuscitation**
+Several studies indicate that endovascular thrombectomy (EVT) benefits some patients with larger ischemic core strokes. These findings support broader consideration of endovascular treatment in appropriately selected patients based on diagnostic imaging.
 
-Passive leg raise, pulse pressure variation, and formal fluid challenge are recommended over static measures such as CVP. CVP as a resuscitation guide has been functionally abandoned at the evidence level for a decade. Its continued use as a primary decision tool is now indefensible.
+### Basilar artery occlusion: strong recommendation for EVT
 
-**9. Plan for fluid removal after resuscitation**
+The 2026 guidelines provide a strong recommendation for EVT in patients with basilar artery occlusion who present within 24 hours of symptom onset and have an NIHSS score of ≥10. Several trials have demonstrated improved functional outcomes with EVT compared with medical management alone in this population.
 
-This is a new topic area. Once haemodynamically stable, active fluid removal — via diuresis or ultrafiltration — should be planned, not passively awaited. Positive fluid balance is an independent predictor of worse outcomes. De-resuscitation is now an explicit therapeutic goal, not an afterthought.
+### Endovascular treatment in pediatric acute ischemic stroke
 
-**10. Consider prehospital antibiotics when transfer time exceeds one hour**
+The 2026 guidelines introduce, for the first time, recommendations on interventional treatment for pediatric patients with acute ischemic stroke (AIS). Although further work is needed to adapt prehospital and hospital stroke protocols for children, expert consensus and recent studies highlight the importance of early stroke recognition in pediatric patients.
 
-For patients with definite or probable sepsis with hypotension, antibiotics should be considered prehospital if in-hospital evaluation will take mor
-
---- FUENTE WEB ---
-Título: POCUS Use in Shock Resuscitation: Evidence for Patient and System-Level Benefits - REBEL EM - Emergency Medicine Blog
-URL: https://rebelem.com/pocus-use-in-shock-resuscitation
-Score: 0.6911043235976351
-
-Texto:
-[Skip to content](#content "Skip to content")
-
-[![](https://i0.wp.com/rebelem.com/wp-content/uploads/2019/01/rebelEM-lightbg.png?fit=800%2C186&ssl=1)](https://rebelem.com)
-
-![](https://i0.wp.com/rebelem.com/wp-content/uploads/2025/11/POCUS-Use-in-Shock-Cover-Final-scaled.jpg?fit=900%2C506&ssl=1)
-
-# POCUS Use in Shock Resuscitation: Evidence for Patient and System-Level Benefits
-
-* Written by Christopher Karnicki, MD, MS
-* REBEL Crit, REBEL EM
-* Medical Category:  [Cardiovascular](https://rebelem.com/medical-category/cardiovascular/), [Resuscitation](https://rebelem.com/medical-category/resuscitation/), [Thoracic and Respiratory](https://rebelem.com/medical-category/thoracic-and-respiratory/)
-* [distributive shock](https://rebelem.com/tag/distributive-shock/), [Hemorrhagic Shock](https://rebelem.com/tag/hemorrhagic-shock/), [POCUS](https://rebelem.com/tag/pocus/), [point of care ultrasound](https://rebelem.com/tag/point-of-care-ultrasound/), [Resuscitation](https://rebelem.com/tag/resuscitation/), [Septic Shock](https://rebelem.com/tag/septic-shock/), [Shock](https://rebelem.com/tag/shock/), [Ultrasound](https://rebelem.com/tag/ultrasound/)
-
-### 🗝️ Key Points
-
-* 📚Evidence suggests POCUS influences physician decision-making around use of IV fluids and vasoactive drugs
-* 💪🏽Evidence supports its role in improving lactate clearance, one of many surrogates for shock resolution
-* 🖥️POCUS may reduce 28-day mortality, duration of vasoactive medications, and the need for renal replacement therapy
-* 🙅🏽‍♂️There was little to no effect on mechanical ventilation requirements, ICU/hospital admissions, or length of stay
-
-#### 📝 Introduction
-
-Shock is a life threatening condition that requires rapid resuscitation, and targeted treatment. Due to its complex nature, shock management poses many challenges for physicians in the acute care setting, more specifically, in the emergency department (ED). Point-of-care-ultrasound (POCUS) has emerged as a promising diagnostic and therapeutic clinical tool in this context, allowing ED physicians to assess hemodynamics and guide treatment interventions in real-time at the bedside.
-
-As POCUS becomes increasingly integrated in critical care and emergent care settings, understanding its impact on real-time guidance and management of treatment and on patient outcomes is of growing importance. POCUS as a clinical tool is already widely used for procedural guidance and focused assessments (i.e using FAST exams for identification of pericardial effusions, pneumothoraces or hypovolemia in trauma).
-
-The appeal of POCUS lies in its non-invasive nature and immediate availability at the bedside to allow physicians to make critical decisions without the need for radiation exposure. This study is a systematic review and meta-analysis that evaluates the impact of POCUS-guided resuscitation on both patient-centered outcomes which include mortality, lactate clearance and organ support, as well as hospital-centered outcomes, including ICU utilization and diagnostic resource use.
-
-#### 🧾 Paper
-
-Basmaji J, Arntfield R, Desai K, et al. The impact of point-of-care ultrasound-guided resuscitation on clinical outcomes in patients with shock: A systematic review and meta-analysis\*. *Critical Care Medicine*. 2024;52(11):1661-1673. **PMID:** [**39298556**](https://pubmed.ncbi.nlm.nih.gov/39298556/)
-
-#### 🔙Previously Covered and Related Content:
-
-* **REBEL EM:**[Serial PoCUS for ED Patients with Acute Dyspnea](https://rebelem.com/serial-pocus-for-ed-patients-with-acute-dyspnea-is-more-actually-better/)
-* **REBEL EM**: [The Reason Trial – POCUS in Cardiac Arrest](https://rebelem.com/reason-trial-pocus-cardiac-arrest/)
-* **St. Emlyn’s:** [POCUS For The Breathless Patient](https://www.stemlynsblog.org/jc-pocus-breathless-patient-game-changer/)
-* **EM Crit**: [Rapid Ultrasound for Shock and Hypotension – the RUSH Exam](https://emcrit.org/rush-exam/)
-
-#### ⚙️ What They Did
-
-CLINICAL QUESTION
-
-What is the therapeutic impact of point-of-care ultrasound (POCUS) for changing physician management, resuscitative therapies and diagnostic tests and clinical outcomes in patients with shock?
-
-STUDY DESIGN
-
-* Meta-analysis of randomized control trials or controlled cohort studies that enrolled adult patients with shock or hypotension, compared POCUS-guided resuscitation to standard care, and reported relevant outcomes.
-* Eighteen RCTs were included after screening over 8,500 citations, each comparing POCUS-guided management to usual care without POCUS.
-* Eligible studies enrolled adult patients with shock of any etiology and used bedside ultrasound to guide fluid administration, vasoactive therapy, or diagnostic decision-making.
-* The authors followed PRISMA and Cochrane standards, used dual independent screening, and rated evidence certainty with GRADE.
-* To unify heterogeneous data, consistent definitions were applied for key outcomes such as lactate clearance, mortality, and organ support needs.
-* Continuous outcomes were standardized by converting medians to means and imputed standard deviations where necessary.
-* Random-effects meta-analytic models were used to pool results, and heterogeneity was assessed using statistics with prespecified subgroup analyses by POCUS protocol type which allowed the authors to synthesize diverse studies into a coherent analysis of both patient-centered and hospital-centered outcomes in POCUS-guided shock resuscitation.
-
-POPULATION
-
-|  |  |
-| --- | --- |
-| **Inclusion Criteria:**   * Adult patients over the age of 18 years old with the following:   + Shock or systolic hypotension, typically defined as a systolic blood pressure less than 100 mm Hg,   + Undergoing resuscitation in the ICU or emergency department. | **Exclusion Criteria**:   * Scoping reviews * Systematic reviews * Meta-analyses * Animal or experimental studies * Non-research articles * Studies without a control group * Those not using POCUS as part of resuscitation strategy |
-
-INTERVENTION & CONTROL
-
-|  |  |
-
+Recent evidence supports the safety and potential benefits of endovascular treatment in 
 
 --- FUENTE WEB ---
-Título: The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion | International Journal of Emergency Medicine | Springer Nature Link
-URL: https://link.springer.com/article/10.1186/s12245-024-00660-y
-Score: 0.681985931267796
+Título: Frontiers | Endovascular thrombectomy for acute ischemic stroke: evolving patient selection, procedural strategies, and adjunctive therapies
+URL: https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1861577/full
+Score: 0.7757164002796906
 
 Texto:
 ## Abstract
 
-Acute circulatory shock is a life-threatening emergency requiring an efficient and timely management plan, which varies according to shock etiology and pathophysiology. Specific guidelines have been developed for each type of shock; however, there is a need for a clear timeline to promptly implement initial life-saving interventions during the early phase of shock recognition and management. A simple, easily memorable bundle of interventions could facilitate standardized management with clear targets and specified timeline. The authors propose the “MINUTES” acronym which summarizes essential interventions which should be performed within the first 30 min following shock recognition. All the interventions in the MINUTES bundle are suitable for any patient with undifferentiated shock. In addition to the acronym, we suggest a timeline for each step, balancing the feasibility and urgency of each intervention. The MINUTES acronym includes seven sequential steps which should be performed in the first 30 min following shock recognition: **M**aintain “ABCs”, **IN**fuse vasopressors and/or fluids (to support hemodynamic/perfusion) and **IN**vestigate with simple blood tests, **U**ltrasound to detect the type of shock, **T**reat the underlying **E**tiology, and **S**tabilize organ perfusion.
+Endovascular thrombectomy (EVT) has transformed the treatment of acute ischemic stroke caused by large-vessel occlusion; however, its expanding indications require increasingly precise patient selection and procedural execution. This mini-review summarizes contemporary issues in EVT that go beyond the original early-window anterior-circulation paradigm. Current evidence supports the use of EVT for selected anterior-circulation large-vessel occlusion, late-window stroke, large-core infarction, and basilar artery occlusion, while more marginal scenarios—including a very low Alberta Stroke Program Early CT Score (ASPECTS), minor stroke with large-vessel occlusion, presentations beyond 24 h, prestroke disability, and medium-vessel occlusion—require individualized assessment. Recent randomized trials have tempered enthusiasm for routine thrombectomy in medium-vessel occlusion, emphasizing the need to distinguish technical accessibility from meaningful clinical benefit, particularly when eloquent brain regions are involved. Procedural strategy has also shifted from simple recanalization toward high-quality, tissue-effective reperfusion, with attention to the access route, device selection, first-pass effect, reperfusion grade, tandem lesions, intracranial atherosclerotic disease, anesthesia, antithrombotic use, and blood-pressure management. Adjunctive therapies, especially intra-arterial thrombolysis after successful, incomplete, or failed reperfusion, remain promising but should be employed selectively rather than as a routine practice. Overall, the future of EVT lies in disciplined precision: selecting patients for whom reperfusion is likely to be beneficial, optimizing procedural quality, and developing adjunctive strategies that convert angiographic success into durable functional recovery.
 
-### Similar content being viewed by others
-
-## Background
-
-Acute circulatory shock is a life-threatening and highly time-sensitive emergency \[[1](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR1)]. For its acute nature, circulatory shock is usually managed by frontline physicians, who are, sometimes, of limited knowledge and experience. Moreover, they may work in limited resource settings. Hence, having a clear, timely, easily memorizable approach may facilitate their performance and finally improve patient’s management.
-
-According to the type of shock, clinical guidelines have been developed and are regularly updated to optimize patient’s management. Once the specific diagnosis of shock has been made, evidence-based management for each type (e.g., septic, hemorrhagic, cardiogenic shock) is well established by international guidelines \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. However, it is critical to minimize the time between shock recognition and initiation of shock- or disease-specific therapies. Currently, specific recommendations for the management of shock due to any etiology in the initial few minutes are lacking.
-
-All physicians, especially junior staff, may benefit from a common pathway to manage patients with undifferentiated shock during the first minutes. Such a common pathway should be applicable to all patients, independently of what type of shock is subsequently diagnosed. In case of rapid clinical deterioration, it is widely accepted that provision of basic and advanced life support must be the first priority \[[7](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR7)]. However, it is unclear how these first steps should be implemented, specifically regarding their timing and order.
-
-The aim of this review is to propose a simplified bundle for the initial management of patients with undifferentiated shock. Based on pathophysiological knowledge and scientific evidence, the expert panel suggests an acronym that could help acute care physicians in this task by applying a bundle of sequential interventions. The acronym “MINUTES” was intentionally selected to summarize not only the most important and initial actions but also to focus on the importance of a timely and sequential approach for the main supportive and diagnostic steps. We believe that under most circumstances, the bundle can be accomplished within the first 30 min after shock recognition.
-
-## Do the current guidelines cover the early phase of shock adequately?
-
-Despite the presence of dedicated guidelines for several types of shock, most of these represent recommendations in separate statements without specific order of interventions nor a timeframe for achieving each management step \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. For instance, the Surviving Sepsis Campaign considers several interventions according to different sections (hemodynamic, infection, initial resuscitation, etc.), but a timely approach is not present for all interventions. Moreover, actions should be undertaken to stabilize the patient and decrease mortality and morbidity before the cause of shock is recognized.
-
-Indeed, several guidelines focus on the management of the cause of shock. A summary of the existing guidelines for different types of circulatory shock and the recommendations of its initial management is shown in Table [1](https://link.springer.com/article/10.1186/s12245-024-00660-y#Tab1). Considering the identified potential gap in clinically-oriented guidelines for the initial management of undifferentiated shock, the expert panel thinks that more attention is required towards common major supportive steps. We think that the proposed first management steps should be implemented independently from the cause of shock and before diagnosis is made, in order to reduce the period of “under-perfusion” and organ damage. Notably, the expert panel also suggests a timeframe for the accomplishment of each phase.
-
-**Table 1 Guidelines for different types of circulatory shock and recommendations to be implemented within the first 30 min**
-
-## The rationale of prioritizing an intervention over other in the bundle
-
-The initial management of patients with undifferentiated shock needs a clear timeline with a pragmatic approach focusing on both the urgency of the interventions as well as the feasibility of such interventions within given time frames. For example, emergency physicians, intensivists, and anesthesiologists who care for patients
-
---- FUENTE WEB ---
-Título: The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion | International Journal of Emergency Medicine | Springer Nature Link
-URL: https://link.springer.com/article/10.1186/s12245-024-00660-y?utm=
-Score: 0.679716762742758
-
-Texto:
-## Abstract
-
-Acute circulatory shock is a life-threatening emergency requiring an efficient and timely management plan, which varies according to shock etiology and pathophysiology. Specific guidelines have been developed for each type of shock; however, there is a need for a clear timeline to promptly implement initial life-saving interventions during the early phase of shock recognition and management. A simple, easily memorable bundle of interventions could facilitate standardized management with clear targets and specified timeline. The authors propose the “MINUTES” acronym which summarizes essential interventions which should be performed within the first 30 min following shock recognition. All the interventions in the MINUTES bundle are suitable for any patient with undifferentiated shock. In addition to the acronym, we suggest a timeline for each step, balancing the feasibility and urgency of each intervention. The MINUTES acronym includes seven sequential steps which should be performed in the first 30 min following shock recognition: **M**aintain “ABCs”, **IN**fuse vasopressors and/or fluids (to support hemodynamic/perfusion) and **IN**vestigate with simple blood tests, **U**ltrasound to detect the type of shock, **T**reat the underlying **E**tiology, and **S**tabilize organ perfusion.
-
-### Similar content being viewed by others
-
-## Background
-
-Acute circulatory shock is a life-threatening and highly time-sensitive emergency \[[1](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR1)]. For its acute nature, circulatory shock is usually managed by frontline physicians, who are, sometimes, of limited knowledge and experience. Moreover, they may work in limited resource settings. Hence, having a clear, timely, easily memorizable approach may facilitate their performance and finally improve patient’s management.
-
-According to the type of shock, clinical guidelines have been developed and are regularly updated to optimize patient’s management. Once the specific diagnosis of shock has been made, evidence-based management for each type (e.g., septic, hemorrhagic, cardiogenic shock) is well established by international guidelines \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. However, it is critical to minimize the time between shock recognition and initiation of shock- or disease-specific therapies. Currently, specific recommendations for the management of shock due to any etiology in the initial few minutes are lacking.
-
-All physicians, especially junior staff, may benefit from a common pathway to manage patients with undifferentiated shock during the first minutes. Such a common pathway should be applicable to all patients, independently of what type of shock is subsequently diagnosed. In case of rapid clinical deterioration, it is widely accepted that provision of basic and advanced life support must be the first priority \[[7](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR7)]. However, it is unclear how these first steps should be implemented, specifically regarding their timing and order.
-
-The aim of this review is to propose a simplified bundle for the initial management of patients with undifferentiated shock. Based on pathophysiological knowledge and scientific evidence, the expert panel suggests an acronym that could help acute care physicians in this task by applying a bundle of sequential interventions. The acronym “MINUTES” was intentionally selected to summarize not only the most important and initial actions but also to focus on the importance of a timely and sequential approach for the main supportive and diagnostic steps. We believe that under most circumstances, the bundle can be accomplished within the first 30 min after shock recognition.
-
-## Do the current guidelines cover the early phase of shock adequately?
-
-Despite the presence of dedicated guidelines for several types of shock, most of these represent recommendations in separate statements without specific order of interventions nor a timeframe for achieving each management step \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1186/s12245-024-00660-y#ref-CR6)]. For instance, the Surviving Sepsis Campaign considers several interventions according to different sections (hemodynamic, infection, initial resuscitation, etc.), but a timely approach is not present for all interventions. Moreover, actions should be undertaken to stabilize the patient and decrease mortality and morbidity before the cause of shock is recognized.
-
-Indeed, several guidelines focus on the management of the cause of shock. A summary of the existing guidelines for different types of circulatory shock and the recommendations of its initial management is shown in Table [1](https://link.springer.com/article/10.1186/s12245-024-00660-y#Tab1). Considering the identified potential gap in clinically-oriented guidelines for the initial management of undifferentiated shock, the expert panel thinks that more attention is required towards common major supportive steps. We think that the proposed first management steps should be implemented independently from the cause of shock and before diagnosis is made, in order to reduce the period of “under-perfusion” and organ damage. Notably, the expert panel also suggests a timeframe for the accomplishment of each phase.
-
-**Table 1 Guidelines for different types of circulatory shock and recommendations to be implemented within the first 30 min**
-
-## The rationale of prioritizing an intervention over other in the bundle
-
-The initial management of patients with undifferentiated shock needs a clear timeline with a pragmatic approach focusing on both the urgency of the interventions as well as the feasibility of such interventions within given time frames. For example, emergency physicians, intensivists, and anesthesiologists who care for patients
-
---- FUENTE WEB ---
-Título: Circulatory shock in adults in emergency... : Turkish Journal of Emergency Medicine
-URL: https://journals.lww.com/tjem/fulltext/2023/23030/circulatory_shock_in_adults_in_emergency.2.aspx
-Score: 0.6692490485736408
-
-Texto:
 ## Introduction
 
-Shock is a common life-threatening condition in emergency and critical care, resulting from many heterogeneous disease processes.\[,] Early management prevents the progression of reversible organ dysfunction to an irreversible state of multiorgan failure. Management of shock can broadly be summarized into four components – (1) prompt recognition of shock; (2) assessment of the type of shock; (3) resuscitation with ventilation, intravenous fluids, and pressor therapy; and (4) diagnosis and treatment of the underlying etiology.
+Acute ischemic stroke remains a time-sensitive emergency in which the outcome for affected tissue depends on the rapid restoration of blood flow ([1](#ref1), [2](#ref2)). For eligible patients within 4.5 h of last known well state, intravenous thrombolysis with alteplase or tenecteplase in appropriate settings remains a standard therapy and should not delay the preparations for endovascular treatment ([1](#ref1)). Over the past decade, endovascular thrombectomy (EVT) has become a standard treatment for anterior-circulation large-vessel occlusion, with evidence now extending to broader time windows, larger infarct cores, selected posterior-circulation occlusions, and more complex clinical scenarios ([1](#ref1), [2](#ref2)). However, EVT remains applicable to only a minority of patients with ischemic stroke, and access is still limited due to the concentration of thrombectomy-capable services in specialized centers ([3](#ref3), [4](#ref4)). Therefore, rapid triage, interhospital transfer, and the integration of intravenous thrombolysis with EVT pathways remain essential ([5](#ref5)).
 
-## Definition
+As the indications for EVT expand, the key question is no longer simply whether EVT works, but how to identify patients in whom reperfusion is likely to produce meaningful recovery. This mini-review focuses on three current issues: evolving patient selection, including late-window stroke, large-core infarction, posterior-circulation occlusion, minor stroke with large-vessel occlusion, and medium-vessel occlusion; procedural strategies aimed at improving first-pass and near-complete reperfusion; and adjunctive therapies, particularly intra-arterial thrombolysis after successful, incomplete, or unsuccessful reperfusion. We frame EVT not merely as arterial opening, but as a tissue- and outcome-oriented reperfusion strategy. A schematic overview of this contemporary EVT selection and tissue-oriented reperfusion pathway is provided in [Figure 1](#fig1).
 
-Shock is a clinical manifestation of circulatory failure causing tissue hypoperfusion and inadequate cellular oxygen supply. Tissue hypoperfusion is central to the definition of shock, which is clinically apparent through the three “windows” of the body – skin, kidney, and brain and biochemically with hyperlactatemia indicating impaired oxidative phosphorylation \[[Box 1](#T1)].\[] Hypotension is typically present with accompanying tachycardia. Systolic blood pressure (SBP) &lt;90 mmHg or the mean arterial pressure (MAP) &lt;70 mmHg usually defines hypotension, which, however, may not be applied to persons with long-standing hypertension, where the magnitude of reduction in the blood pressure is more important.\[,,]
+Figure 1
 
-[Open image in a new tab](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ftable1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/1200.webp)
+## Expanding patient selection: from time windows to tissue and clinical context
 
-![](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ftable1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/710.png)
+Patient selection is now central to contemporary thrombectomy. As EVT indications have expanded, decision-making has moved from rigid time- and score-based eligibility toward an integrated assessment of occlusion site, infarct burden, collateral status, clinical severity, prestroke function, and the likelihood that reperfusion will translate into meaningful recovery ([1](#ref1), [2](#ref2)). The goal is not merely to identify technically recanalizable arteries, but to distinguish between patients for whom reperfusion is likely to preserve functionality and those for whom it may be futile or even harmful.
 
-## Box 1
+For anterior-circulation large-vessel occlusion, including selected late-window and large-core presentations, EVT is firmly established, particularly for intracranial internal carotid artery or M1 occlusion ([1](#ref1), [2](#ref2)). Intravenous thrombolysis should be given when indicated, but EVT should not be delayed to observe the response to thrombolysis ([1](#ref1)). The strongest early evidence stems from pivotal trials and the HERMES individual-patient meta-analysis, which examined patients treated within 6 h ([6](#ref6)). DAWN, DEFUSE 3, and AURORA subsequently shifted late-window selection from a purely time-based paradigm toward tissue-based eligibility ([7–9](#ref7)).
 
-Open image in a new tab
-
-Parameters for prompt recognition of tissue hypoperfusion for shock
-
-## Pathophysiology and Classification of Shock
-
-The major determinants of tissue oxygen supply are cardiac output (CO), which is a product of stroke volume (SV) and heart rate (HR) (i.e., CO = SV x HR), and arterial oxygen content. The SV mainly depends on three parameters – (1) *C*ontractility of cardiac muscles; (2) *A*fterload, i.e., the force against which ventricles must contract (the systemic vascular resistance); and (3) *P*reload, i.e., length of the myocardial muscle at the onset of contraction (the ventricular end-diastolic volume) (can be remembered as an acronym SV-*CAP*). Thus, derangement of one or more of these parameters determining tissue oxygen supply can cause shock and also categorize shock into four major types \[[Figure 1](#F1)].\[,]
-
-[Open image in a new tab](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ffigure1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/1200.webp)
-
-![](https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Ftjem%252F04.03%252F01949575-202323030-00002%252Ffigure1%252Fv%252F2023-07-10T072827Z%252Fr%252Fimage-tiff/width/710.png)
-
-## Figure 1
-
-Open image in a new tab
-
-Etiopathogenesis of four major types of shock. CO: Cardiac output, GI: Gastrointestinal, SV: Stroke volume, SVR: Systemic vascular resistance
-
-## Resuscitation
-
-Early resuscitation aiming for adequate hemodynamic stabilization is essential to prevent the progression of tissue hypoperfusion and multiorgan failure. Resuscitation consists of three main components – *V*entilation, *I*ntravenous fluids (IVFs), and *P*ressor therapy, which can be easily remembered as “*VIP* resuscitation.”\[,,] Ventilation (mask, high-flow nasal cannula, or endotracheal intubation) provides adequate oxygen delivery to the organs, IVF therapy maintains adequate intravascular volume, and pressor support (vasopressors and/or inotropes) increases MAP to improve tissue perfusion.
-
-MAP is the primary driver of CO and remains the essential determinant of mean systemic filling pressure.\[,] Thus, an increase in MAP usually results in increased tissue perfusion. The measurement using a noninvasive cuff tends to be inaccurate and unreliable. Therefore, invasive arterial blood pressure monitoring with an intra-arterial catheter should be done unless the shock is rapidly reversed.\[,] The arterial catheter can also facilitate sampling for ABG or lactate. Serial lactate measurement may help in predicting the adequacy of resuscitation.\[,] A central venous catheter (CVC) is frequently required to administer large amounts of IVF, vasoactive drugs, and other medications (e.g., antimicrobial agents in septic shock). The CVC can also monitor central venous pressure (CVP) (to guide fluid therapy) and obtain central venous oxygen saturation (ScvO2). The ScvO2 is a surrogate of mixed venous oxygen saturation; thus, serial monitoring can provide adequacy of oxygen delivery.\[,] For example, targeting ScvO2 &gt;70% has improved survival in septic shock, but recent data question its compulsory use.\[]
-
-## Ventilation
-
-Because tissue oxygen supply depends on arterial oxygen content, oxygen supplementation is required in patients with hypoxemia to maintain an arterial saturation of 94-96%.\[,,,] Hypoxemia may be related to the cause of shock (e.g., pneumonia, heart failure, pulmonary embolism, or pneumothorax) or the effect of shock (e.g., development of acute respiratory distress syndrome in all types of shock). Endotracheal intubation with mechanical ventilation is required in patients with persistence or worsening of hypoxemia, dyspnea, or metabolic acidosis.\[,,] Additionally, invasive ventilation decreases tissue oxygen demand of respiratory muscles and decreases afterload by increasing intrathoracic pressure. The sedative and neuromuscular blocking agents in mechanically ventilated patients should be minimum and intermittent (rather than continuous) to avoid worsening of hypotension.\[,]
-
-## Intravenous Fluids
-
-All types of shock require IVF to restore blood flow in the microvascular bed and intravascular volume.\[,] Even cardiogenic shock should
+Large-core infarction has further changed the interpretation of infarct burden. Recent randomized trials and subsequent evidence syntheses indicate that patients with larger established infarcts can still benefit from EVT, although the absolute likelihood of functional independence is lower and many patients remain disabled despite treatment ([10](#ref10), [11](#ref11)). ASPECTS remains a pragmatic surrogate of infarct extent, particularly when advanced imaging is unavailable; however, it should be interpreted as one component of decision-making rather than as a rigid threshold ([12–14](#ref12)). At the lower end of the ASPECTS range, especially ASPECTS 0–2, evidence remains limited, and the risks of hemorrhagic transformation and futile reperfusion must be weighed carefully; nevert
 
 --- FUENTE WEB ---
-Título: Circulatory shock in adults in emergency department | 2023, Volume 23, Issue 3 | Turkish Journal of Emergency Medicine
-URL: https://turkjemergmed.com/full-text/842
-Score: 0.6224364890450111
+Título: Updated 2026 Stroke Guideline Expands Thrombolysis and Thrombectomy in Emergency Care
+URL: https://bioengineer.org/updated-2026-stroke-guideline-expands-thrombolysis-and-thrombectomy-in-emergency-care
+Score: 0.7709766293252357
 
 Texto:
-# Circulatory shock in adults in emergency department
+The 2026 American Heart Association and American Stroke Association acute ischemic stroke guideline, along with its published correction, introduces significant revisions to emergency department reperfusion eligibility, procedural boundaries, and supportive management. Acute ischemic stroke represents a critical physiological emergency, marked by the loss of more than 1.9 million neurons every minute during active cerebral infarction. Reflecting two decades of focused clinical investigation and increasingly frequent protocol revisions, the updated guidance alters bedside practice by reassessing which patients qualify for acute interventions and identifying post-procedure orders that may expose individuals to avoidable clinical harm.
 
-Ashok Kumar Pannu![](https://turkjemergmed.com/img/orcid_16x16.png)
+A principal revision establishes tenecteplase as a Class 1 recommended alternative to alteplase for eligible adult patients treated within 4.5 hours of symptom onset. The newly recommended tenecteplase regimen specifies a single intravenous bolus of 0.25 mg/kg, capped at a maximum dose of 25 mg, superseding the previously described 0.4 mg/kg dose which is no longer recommended. Alteplase remains an accepted clinical option administered at 0.9 mg/kg up to a 90 mg maximum. Tenecteplase has also secured United States regulatory approval for adult acute ischemic stroke, though its official prescribing label indicates administration within 3 hours, creating a regulatory distinction from the 4.5-hour window endorsed by the professional guideline. The single-bolus delivery model substantially streamlines time-sensitive transfer workflows between medical facilities.
 
-Department of Internal Medicine, Postgraduate Institute of Medical Education and Research, Chandigarh, India
+The updated guidance also expands the application of intravenous thrombolysis beyond conventional last-known-well time boundaries through imaging-selected pathways. Patients presenting with unknown onset times can receive intravenous thrombolysis within 4.5 hours of symptom recognition if magnetic resonance imaging demonstrates a mismatch between diffusion-weighted imaging and fluid-attenuated inversion recovery sequences. Additionally, the corrected guideline supports perfusion-selected intravenous thrombolysis at 4.5 to 9 hours from last known well, as well as for wake-up strokes within 9 hours of the midpoint of sleep, specifically among patients who are ineligible for endovascular thrombectomy. A weaker recommendation permits considering intravenous thrombolysis between 4.5 and 24 hours for selected large-vessel occlusions when endovascular thrombectomy cannot be accessed. Advanced imaging protocols, however, must not delay standard thrombolytic administration in eligible patients presenting within the established 4.5-hour window.
 
-**Keywords:** Adults, anaphylactic, cardiogenic, circulatory, management, point‑of‑care ultrasound, resuscitation, septic, shock, vasopressor
+## Endovascular thrombectomy
 
-## Abstract
+Endovascular thrombectomy indications have broadened considerably for anterior-circulation occlusions. In patients presenting within 6 hours with internal carotid artery or M1 middle cerebral artery occlusions, the Class 1 recommendation now encompasses baseline Alberta Stroke Program Early CT Scores, or ASPECTS, ranging from 3 to 10, provided the patient presents with a National Institutes of Health Stroke Scale score of at least 6 and a prestroke modified Rankin Scale score of 0 or 1. Between 6 and 24 hours, selected patients exhibiting extensive ischemic changes with an ASPECTS of 3 to 5 also qualify for mechanical intervention, subject to additional clinical prerequisites including age under 80 years and the absence of significant cerebral mass effect.
 
-Circulatory shock is a common condition that carries high morbidity and mortality. This review aims to update the critical steps in managing common types of shock in adult patients admitted to medical emergency and intensive care units. A literature review was performed by searching PubMed, EMBASE Ovid, and Cochrane Library, using the following search items: (“shock” OR “circulatory shock” OR “septic shock” OR “cardiogenic shock”) AND (“management” OR “treatment” OR “resuscitation”). The review emphasizes prompt shock identification with tissue hypoperfusion, knowledge of the underlying pathophysiological mechanism, initial fluid resuscitation with balanced crystalloids, norepinephrine as the preferred vasopressor in septic and profound cardiogenic shock, and tailored intervention addressing specific etiologies. Point of care ultrasound may help evaluate an undifferentiated shock and determine fluid responsiveness. The approach to septic shock is improving; however, confirmatory studies are required for many existing (e.g., amount of initial fluids and steroids) and emerging (e.g., angiotensin II) therapies. Knowledge gaps and wide variations persist in managing cardiogenic shock that needs urgent addressing to improve outcomes.
+Because emergency physicians may not routinely calculate formal ASPECTS metrics at the bedside, decisions involving extensive early ischemic changes typically require direct consultation with specialized stroke teams. Rather than triggering automatic procedural exclusion, the identification of a large predicted infarct core on neuroimaging should prompt immediate specialist evaluation. For posterior circulation events, the guideline assigns a Class 1 recommendation to endovascular thrombectomy within 24 hours for basilar artery occlusions in patients with a prestroke modified Rankin Scale score of 0 to 1, a stroke scale score of at least 10, and a posterior-circulation ASPECTS of 6 or higher. These criteria necessitate broader emergency vascular imaging and transfer arrangements for presentations historically considered to offer limited therapeutic yield.
 
-## Introduction
+The expanded footprint of interventional therapies is accompanied by explicit boundaries, as clinical trials evaluating endovascular thrombectomy for medium or distal intracranial occlusions failed to establish functional benefit. The guideline specifically advises against endovascular thrombectomy for nondominant or codominant proximal M2 segment occlusions and defined distal branch occlusions, while categorizing dominant proximal M2 occlusions under separate evaluation criteria. Similarly, the broader eligibility criteria for large-core infarctions do not indicate universal benefit across all presentations of extensive tissue injury. Emergency clinical protocols must preserve granular distinctions involving the specific vessel occlusion site, anatomical imaging characteristics, baseline functional status, and treatment time intervals rather than converting trial findings into nonselective intervention.
 
-Shock is a common life threatening condition in emergency and critical care, resulting from many heterogeneous disease processes.\[[1](#r1),[2](#r2)] Early management prevents the progression of reversible organ dysfunction to an irreversible state of multiorgan failure. Management of shock can broadly be summarized into four components – ([1](#r1)) prompt recognition of shock; ([2](#r2)) assessment of the type of shock; ([3](#r3)) resuscitation with ventilation, intravenous fluids, and pressor therapy; and ([4](#r4)) diagnosis and treatment of the underlying etiology.
-
-**Definition**
-
-Shock is a clinical manifestation of circulatory failure causing tissue hypoperfusion and inadequate cellular oxygen supply. Tissue hypoperfusion is central to the definition of shock, which is clinically apparent through the three “windows” of the body – skin, kidney, and brain and biochemically with hyperlactatemia indicating impaired oxidative phosphorylation \[Box 1].\[1 5] Hypotension is typically present with accompanying tachycardia. Systolic blood pressure (SBP) &lt;90 mmHg or the mean arterial pressure (MAP) &lt;70 mmHg usually defines hypotension, which, however, may not be applied to persons with long standing hypertension, where the magnitude of reduction in the blood pressure is more important.\[[1](#r1),[2](#r2),[5](#r5)]
-
-![](https://turkjemergmed.com/files/images/398/90b10b93c07f8f3ffeaf2685b7545064_small.png)
-
-**Pathophysiology and Classification of Shock**
-
-The major determinants of tissue oxygen supply are cardiac output (CO), which is a product of stroke volume (SV) and heart rate (HR) (i.e., CO = SV x HR), and arterial oxygen content. The SV mainly depends on three parameters – ([1](#r1)) Contractility of cardiac muscles; ([2](#r2)) Afterload, i.e., the force against which ventricles must contract (the systemic vascular resistance); and ([3](#r3)) Preload, i.e., length of the myocardial muscle at the onset of contraction (the ventricular end diastolic volume) (can be remembered as an acronym SV *CAP*). Thus, derangement of one or more of these parameters determining tissue oxygen supply can cause shock and also categorize shock into four major types \[Figure 1].\[[1](#r1),[2](#r2)]
-
-![](https://turkjemergmed.com/files/images/399/d732d3ffd466ea9246b18d217025cc45_small.png)
-
-**Resuscitation**
-
-Early resuscitation aiming for adequate hemodynamic stabilization is essential to prevent the progression of tissue hypoperfusion and multiorgan failure. Resuscitation consists of three main components – Ventilation, Intravenous fluids (IVFs), and Pressor therapy, which can be easily remembered as “*VIP* resuscitation.”\[[1](#r1),[2](#r2),[6](#r6)] Ventilation(mask, high flow nasal cannula, or endotracheal intubation) provides adequate oxygen delivery to the organs, IVF therapy maintains adequate intravascular volume, and pressor support (vasopressors and/or inotropes) increases MAP to improve tissue perfusion.
-
-MAP is the primary driver of CO and remains the essential determinant of mean systemic filling pressure.\[[2](#r2),[4](#r4)] Thus, an increase in MAP usually results in increased tissue perfusion. The measurement using a noninvasive cuff tends to be inaccurate and unreliable. Therefore, invasive arterial blood pressure monitoring with an intra arterial catheter should be done unless the shock is rapidly reversed.\[[1](#r1),[5](#r5)] The arterial catheter can also facilitate sampling for ABG or lactate. Serial lactate measurement may help in predicting the adequacy of resuscitation.\[4,7 9] A central venous catheter (CVC) is frequently required to administer large amounts of IVF, vasoactive drugs, and other medications (e.g., antimicrobial agents in septic shock). The CVC can also monitor central venous pressure (CVP) (to guide fluid therapy) and obtain central venous oxygen saturation (ScvO2). The ScvO2 is a surrogate of mixed venous oxygen saturation; thus, serial monitoring can provide adequacy of oxygen delivery.\[[2](#r2),[9](#r9)] For example, targeting ScvO2 &gt;70% has improved survival in septic shock, but recent data question its compulsory use.\[9 13]
-
-**Ventilation**
-
-Because tissue oxygen supply depends on arterial oxygen content, oxygen supplementation is required in patients with hypoxemia to maintain an arterial saturation of 94-96%.\[1,2,5,14 16] Hyp
+Checklists for thrombolytic eligibility have also undergone essential structural revisions. Historical protocols classified recent ischemic stroke, prior intracranial hemorrhage, and recent direct oral anticoagulant exposure as absolute contraindications to intravenous thrombolytic therapy. Under the 2026 update, these scenarios are repositioned as relative contraindications requiring individualized risk assessment. This shift is particularly impactful for patients with recent direct oral anticoagulant use, where overall safety remains uncertain. Clinicians must evaluate factors including the timing of the last ingested dose, renal clearance function, stroke severity, available drug-specific laboratory assays, and immediate accessibilit
 
 --- FUENTE WEB ---
-Título: Undifferentiated Shock – Diagnosis and Treatment : Emergency Care BC
-URL: https://emergencycarebc.ca/clinical_resource/clinical-summary/undifferentiated-shock-diagnosis-and-treatment
-Score: 0.6217417209541009
+Título: 🧠 2026 AHA/ASA Acute Ischemic Stroke Guidelines | Major Updates Explained #stroke #aha
+URL: https://www.youtube.com/watch?v=Rz7dk2XgsCA
+Score: 0.7684276893543656
 
 Texto:
-[![Logo](https://emergencycarebc.ca/wp-content/themes/emn/images/logo_ecbc.svg)](https://emergencycarebc.ca)
+# 🧠 2026 AHA/ASA Acute Ischemic Stroke Guidelines | Major Updates Explained #stroke #aha
 
-MenuBack
+The 2026 AHA/ASA Acute Ischemic Stroke Guidelines bring major changes to emergency stroke care. In this video, we break down the key updates in thrombolysis, tenecteplase vs alteplase, extended-window treatment, endovascular thrombectomy, large-core stroke, basilar artery occlusion, pediatric stroke, blood pressure management, glucose control, imaging, EMS routing, and early nursing care.
+The updated guideline recommends either tenecteplase 0.25 mg/kg, maximum 25 mg, or alteplase 0.9 mg/kg, maximum 90 mg for eligible adults receiving IV thrombolysis within 4.5 hours. It also supports imaging-selected extended-window thrombolysis in selected patients and expands thrombectomy eligibility for several patient groups previously considered ineligible.
+In this video, we'll explain:
+✅ Mobile Stroke Units and updated EMS routing
+ ✅ Stroke recognition and Last Known Well
+ ✅ FAST, BE-FAST and posterior circulation stroke
+ ✅ Noncontrast CT, CTA, CT perfusion and ASPECTS
+ ✅ Tenecteplase vs alteplase
+ ✅ Extended-window thrombolysis and wake-up stroke
+ ✅ Large-core thrombectomy
+ ✅ Basilar artery occlusion and posterior circulation EVT
+ ✅ New pediatric stroke recommendations
+ ✅ Blood pressure before and after reperfusion
+ ✅ Updated glucose targets
+ ✅ Dysphagia and bedside swallow screening
+ ✅ Key nursing priorities after acute ischemic stroke
 
-# POINT-OF-CARE EMERGENCY CLINICAL SUMMARY
+The 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke replaces the 2018 guideline and its 2019 update and covers care from prehospital evaluation through acute treatment and early in-hospital management.
+Who should watch?
 
-## Member Login
+ Nurses, paramedics, EMTs, emergency clinicians, ICU nurses, stroke-unit nurses, residents, medical students, nursing students, ACLS candidates, and other healthcare professionals involved in acute stroke care.
 
-![close-x-white](https://emergencycarebc.ca/wp-content/themes/emn/images/icons/icon-exit.svg)
+⚠️ Educational Disclaimer:
+ This video is for healthcare education and should not replace clinical judgment, institutional stroke protocols, medication policies, or the complete AHA/ASA guideline.
 
-You must be a logged in member to see the content you clicked on.
+Source:
+ 2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke.
 
-[![](https://emergencycarebc.ca/wp-content/themes/emn/images/global-symbols/reply-icon.svg)
+Subscribe to Nurseslab for more AHA guideline updates, ACLS education, emergency nursing, critical care, and clinical scenario videos.
 
-Go back](javascript:history.back();)
+00:00 2026 Stroke Guidelines Update
+01:20 What Changed in the New AHA/ASA Guideline?
+04:00 Time Is Brain
+07:30 Stroke Recognition: FAST vs BE-FAST
+09:00 Last Known Well Explained
+10:30 Mobile Stroke Units
+11:45 New EMS Stroke Routing
+13:30 Emergency Department Stroke Management
+16:00 Hypoglycemia: The Great Stroke Mimic
+18:30 Stroke Imaging: CT, CTA, CTP & ASPECTS
+23:00 Ischemic vs Hemorrhagic Stroke
+26:30 Tenecteplase vs Alteplase
+28:30 Tenecteplase Stroke Dose Safety Warning
+29:45 Extended-Window Thrombolysis
+31:00 Mild Non-Disabling Stroke & DAPT
+32:00 New Blood Pressure Recommendations
+33:30 Large-Core Thrombectomy
+34:30 Basilar Artery Occlusion
+35:45 Pediatric Stroke Guidelines
+37:00 Post-Stroke Nursing Care
+39:00 Key 2026 Stroke Updates Recap
 
-## INDEX
+#Stroke #AHA #StrokeGuidelines #AcuteIschemicStroke #Tenecteplase #thrombectomy  #StrokeNursing #acls  #emergencynursing  #Nurseslab
 
-[![Logo](https://emergencycarebc.ca/wp-content/themes/emn/images/logo.svg)](https://emergencycarebc.ca)
+⚠️ Educational Disclaimer:
+This content is intended for educational purposes only and should not be used as a substitute for clinical judgment, institutional protocols, specialist consultation, or individualized patient care.
 
-## Undifferentiated Shock – Diagnosis and Treatment
+- **Author:** Nurseslab
+- **Channel:** <https://www.youtube.com/@nurseslab>
+- **Published:** 2026-11-24
+- **View count:** 434 views
+- **Chapters:** 2026 Stroke Guidelines Update, What Changed in the New AHA/ASA Guideline?, Time Is Brain, Stroke Recognition: FAST vs BE-FAST, Last Known Well Explained, Mobile Stroke Units, New EMS Stroke Routing, Emergency Department Stroke Management, Hypoglycemia: The Great Stroke Mimic, Stroke Imaging: CT, CTA, CTP & ASPECTS, Ischemic vs Hemorrhagic Stroke, Tenecteplase vs Alteplase, Tenecteplase Stroke Dose Safety Warning
 
-Cardinal Presentations / Presenting Problems, Critical Care / Resuscitation
+## Transcript
 
-Last Reviewed on Feb 17, 2022
+Stroke care has entered a new era. For nearly a decade, clinicians relied on the 2018 stroke guideline and its 2019 update. Now, the American Heart Association and American Stroke Association have released the most comprehensive stroke guideline update in years, and the changes are significant. Tenecteplase is now fully endorsed alongside alteplase. Thrombectomy eligibility has expanded. Large core strokes are no longer automatic exclusions. Blood pressure targets have changed. Glucose targets have changed. EMS destination decisions have changed. And for the first time ever, pediatric acute ischemic stroke has its own dedicated recommendations. If you're involved in stroke care in any setting, this guideline changes your practice. Welcome to Nurses Lab. Welcome back. In this video, we're going to break down the 2026 acute ischemic stroke guideline from the American Heart Association and American Stroke Association. We'll focus on the updates that matter most to nurses, paramedics, emergency physicians, residents, neurologists, critical care clinicians, and stroke teams. By the end of this session, you'll understand what changed, why it changed, what evidence supports those changes, and most importantly, how to apply them in real patients. Let's begin. Before diving into the algorithm, let's look at the 10 highest impact updates. Update one, mobile stroke units receive stronger guideline support. Update two, EMS transport decisions are now more system dependent. Update three, tenecteplase or alteplase are both recommended within 4.5 hours. Update four, extended window thrombolysis have expanded. Update five, mild non-disabling stroke should generally receive dual antiplatelet therapy instead of thrombolysis. Update six, adjunctive antithrombotics with thrombolytics are not recommended. Update seven, aggressive blood pressure lowering is discouraged. Update eight, large core thrombectomy indications have expanded. Update nine, basi
 
-Read Disclaimer
+--- FUENTE WEB ---
+Título: What the 2026 AHA acute ischemic stroke guideline changes in emergency care | International Journal of Emergency Medicine | Springer Nature Link
+URL: https://link.springer.com/article/10.1186/s12245-026-01424-6
+Score: 0.765266440876327
 
-By  [Samantha Jang-Stewart](#),Kevin Choi
+Texto:
+We know that stroke is the ultimate medical emergency with over 1.9 million neurons lost every minute the brain is infracting \[[1](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR1)]. Thus time is brain, and fortunately acute ischemic stroke has received focused attention for targeted timely interventions over the last 2 decades. Guidelines are being revised with higher frequency than ever before. My previous review in this journal described a 12-step approach to acute ischemic stroke (AIS), emphasizing brain optimization for patients who do not receive reperfusion therapy \[[1](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR1)]. The 2026 American Heart Association/American Stroke Association guideline, read with its published correction, requires us to revisit who belongs in that group \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2), [3](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR3)]. Its most consequential changes concern treatment eligibility, the boundaries of intervention, and the systems that connect patients to treatment. For emergency physicians, implementation should begin by revising the decisions that exclude patients from reperfusion and the orders that may expose them to avoidable harm.
 
-## Context
+Tenecteplase is now a recommended alternative to alteplase for eligible adults within 4.5 h, with a Class 1 recommendation \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2)]. The recommended dose is 0.25 mg/kg, maximum 25 mg; the 0.4 mg/kg dose stated in the earlier review is no longer recommended. Alteplase remains an option at 0.9 mg/kg, maximum 90 mg \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2), [3](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR3)]. Tenecteplase also now has United States regulatory approval for adult AIS, although its prescribing information specifies initiation within 3 h, distinct from the guideline-supported 4.5-hour window \[[4](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR4)]. Its single-bolus administration simplifies a time-critical workflow, particularly during transfer.
 
-* Shock is a state of acute cardiocirculatory failure resulting in end-organ hypoxia and dysfunction.
-* Promptly recognizing and treating shock is important as it is associated with high mortality
-* Shock has many etiologies and is the final common pathway of death.
-* Approach to undifferentiated shock requires simultaneous resuscitation and investigation.
+The earlier review emphasized time last known well but did not describe imaging-selected thrombolysis beyond the conventional window \[[1](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR1)]. Selected patients with unknown onset can benefit from intravenous thrombolysis (IVT) within 4.5 h of symptom recognition when magnetic resonance imaging shows the specified diffusion-weighted imaging and fluid-attenuated inversion recovery mismatch. The corrected guideline also supports perfusion-selected IVT at 4.5–9 h from last known well, or for wake-up stroke within 9 h of the midpoint of sleep, specifically in patients ineligible for endovascular thrombectomy (EVT). A separate, weaker recommendation permits consideration of IVT for selected large-vessel occlusions at 4.5–24 h when EVT cannot be received \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2), [3](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR3)]. These are defined selection pathways, not a universal extension of the thrombolysis window. Advanced imaging should still not delay IVT in otherwise eligible patients within 4.5 h.
 
-![](https://www.bcemergencynetwork.ca/wp-content/uploads/2022/12/table-shock.jpg)
+Thrombectomy eligibility has expanded substantially. For anterior-circulation internal carotid or M1 occlusion within 6 h, the Class 1 recommendation now encompasses an Alberta Stroke Program Early CT Score (ASPECTS) of 3–10, with National Institutes of Health Stroke Scale (NIHSS) score ≥ 6 and prestroke modified Rankin Scale (mRS) score 0–1. Selected patients with ASPECTS 3–5 also qualify at 6–24 h, with additional criteria including age &lt; 80 years and absence of significant mass effect \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2)]. ASPECT scoring may not be readily accessible to emergency clinicians, so some of these decisions may occur in consultation with the stroke service. A large, predicted infarct core should therefore trigger specialist assessment rather than automatic exclusion. Basilar occlusion receives a Class 1 recommendation for EVT within 24 h when prestroke mRS is 0–1, NIHSS ≥ 10, and posterior-circulation ASPECTS ≥ 6 \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2)]. The practical consequence is broader vascular imaging and transfer consideration for patients previously regarded as having little to gain.
 
-Table 1 Categories of shock
+Expansion has limits. Trials of EVT for medium or distal occlusions did not establish functional benefit. The guideline recommends against EVT for nondominant or codominant proximal M2 and specified distal occlusions, while treating dominant proximal M2 occlusion separately \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2)]. Likewise, broader large-core eligibility does not mean that every patient with extensive injury will benefit. Emergency pathways should preserve the distinctions between occlusion site, imaging findings, baseline function, and treatment window instead of converting encouraging trial results into unrestricted intervention.
 
-## Diagnostic Process
+Thrombolysis exclusion checklists also require revision. The earlier review grouped recent ischemic stroke, prior intracranial hemorrhage, and recent direct oral anticoagulant (DOAC) exposure among contraindications \[[1](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR1)]. The new guideline places these situations within an individualized assessment of relative contraindications \[[2](https://link.springer.com/article/10.1186/s12245-026-01424-6#ref-CR2)]. This is particularly consequential for recent DOAC exposure: safety remains uncertain, and assessment must consider last dose, renal function, stroke severity, available drug-specific assays, and EVT access. The change supports expert consultation and do
 
-Approach to undifferentiated shock
+--- FUENTE WEB ---
+Título: Ischemic Stroke Guidelines: Guidelines Summary
+URL: https://emedicine.medscape.com/article/1916852-guidelines
+Score: 0.764978219487225
 
-1. Recognize shock.
+Texto:
+## Latest Medscape Guidelines
 
-* No single clinical finding or investigation can rule in or rule out shock. Diagnosis is based on a combination of clinical findings.
-* Shock is commonly associated with hypotension, but it can also occur with normal blood pressure.
-* Shock red flags
-  + Ill appearance.
-  + Altered mental status.
-  + HR > 100, MAP < 65, SBP < 90, shock index (SI) > 0.8.
-  + RR > 20.
-  + Urine output < 0.5 ml/kg/h.
-  + Skin – cool peripheries, mottling, urticaria.
-  + Lactate > 4 mM/L or arterial base deficit < -4mEq/L.
+- ### Acute Ischemic Stroke Early Management: 2026 AHA/ASA Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/acute-ischemic-stroke-aha-asa-guideline-2026a1000tea)
+- ### Stroke Rehabilitation, Adults: VA/DoD 2024 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/stroke-rehabilitation-adults-va-dod-guideline-2026a1000ycy)
+- ### Visual Impairment After Stroke: ESO 2025 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/visual-impairment-after-stroke-guideline-2026a1000c5a)
+- ### Stroke: ISWP/SIGN 2023 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/national-clinical-guideline-stroke-2023a10008ip)
+- ### Stroke and Transient Ischaemic Attack, Over 16s: NICE 2022 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/stroke-and-transient-ischaemic-attack-over-16s-diagnosis-and-2022a100123e)
 
-1. Primary survey (ABCDE)
+## Guidelines Summary
 
-* **Airway**: assess airway patency.
-* **Breathing**: assess oxygenation and ventilation.
-  + Consider the need for intubation and mechanical ventilation. Minimize induction agents to avoid hemodynamic collapse.
-* **Circulation**: assess pulse, BP, telemetry, signs of obvious bleeding.
-  + Obtain large bore peripheral IV access. Obtain intraosseous access if peripheral IV access is difficult. Do not delay resuscitation for central line access.
-* **Disability**: assess for level of consciousness and signs of spinal cord injury.
-* **Exposure:** assess skin for urticaria, angioedema (signs of anaphylaxis).
-* **Rule out conditions requiring immediate intervention**: tension pneumothorax, massive hemothorax, cardiac tamponade, MI, significant arrhythmias, massive PE, anaphylaxis, hypovolemia.
+### American Heart Association/American Stroke Association
 
-1. Initiate empiric resuscitation unless the cause of shock is clear and is rapidly reversed.
+Updated guidelines from the American Heart Association (AHA) and the American Stroke Association (ASA) extend the time limit on mechanical clot removal from 6 hours to up to 24 hours in select patients. \[[108](javascript:void%280%29;)] The new guidelines recommend thrombectomy in eligible patients 6 to 16 hours after a stroke. \[[145](javascript:void%280%29;), [146](javascript:void%280%29;)] They also broaden the eligibility criteria by allowing patients who are ineligible for IV tPA to undergo mechanical thrombectomy within 6 hours.
 
-* Fluid resuscitation.
-  + Fluid challenge with 300-500 ml of a crystalloid solution over 20-30 min. Repeat according to fluid responsiveness based on changes in BP, HR, urine output.
-  + Be cautious with excessive fluid administration, especially if suspecting cardiogenic shock or massive PE.
-  + Colloids like albumin are theoretically better intravascular volume expanders but there is no evidence of mortality benefit over crystalloids.
+Patients should be considered for thrombectomy in under 6 hours after stroke onset if they have a large clot in one of the large vessels at the base of the brain and meet the following criteria:
 
-* Consider vasoactive agents if hypotension persists (MAP <65) despite fluid resuscitation.
-  + Typical first line agent is norepinephrine with initial dose of 0.2 mcg/kg/min. Norepinephrine can initially be given through peripheral IV until central line access is available.
-  + Vasopressin and epinephrine infusions can be used as second-line agents for severe cases of shock.
-* Consider the use of inotropes if suspecting cardiogenic shock. Dobutamine is commonly used as a first line agent.
-* Start broad-spectrum antibiotics if suspecting sepsis. Early antibiotic therapy improves outcomes in sepsis.
-* Consider empiric corticosteroids for chronic steroid users or shock refractory to vasopressors and fluid resuscitation. Options include dexamethasone 6 mg IV or hydrocortisone 100 mg IV.
-* Sodium bicarbonate therapy for severe metabolic acidosis is commonly used but there is no evidence of mortality benefit.
+- Prestroke modified Rankin Scale (mRS) score of 0 to 1;
+- Causative occlusion of the internal carotid artery or middle cerebral artery segment 1 (M1);
+- Age over 18 years;
+- National Institutes of Health Stroke Scale score of 6 or greater; and
+- Alberta Stroke Program Early CT Score of 6 or greater.
 
-1. Secondary survey focused on determining the cause of shock.
+The AHA and ASA also issued guidelines for the reduction of stroke risk specifically in women. These gender-specific recommendations include the following: \[[24](javascript:void%280%29;), [25](javascript:void%280%29;)]
 
-* History: trauma, infection, immunosuppression, corticosteroid use, exposure to allergen, chest pain, toxic ingestions.
-* Head to toe examination.
-* Point of care ultrasound (FAST, RUSH).
-  + Recent systematic review suggests ultrasound measurement of IVC is not a reliable indicator of volume status.
-* Suggested initial investigations.
-  + Blood tests: ABG, lactate, CBC, serum chemistry, LFT, troponin, BNP, coagulation studies.
-  + ECG – ACS.
-  + CXR – heart failure or pneumonia.
-  + CT scan depending on working differential.
-* Consider placing arterial line and/or central line.
+- A stroke risk score should be developed specifically for women
+- Women with a history of high blood pressure before pregnancy should be considered for low-dose aspirin and/or calcium supplement treatment to reduce the risk of preeclampsia
+- Blood pressure medication may be considered for pregnant women with moderately high blood pressure (150-159 mmHg/100-109 mmHg), and pregnant women with severe high blood pressure (160/110 mmHg or above) should be treated
+- Women should be screened for high blood pressure before they start using birth control pills because of an increased risk of stroke
+- Women with migraine headaches with aura should be encouraged to quit smoking to reduce the risk of stroke
+- Women over age 75 should be screened for atrial fibrillation
 
-1. Reassess indicators of adequate hemodynamic support.
+### European Stroke Organisation
 
-* MAP > 65 with clinical signs of adequate tissue perfusion (mental status, skin appearance, urine output).
-* Decreasing serial lactate measurements.
+The European Stroke Organisation published guidelines on mechanical thrombectomy (MT) in acute ischemic stroke. \[[147](javascript:void%280%29;)] Recommendations include the following:
 
-6. Transition to ICU.
+- MT plus best medical management (BMM) is recommended for adults with anterior circulation large vessel occlusion-related acute ischemic stroke presenting within 6 hours after symptom onset.
+- MT plus BMM is recommended for adults with anterior circulation large vessel occlusion-related acute ischemic stroke presenting between 6 and 24 hours from time last known well and fulfilling the inclusion criteria for the DEFUSE-3 and DAWN clinical trials.
+- Intravenous (IV) thrombolysis plus MT is recommended for patients with large vessel occlusion-related ischemic stroke. Both treatments should be performed as soon as possible after the patient arrives to the hospital.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended for patients ≥ 80 years with large vessel occlusion-related acute ischemic stroke presenting within 6 hours of symptom onset.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended in the 0–6-hour time window for patients with large vessel occlusion-related anterior circulation stroke without evidence of extensive infarct core.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended in the 6–24-hour time window for patients with large vessel occlusion-related anterior circulation stroke who fulfill the inclusion criteria for the DEFUSE-3 and DAWN clinical trials.
+- Advanced imaging is not necessary for patient selection in adult patients with anterior circulation large vessel occlusion-related acute ischemic stroke presenting from 0–6 hours from time last known well. Advanced imaging is necessary in this group, however, if patients present beyond 6 hours from time last known well.
 
-## Quality Of Evidence*?*
+### Evaluating and managing stroke in patients with COVID-19
 
-![](https://emergencycarebc.ca/wp-content/themes/emn/images/global-symbols/close-x-white.svg)
+Because patients with COVID-19 infection have high risk of developing acute stroke, an international panel of stroke experts from 18 countries issued a set of recommendations for managing acute ischemic stroke patients with either suspected or confirmed infection with the virus. \[[148](javascript:void%280%29;), [149](javascript:void%280%29;)] Their recommendations include the following:
 
-### High
+- Due to the high rate of mortality in COVID-19 patients who have multiple organ dysfunctions/failure, a Sequential Organ Failure Assessment (SOFA) score may be helpful in devising a treatment plan.
+- It is reasonable to perform chest CT and/or radiography to identify radiologic abnormalities suggestive of COVID-19 infection.
+- It is important to take into account risk factors for contrast-induced nephropathy due to the high rate of renal insufficiency in patients with COVID-19.
+- Tests for assessing coagulation profile such as thromboelastography a
 
-We are highly confident that the true effect lies close to that of the estimate of the effect. There is a wide range of studies included in the analyses with no major limitations, there is little variation between studies, and the summary estimate has a narrow confidence interval.
+--- FUENTE WEB ---
+Título: Key Takeaways from the 2018 AHA/ASA Acute Ischemic Stroke Guidelines - Mass General Advances in Motion
+URL: https://advances.massgeneral.org/cardiovascular/journal.aspx?id=1038
+Score: 0.7582747252694098
 
-### Moderate
+Texto:
+# Key Takeaways from the 2018 AHA/ASA Acute Ischemic Stroke Guidelines
 
-We consider that the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is substantially different. There are only a few studies and some have limitations but not major flaws, there are some variations between studies, or the confidence interval of the summary estimate is wide.
+### Key findings
 
-### Low
+- The 2018 AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke (AIS) feature protocols of stroke care in pre- and in-hospital settings
+- Mass General's Thabele Leslie-Mazwi, MD, was one of the authors of the new guidelines
+- This article summarizes several of the key takeaways from these new guidelines
 
-When the true effect may be substantially different from the estimate of the effect. The studies have major flaws, there is important variations between studies, of the confidence in
+The [2018 AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke](http://stroke.ahajournals.org/content/early/2018/01/23/STR.0000000000000158) (AIS) feature protocols of stroke care, including intravenous and intra-arterial therapies, in pre- and in-hospital settings. Thabele Leslie-Mazwi, MD, specialist in [Neuroendovascular](https://www.massgeneral.org/neurosurgery/treatments-and-services/cerebrovascular-program) and Neurocritical Care at Mass General, was one of the authors of the new guidelines. last updated in 2013, which notably expand the window on when thrombectomies can be performed.
+
+### Subscribe to the latest updates from Cardiovascular Advances in Motion
+
+The following are several of the key takeaways for what constitute new recommendations around treatment and overall management of patients presenting with AIS.
+
+01. The primary and secondary goals of patient care are to achieve door-to-needle (DTN) times within 60 and 45 minutes in ≥50% of patients with AIS who are treated with IV alteplase. Neither multimodal CT and MRI (including perfusion imaging) or consideration of endovascular treatment should delay IV alteplase administration.
+02. Telestroke/teleradiology evaluations of AIS patients can be as effective for IV alteplase (or acute mechanical thrombectomy transfer) eligibility decision-making as those at stroke centers. Administration of IV alteplase guided by telestroke consultation for patients with AIS can also be as safe. Such decisions should be guided by FDA information on teleradiology systems that support rapid imaging interpretation in time for IV alteplase administration decision-making.
+03. Stroke care facilities should ensure brain-imaging studies can be performed within 20 minutes of arrival in the ED in at least 50% of patients who may be candidates for IV alteplase and/or mechanical thrombectomy.
+04. Mechanical thrombectomy should be offered to all eligible patients within 6-24 hours of last known normal. Within 6 to 16 hours of last known normal, mechanical thrombectomy is recommended for AIS patients who have large vessel occlusion in the anterior circulation and meet other DAWN or DEFUSE 3 eligibility criteria. Within 16 to 24 hours, mechanical thrombectomy is encouraged should AIS patients meet DAWN eligibility criteria. As part of adherence to either DAWN or DEFUSE 3 criteria or clinical trial protocols, computed tomographic perfusion, DW-MRI, or MRI perfusion can aid in patient selection for mechanical thrombectomy.
+05. For patients who otherwise meet criteria for endovascular therapy, a non-invasive intracranial vascular study is recommended during the initial imaging evaluation of the acute stroke patient, although it should not delay IV alteplase. All patients eligible for IV alteplase should receive it.
+06. For IV alteplase eligible-patients with mild stroke or those who have previously demonstrated a small number (1–10) of cerebral microbleeds on MRI who are presenting in the 3- to 4.5-hour window, administration of IV alteplase may be reasonable, although treatment risks should be weighed against possible benefits.
+07. For patients with minor neurological impairment and no major intracranial occlusion, alternative treatments to alteplase could include tenecteplase administered as a 0.4-mg/kg single IV bolus, which is equivalent but not superior to alteplase.
+08. For patients with non-disabling (Modified Rankin (mRS) score 0–2) AIS in the carotid territory who are candidates for carotid endarterectomy or stenting, non-invasive imaging of the cervical vessels should be performed within 24 hours of admission.
+09. For patients with minor, non-disabling stroke (mRS score 0–2), between two and seven days of an index event, rather than delay treatment, it is reasonable to perform carotid revascularization for secondary prevention assuming there are no contraindications for this action.
+10. In patients presenting with minor stroke, treatment for 21 days with dual antiplatelet therapy (aspirin and clopidogrel), if started within 24 hours, can be beneficial for early secondary stroke prevention for a period of up to 90 days from symptom onset.
+11. Ticagrelor is not recommended over aspirin in the acute treatment of patients with minor stroke.
+12. Patients with large territorial supratentorial infarctions are at high-risk for complicating brain edema and increased intracranial pressure and, as such, discussion of care options and possible outcomes should take place quickly with patients and caregivers.
+
+[view original journal article *Subscription may be required*](http://stroke.ahajournals.org/content/early/2018/01/23/STR.0000000000000158)
+
+[Stroke](http://stroke.ahajournals.org/content/early/2018/01/23/STR.0000000000000158) ![](https://advances.massgeneral.org/cardiovascular/assets/Stroke-logo.png)
 
 INSTRUCCIONES IMPORTANTES:
 - PubMed es el eje principal.
