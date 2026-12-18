@@ -1,0 +1,578 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: COPD exacerbation emergency department management
+
+PAPERS RECUPERADOS DE PUBMED:
+--- PAPER PUBMED ---
+Título: Clinical Outcomes of Telerehabilitation for Chronic Obstructive Pulmonary Disease Across Different Intervention Durations: A Systematic Review.
+Revista: Journal of the American Medical Directors Association
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43179716
+DOI: 10.1016/j.jamda.2026.106608
+URL: https://pubmed.ncbi.nlm.nih.gov/43179716/
+
+Abstract:
+Telerehabilitation (TR) may represent a key nonpharmacologic intervention for home-based management of patients with chronic obstructive pulmonary disease, but the persistence of its benefits after the intervention ends remains uncertain. Randomized controlled trials were systematically searched in PubMed, Embase, Web of Science, the Cochrane Library, and CINAHL; the search was updated on July 10, 2026. The risk of bias of the included studies was assessed using the Cochrane Risk of Bias 2.0 tool. The main findings indicated that the included studies reported improvements of varying magnitudes in functional capacity, health status and symptoms, and clinical outcomes. Among these, 6 studies reported significant improvements in the 6-minute walk distance/test; 3 reported significant improvements in health-related quality of life; 7 demonstrated significant reductions in dyspnea; 1 reported significant improvements in Chronic Respiratory Questionnaire scores; 7 reported significant improvements in modified Medical Research Council dyspnea scores; 1 study each reported a significant downward trend in the incidence of acute exacerbations of chronic obstructive pulmonary disease, hospital readmission rates, and emergency department visits; and 3 studies demonstrated significant improvements in daily physical activity. Most improvements observed at the end of the intervention were maintained at the end of follow-up. This systematic review suggests that TR may improve certain clinical outcomes, although evidence regarding the maintenance of these benefits after the intervention ends remains limited. TR may serve as an effective alternative to conventional pulmonary rehabilitation. Owing to the limited number of studies, the available evidence was insufficient to determine the optimal intervention duration, and all findings should be interpreted with caution.
+
+--- PAPER PUBMED ---
+Título: Applications of intravenous magnesium sulfate in the emergency department: A narrative review.
+Revista: The American journal of emergency medicine
+Fecha: 2027
+Tipo: Journal Article, Review
+PMID: 43014134
+DOI: 10.1016/j.ajem.2026.11.004
+URL: https://pubmed.ncbi.nlm.nih.gov/43014134/
+
+Abstract:
+Intravenous (IV) magnesium sulfate (MgSO4) has a variety of indications within the emergency department (ED) with evidence for its use continuing to evolve. It is used for common presentations such as headache/migraine, arrhythmias, severe respiratory exacerbations, and refractory hypokalemia while remaining the mainstay of treatment for preeclampsia/eclampsia. Evidence also supports its use for the management of shivering during targeted temperature management and a potential role for analgesia. The focus of this review is to provide an update on the literature regarding the use of IV MgSO4 for common presentations in the ED for adults and provide an evidence-based approach to its utilization. The most robust trials suggest that IV MgSO4 serves a supporting role in the management of headache/migraine and may be used as an adjunct for rate control in patients with atrial fibrillation with rapid ventricular rate. Magnesium sulfate should be reserved for patients experiencing severe respiratory exacerbations who fail to respond to initial therapy and may have a role in patients experiencing shivering during targeted temperature management. Routine empiric use in the management of hypokalemia is not suggested and evidence supporting its use for analgesia is limited. Intravenous MgSO4 remains first-line for preeclampsia/eclampsia and is the drug of choice in Torsades de Pointes. There was a low risk of adverse events across all studies evaluated with no serious events reported. Intravenous MgSO4 is an adjunct for a myriad of indications in the ED. Additional high-quality research is needed to identify patients who benefit most from IV MgSO4.
+
+--- PAPER PUBMED ---
+Título: Factors Examined in Relation to Fatigue Among People with COPD: A Two-Layer Descriptive Evidence-Mapping Scoping Review.
+Revista: International journal of chronic obstructive pulmonary disease
+Fecha: 2026
+Tipo: Journal Article, Scoping Review
+PMID: 43005559
+DOI: 10.1183/16000617.0008-2025
+URL: https://pubmed.ncbi.nlm.nih.gov/43005559/
+
+Abstract:
+Fatigue is prevalent and disabling in chronic obstructive pulmonary disease (COPD), but the factors examined and their reported associations vary across studies. To map factors examined in relation to fatigue in COPD, characterize their reported association patterns, and descriptively group factors with verifiable direct associations according to potential amenability to change or potential relevance to clinical management. This PRISMA-ScR-guided review searched Embase, Scopus, and MEDLINE from inception to 30 April 2026. Eligible primary quantitative studies involved adults with COPD and examined at least one distinct factor in relation to a fatigue outcome or explicit fatigue-specific domain. Layer 1 mapped factor-specific fatigue analyses and classified reported findings as significant, non-significant, mixed/attenuated, or not ascertainable. Layer 2 descriptively organized factors with at least one verifiable statistically significant direct association into author-defined categories of potential amenability to change or potential relevance to clinical management. Frequencies were calculated at the publication level. Thirty-eight publications were included; evidence was predominantly observational and cross-sectional. In Layer 1, dyspnea (24 publications), lung function impairment (17), depressive symptoms (15), and anxiety symptoms (10) were frequently mapped. Factors grouped by potential amenability to change included depressive symptoms (11 publications), anxiety symptoms (6), sleep disturbance (6), smoking status (4), exercise capacity (4), and BMI/body composition (2). Factors grouped by potential relevance to clinical management included dyspnea (20), pain (4), comorbidity status/burden (2), current exacerbation (2), and cough (2). Fatigue-related factors in COPD span multiple domains. Dyspnea was prominent among factors potentially relevant to clinical management, whereas depressive and anxiety symptoms, sleep disturbance, smoking status, and exercise capacity were prominent among potentially change-oriented factors. These descriptive findings inform future research but do not establish causality or clinical priority.
+
+--- PAPER PUBMED ---
+Título: Smoking cessation in emergency departments: a reality check.
+Revista: Internal and emergency medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42782493
+DOI: 10.5888/pcd14.160434
+URL: https://pubmed.ncbi.nlm.nih.gov/42782493/
+
+Abstract:
+Emergency Departments (EDs) see a high prevalence of people who smoke, many of whom present with acute smoking-related conditions (e.g., myocardial infarction, stroke, pneumonia, and asthma/COPD exacerbations). The immediacy of illness creates a strong "teachable moment," increasing receptiveness to risk communication and behavior change. Evidence indicates that pairing brief counseling with point-of-care therapeutic support and structured follow-up improves abstinence, although effects vary with local infrastructure, product availability, and staffing models. Despite this promise, scale-up is often constrained by economic barriers, limited staffing and training, and weak integration of cessation workflows into routine ED practice. The aim of this article is to provide a reality check on ED-based smoking cessation by synthesizing evidence on effectiveness, feasibility, cost-effectiveness, and safety across health-system contexts, and by outlining pragmatic delivery models and research priorities. Embedding low-friction, clinically governed cessation bundles within EDs has the potential to convert acute presentations into durable quit attempts and reduce smoking-related harm at scale, though this population-level impact remains a hypothesis to be tested. Future work should prioritize pragmatic and implementation trials with biochemically verified outcomes, integration metrics, equity impacts, and cost-utility analyses to guide sustainable adoption across diverse settings.
+
+--- PAPER PUBMED ---
+Título: High-Flow Nasal Oxygen Versus Conventional Oxygen Therapy and Non-Invasive Ventilation for Acute Respiratory Failure in the Emergency Department: A Systematic Review and Meta-Analysis.
+Revista: Emergency medicine Australasia : EMA
+Fecha: 2026
+Tipo: Journal Article, Meta-Analysis, Systematic Review
+PMID: 42728228
+DOI: 10.1056/nejmoa1503326
+URL: https://pubmed.ncbi.nlm.nih.gov/42728228/
+
+Abstract:
+This systematic review and meta-analysis compares the use of high-flow nasal oxygen (HFNO) with conventional oxygen therapy (COT) and non-invasive ventilation (NIV) in the management of acute respiratory failure (ARF) in the emergency department (ED). A comprehensive search of relevant sources was undertaken. Randomised controlled trials (RCTs) assessing adult patients (≥ 18 years) treated in the ED for ARF and comparing HFNO to COT/NIV were included. The primary outcome was the need for endotracheal intubation and mechanical ventilation (IMV). Secondary outcomes included physiological and biochemical parameters, ICU admission, hospital length of stay, dyspnoea scores and mortality. A total of 17 RCTs (1955 patients) were included. There was a significant reduction in IMV favouring the HFNO group compared to COT and NIV (RR 0.64, 95% CI 0.47-0.88). HFNO showed significant improvements in RR, SpO2, PaO2 and Modified Borg Dyspnoea Scale. Subgroup analysis showed reduced rates of IMV with HFNO compared to COT (RR 0.61, 95% CI 0.41-0.91), but not compared to NIV (RR 0.69, 95% CI 0.42-1.14). HFNO additionally showed a reduction of IMV compared to NIV and COT in undifferentiated patients (RR 0.61, 95% CI 0.41-0.93), but not in exacerbations of COPD or acute heart failure. Ten of the 17 studies had at least some concern for risk of bias, with several analyses having notable heterogeneity. HFNO showed a significant reduction in rates of IMV, improvement in peripheral oxygen saturations, PaO2, respiratory rate and patient dyspnoea scores compared to COT and NIV.
+
+--- PAPER PUBMED ---
+Título: The effect of flooding on respiratory health in children and adults.
+Revista: Expert review of respiratory medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42670655
+DOI: 10.1080/17476348.2026.2726581
+URL: https://pubmed.ncbi.nlm.nih.gov/42670655/
+
+Abstract:
+The occurrence of severe storms and floods has steadily increased over the last decades world-wide because of climate change and global warming. Flooding events have important effects on respiratory health especially in vulnerable populations. Some health effects are immediate, such as respiratory infections, asthma attacks and chronic obstructive pulmonary disease exacerbations. An important immediate risk arises for patients with technology dependent respiratory conditions if power supplies fail. Post-flood, indoor damp and mold develop in flooded homes creating a high risk of developing chronic respiratory disease in residents. This review summarizes what is known about the immediate and the medium- to long-term effects of flooding on respiratory health. The negative health effects of prolonged living in a damp and moldy home are discussed. Climate change and global warming appear to be progressing at a more rapid pace than previously predicted and this will increase the number and the severity of global storm and flood events. Floods pose a substantial risk to patients with chronic respiratory disease and health systems world-wide need to be more aware and prepare to manage the immediate and the long-term needs of increasing numbers of patients affected by natural disasters. Floods affect breathing and how to stay safe: Due to climate change, the Earth is getting warmer, causing heavier rain, rising seas, and more frequent and more powerful storms. Today, one in five people around the world is at risk of severe flooding. Floods create serious health dangers for the lungs and breathing. Floodwater carries harmful germs. Inhaling this water can cause lung infections.Sometimes it is necessary for people to stay in crowded emergency shelters. There it is easy for bugs to spread and for children and elderly people to catch lung infections. This can lead to asthma attacks or severe lung infections in people who already have poor lungs due to chronic illness such as asthma or chronic obstructive pulmonary disease (COPD).People with severe lung diseases sometimes need powered medical machines. Floods can cut off electricity and block roads, stopping people from getting help. It is therefore important to plan ahead and have emergency back-up and supplies.An important additional problem after flooding is that the house or flat remains damp and the walls grow mold. This mold can also cause healthy people to develop new lung problems like asthma, especially in children.How to prepare and stay safe: People living in regions where there is a high flood risk should watch the local weather reports and listen to the news. They should be aware of the danger and plan enough time to move to a dry, safe place before water reaches their home. People with chronic respiratory disease should pack extra medicine in waterproof bags. People who use electric health machines should have backup batteries ready in case the power goes out.Local healthcare workers need to be aware of lung infections spreading in crowded emergency shelters. They should also prepare for spikes in sick people coming to hospital and needing hospital admission for breathing problems.Local authorities should ensure workers wear protective equipment and face masks when cleaning up after flooding. A well-fitted mask or respirator when cleaning up after a flood protects workers from developing breathing problems. Finally, there needs to be good international joint working to build effective flood barriers to prevent flooding of homes in the first place.
+
+--- PAPER PUBMED ---
+Título: Prehospital airway and ventilatory management: a collaborative and narrative review.
+Revista: Intensive care medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42390593
+DOI: 10.1007/s00134-026-08532-0
+URL: https://pubmed.ncbi.nlm.nih.gov/42390593/
+
+Abstract:
+Prehospital airway and ventilatory management is a frequent, high-stakes and technically demanding component of emergency care. Environmental constraints, limited resources, and variable provider experience make it particularly challenging, and prehospital care systems differ substantially across countries, from paramedic-based to physician-led models, contributing to heterogeneity in clinical practices and patient outcomes. In this narrative review, we discuss evidence-based best practice, including indications, timing, physiological optimization, procedural conduct, and post-intubation management of prehospital tracheal intubation or non-invasive ventilation and high-flow nasal oxygen. Tracheal intubation remains the definitive airway management strategy when performed for appropriate indications by adequately trained providers. Indications span major trauma, traumatic brain injury, out-of-hospital cardiac arrest, and comatose patients, though its role in comatose poisoned patients is increasingly questioned. Physiology optimization before intubation is a critical and frequently underappreciated determinant of outcome, encompassing preoxygenation with non-invasive positive pressure ventilation, bag-valve-mask ventilation between induction and laryngoscopy, and careful sedative selection to limit peri-intubation hemodynamic compromise. When intubation fails, a structured escalation strategy including videolaryngoscopy, supraglottic airway devices, and emergency front-of-neck access must be rehearsed and immediately available. In out-of-hospital cardiac arrest, supraglottic airways represent a valid primary alternative with equivalent neurological survival and faster placement. Non-invasive ventilation (primarily CPAP and BiPAP) has a well-established role in acute cardiogenic pulmonary edema and COPD exacerbations, reducing intubation rates and mortality. High-flow nasal oxygen is an emerging modality with strong in-hospital evidence, but prehospital data remain extremely limited and logistical constraints restrict its routine use. Non-invasive support must never delay intubation when clinical deterioration demands it. Specific contexts require tailored adaptations: altitude physiology in helicopter transport, obesity-specific positioning, cervical spine precautions in neurological injury, comfort-focused strategies in palliative patients, and proactive stabilization before prolonged transport. Evidence gaps remain, particularly regarding prehospital high-flow nasal oxygen.
+
+--- PAPER PUBMED ---
+Título: The importance of symptoms in bronchiectasis.
+Revista: European respiratory review : an official journal of the European Respiratory Society
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42342265
+DOI: 10.1183/23120541.01087-2024
+URL: https://pubmed.ncbi.nlm.nih.gov/42342265/
+
+Abstract:
+Bronchiectasis is a chronic respiratory disease characterised by irreversible bronchial dilatation, persistent airway inflammation and recurrent infections. Symptoms, particularly cough, sputum production and dyspnoea, are the most immediate and patient-relevant expression of the disease, linking clinical presentation, airway biology and outcomes. While asthma and COPD management algorithms already integrate symptom burden into therapeutic decision-making, bronchiectasis care has historically relied on exacerbation history to guide preventive interventions. Over the past decade, an expanding body of evidence has demonstrated that daily symptoms mirror current infection and inflammation, profoundly impact quality of life, and predict future exacerbations. Comparative analyses across chronic lung diseases further highlight the central role of symptom monitoring in defining disease activity and risk. The updated European Respiratory Society guidelines translate this evidence into clinical practice, marking a paradigm shift from an exacerbation-driven to a symptom-centred and treatable-traits model. This review synthesises clinical, biological and therapeutic insights linking symptoms to bronchiectasis pathophysiology, disease activity and treatment response. We discuss how airway clearance, mucoactive therapy, antibiotics, pulmonary rehabilitation and targeted anti-inflammatory strategies, including dipeptidyl peptidase-1 inhibition, can address specific symptom profiles. We also mention the role of comorbidities and psychosocial management, establishing symptoms as the cornerstone of a holistic, multidimensional care approach. Recognising symptoms as both biomarkers of activity and therapeutic targets represents a major step toward precision medicine in bronchiectasis, aligning clinical management with patient experience and the biological drivers of disease.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: An Evidence-Informed Clinical Pathway for COPD Exacerbations in Emergency Departments: Diagnostic Assessment, Severity Stratification, and Individualized Management
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13466764
+Score: 0.77149934
+
+Texto:
+# An Evidence-Informed Clinical Pathway for COPD Exacerbations in Emergency Departments: Diagnostic Assessment, Severity Stratification, and Individualized Management
+
+Rafael Suarez del Villar Carrero, Santiago Toranzo-Nieto, Laura Álvarez Santin
+
+Journal of Clinical Medicine · 2026-08-06 · 15(15):6119 · DOI: 10.3390/jcm15156119 · PMID: 42590221 · PMCID: PMC13466764
+
+## Abstract
+
+Background/Objectives: Exacerbations of chronic obstructive pulmonary disease (COPD) are a common reason for emergency department (ED) attendance and hospital admission. Acute respiratory worsening is non-specific, and previous spirometric confirmation may be unavailable at presentation. We aimed to translate current recommendations into an ED-specific clinical pathway that standardizes safety-critical steps without replacing individualized clinical judgment. Methods: We performed a targeted synthesis of international and Spanish guidance and key studies relevant to ED diagnosis, severity assessment, pharmacological treatment, respiratory support, antimicrobial stewardship, and disposition. The evidence base was updated in June 2026, and the pathway was reviewed by a multidisciplinary clinical group. Results: The revised pathway comprises four stages: (1) verify previous COPD confirmation, identify an acute exacerbation-like syndrome, and assess alternative or concomitant diagnoses; (2) grade acute severity using point-of-care variables and separately assess patient vulnerability; (3) provide severity-adjusted treatment with early reassessment; and (4) determine disposition and follow-up. It incorporates controlled oxygen, individualized bronchodilator delivery, explicit criteria for systemic corticosteroids and antibiotics, assessment of risk for Pseudomonas aeruginosa, non-invasive ventilation (NIV), and a defined adjunctive role for high-flow nasal cannula (HFNC). Patients without previous post-bronchodilator spirometry are classified as having suspected COPD and require confirmation after recovery. Conclusions: This evidence-informed pathway is a preliminary clinical framework, not a diagnostic rule or validated decision instrument. It is intended to support, rather than replace, professional judgment. Feasibility, acceptability, diagnostic safety, and clinical impact require prospective evaluation, beginning with a pilot implementation study.
+
+## Keywords
+
+chronic obstructive pulmonary disease, exacerbation, emergency department, clinical pathway, diagnostic uncertainty, severity, non-invasive ventilation, antimicrobial stewardship
+
+## 1. Introduction
+
+The global burden of chronic obstructive pulmonary disease (COPD) continues to increase because of population ageing and persistent exposure to tobacco smoke, air pollution, and other risk factors [1,2,3]. COPD affects more than 200 million people worldwide and remains a major cause of morbidity, mortality, and healthcare use [1,2,3].
+
+Exacerbations are acute episodes of respiratory worsening associated with impaired quality of life, accelerated functional decline, recurrent healthcare use, and increased short- and long-term mortality [4,5,6]. Their clinical expression is heterogeneous, and the concept of COPD exacerbation syndrome emphasizes that several inflammatory, infectious, cardiovascular, and environmental mechanisms may produce a similar acute presentation [7,8].
+
+The burden is especially visible in EDs, where COPD exacerbations are frequent and management varies substantially between clinicians and institutions [9,10,11,12,13,14,15]. Diagnostic uncertainty is amplified by COPD underdiagnosis, incomplete access to previous records, and the frequent absence of prior post-bronchodilator spirometry [11,13,16].
+
+GOLD 2026 defines an exacerbation as an acute event with symptoms worsening over a few days (up to 14 days), characterized by increased dyspnea and/or cough and sputum, with or without tachypnea or tachycardia [1,17]. These features are not specific. Pneumonia, acute heart failure, pulmonary embolism, pneumothorax, acute coronary syndrome or arrhythmia, and asthma may mimic, precipitate, or coexist with an exacerbation and must be assessed in parallel [1,7,8,13,16].
+
+International and national guidelines provide comprehensive recommendations, but their application in time-constrained ED workflows may still be inconsistent [1,7,8,13,14,18,19]. A useful pathway should therefore organize minimum diagnostic and therapeutic safety checks while preserving individual decisions based on acute severity, previous treatment, comorbidity, frailty, microbiological history, patient preferences, and social circumstances.
+
+The aim of this work was to develop an evidence-informed clinical pathway for patients presenting to the ED with confirmed or suspected COPD and acute respiratory worsening. The pathway is intended to support structured assessment, treatment, reassessment, and disposition; it is not intended to establish COPD without spirometry or to replace professional judgment.
+
+## 2. Materials and Methods
+
+### 2.1. Rationale for Pathway Development and Objective
+
+The pathway was developed to translate established recommendations for COPD exacerbation management into an operational sequence adapted to ED practice [1,7,8,13,18]. Its purpose is to standardize safety-critical processes—recognition of immediate threats, diagnostic verification, differential diagnosis, severity assessment, treatment, reassessment, and disposition—rather than to standardize treatment across clinically different patients.
+
+When previous spirometric confirmation is unavailable, early stabilization may need to proceed while COPD remains a provisional diagnosis. The revised pathway therefore distinguishes confirmed COPD from suspected COPD, requires active assessment for alternative or concomitant diagnoses, and recommends post-recovery spirometry when the diagnosis has not been established [1,7,8].
+
+The project reorganizes recommended interventions into a structured pathway but does
+
+--- FUENTE WEB ---
+Título: Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline | European Respiratory Society
+URL: https://publications.ersnet.org/highwire_display/entity_view/node/538013/full
+Score: 0.7370632320138473
+
+Texto:
+## Abstract
+
+This document provides clinical recommendations for treatment of chronic obstructive pulmonary disease (COPD) exacerbations.
+
+Comprehensive evidence syntheses, including meta-analyses, were performed to summarise all available evidence relevant to the Task Force's questions. The evidence was appraised using the Grading of Recommendations, Assessment, Development and Evaluation approach and the results were summarised in evidence profiles. The evidence syntheses were discussed and recommendations formulated by a multidisciplinary Task Force of COPD experts.
+
+After considering the balance of desirable and undesirable consequences, quality of evidence, feasibility, and acceptability of various interventions, the Task Force made: 1) a strong recommendation for noninvasive mechanical ventilation of patients with acute or acute-on-chronic respiratory failure; 2) conditional recommendations for oral corticosteroids in outpatients, oral rather than intravenous corticosteroids in hospitalised patients, antibiotic therapy, home-based management, and the initiation of pulmonary rehabilitation within 3 weeks after hospital discharge; and 3) a conditional recommendation against the initiation of pulmonary rehabilitation during hospitalisation.
+
+The Task Force provided recommendations related to corticosteroid therapy, antibiotic therapy, noninvasive mechanical ventilation, home-based management, and early pulmonary rehabilitation in patients having a COPD exacerbation. These recommendations should be reconsidered as new evidence becomes available.
+
+## Shareable abstract @ERSpublications
+
+**New guideline on the management of #COPD exacerbations from @ERStalk and @atscommunity** [http://ow.ly/Pvtr307YCMu](http://ow.ly/Pvtr307YCMu)
+
+### Executive summary
+
+Chronic obstructive pulmonary disease (COPD) exacerbations are episodes of increased respiratory symptoms, particularly dyspnoea, cough and sputum. The European Respiratory Society (ERS) and American Thoracic Society (ATS) collaborated to develop guidelines that address questions regarding the treatment of COPD exacerbations that are not clearly answered by current guidelines. Key recommendations from the guidelines include the following.
+
+• For ambulatory patients with an exacerbation of COPD, we suggest a short course (≤14 days) of oral corticosteroids (conditional recommendation, very low quality of evidence).
+
+• For ambulatory patients with an exacerbation of COPD, we suggest the administration of antibiotics (conditional recommendation, moderate quality of evidence). Antibiotic selection should be based upon local sensitivity patterns.
+
+• For patients who are hospitalised with a COPD exacerbation, we suggest the administration of oral corticosteroids rather than intravenous corticosteroids if gastrointestinal access and function are intact (conditional recommendation, low quality of evidence).
+
+• For patients who are hospitalised with a COPD exacerbation associated with acute or acute-on-chronic hypercapnic respiratory failure, we recommend the use of noninvasive mechanical ventilation (strong recommendation, low quality of evidence).
+
+• For patients with a COPD exacerbation presenting to the emergency department or hospital, we suggest a home-based management approach (hospital-at-home; conditional recommendation, moderate quality of evidence).
+
+• For patients who are hospitalised with a COPD exacerbation, we suggest the initiation of pulmonary rehabilitation within 3 weeks after hospital discharge (conditional recommendation, very low quality of evidence).
+
+• For patients who are hospitalised with a COPD exacerbation, we suggest not initiating pulmonary rehabilitation during hospitalisation (conditional recommendation, very low quality of evidence).
+
+## Introduction
+
+The chronic and progressive course of chronic obstructive pulmonary disease (COPD) is often punctuated by “exacerbations”, defined clinically as episodes of increasing respiratory symptoms, particularly dyspnoea, cough and sputum production, and increased sputum purulence. COPD exacerbations have a negative impact on the quality of life of patients with COPD \[[1](#C1), [2](#C2)], accelerate disease progression, and can result in hospital admissions and death \[[3](#C3), [4](#C4)].
+
+Evidence-based clinical practice guidelines have been developed by other organisations that recommend inhaled bronchodilator therapy for patients having a COPD exacerbation, as well as supplemental oxygen for hypoxaemic patients \[[5](#C5)]. They also make recommendations related to systemic steroids, antibiotic therapy, noninvasive mechanical ventilation (NIV) and home-based management. The purpose of our guidelines is to update the latter recommendations and to address specific questions regarding the treatment of COPD exacerbations that are not answered by existing guidelines. For the following six questions, we employed a systematic review of the literature followed by the Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach to develop treatment recommendations.
+
+1\) Should oral corticosteroids be used to treat ambulatory patients who are having a COPD exacerbation?
+
+2\) Should antibiotics be used to treat ambulatory patients who are having a COPD exacerbation?
+
+3\) Should intravenous or oral corticosteroids be used to treat patients who are hospitalised with a COPD exacerbation?
+
+4\) Should NIV be used in patients who are hospitalised with a COPD exacerbation associated with acute or acute-on-chronic respiratory failure?
+
+5\) Should a home-based management programme (hospital-at-home) be implemented in patients with COPD exacerbations?
+
+6\) Should pulmonary rehabilitation be implemented in patients hospitalised with a COPD exacerbation?
+
+The target audience of this guideline is specialists in respiratory medicine who manage adults with COPD. General internists, primary care physicians, emergency medicine clinicians, other healthcare professionals and policy
+
+--- FUENTE WEB ---
+Título: What is the recommended emergency department management for an acute COPD exacerbation?
+URL: https://www.droracle.ai/articles/1098361/what-is-the-recommended-emergency-department-management-for-an
+Score: 0.7213130665282851
+
+Texto:
+![](https://www.google.com/images/cleardot.gif)[Selecione o idioma![](https://www.google.com/images/cleardot.gif)​![](https://www.google.com/images/cleardot.gif)▼](#)
+
+# What is the recommended emergency department management for an acute COPD exacerbation?
+
+[Medical Advisory Board](/advisors)All articles are reviewed for accuracy by our [Medical Advisory Board](/advisors)
+
+Educational purpose only • Exercise caution as content is pending human review
+
+Article Review Status
+
+Under Review
+
+Approved
+
+Last updated: April 25, 2026 • [View editorial policy](/editorial-policy)
+
+### Have a follow-up question?
+
+Our Medical A.I. is used by practicing medical doctors at top research institutions around the world. Ask any follow up question and get world-class guideline-backed answers instantly.
+
+[Ask Question](/signin)
+
+# Emergency Department Management of Acute COPD Exacerbation
+
+**For acute COPD exacerbations in the emergency department, immediately administer short-acting bronchodilators (beta-agonists and/or anticholinergics) and systemic corticosteroids, provide supplemental oxygen targeting SpO2 88-92%, and initiate noninvasive ventilation for patients with acute or acute-on-chronic respiratory failure.**
+
+## Initial Assessment and Stabilization
+
+Upon ED arrival, rapidly assess:
+
+* **Oxygen saturation** (target 88-92% to avoid CO2 retention)
+* **Respiratory rate and work of breathing** (tachypnea >25/min indicates severity)
+* **Blood gas analysis** if SpO2 <90% or signs of respiratory failure
+* **Chest imaging** to exclude pneumonia, pneumothorax, or heart failure (common mimics)
+
+A common pitfall is failing to measure respiratory rate and perform blood gas analysis—these were only done in 73% and 70% of cases respectively in recent audits [1](#ref-1). Hypoxemia (SpO2 <91%) is an independent predictor for requiring routine ED treatment [1](#ref-1).
+
+## Core Pharmacologic Interventions
+
+### 1. Bronchodilators (First-Line)
+
+* **Administer short-acting beta-agonists (albuterol/salbutamol) and/or anticholinergics (ipratropium) via nebulizer or MDI with spacer**
+* These should be given immediately upon recognition, yet only 56% of patients received initial symptomatic therapy in one audit [2](#ref-2)
+* Continue every 20 minutes for first hour if severe, then space out based on response [3](#ref-3)
+
+### 2. Systemic Corticosteroids (Strong Evidence)
+
+**The AAFP recommends prescribing corticosteroids for all acute COPD exacerbations to reduce clinical failure** [3](#ref-3). The ERS/ATS guideline provides more specific guidance:
+
+* **Oral corticosteroids are preferred over intravenous** in hospitalized patients (conditional recommendation) [4](#ref-4)
+* Typical dosing: prednisone 40 mg daily for 5 days
+* Administer early in ED course—86% received steroids in recent studies, which is appropriate [2](#ref-2)
+* No evidence supports higher doses or longer durations
+
+### 3. Antibiotics (Conditional Use)
+
+Prescribe antibiotics when patients have **increased sputum purulence** plus either increased dyspnea or increased sputum volume [4](#ref-4). The ERS/ATS guideline conditionally recommends antibiotic therapy for appropriate patients [4](#ref-4).
+
+**Critical caveat**: In one audit, 56% received antibiotics but in 25% of cases the indication was unclear [2](#ref-2). Avoid reflexive antibiotic use—reserve for purulent exacerbations or suspected bacterial infection. Fever actually predicted NOT receiving routine care (adjusted OR 0.3), suggesting clinicians may inappropriately withhold standard COPD treatment when infection is suspected [1](#ref-1).
+
+## Respiratory Support
+
+### Noninvasive Ventilation (NIV)
+
+**The ERS/ATS guideline makes a STRONG recommendation for NIV in patients with acute or acute-on-chronic respiratory failure** [4](#ref-4). This is the only strong recommendation in the guideline.
+
+Indications for NIV:
+
+* pH <7.35 with PaCO2 >45 mmHg despite initial therapy
+* Severe dyspnea with accessory muscle use
+* Respiratory rate >25/min with acidosis
+
+**Major gap in practice**: NIV was only applied in 25% of indicated cases in one audit [2](#ref-2), representing significant underutilization of this life-saving intervention.
+
+## Critical Time Metrics
+
+Recent data reveals concerning delays [1](#ref-1):
+
+* Median time to first ED treatment: 59 minutes (should be <30 minutes)
+* Delayed treatment (>1 hour) associated with older age and lack of coded COPD diagnosis
+* ED length-of-stay >5 hours linked with longer hospitalizations
+
+**Actionable point**: Ensure COPD is properly coded in medical records—lack of coded diagnosis predicted treatment delays [1](#ref-1).
+
+## Disposition and Follow-Up
+
+### Admission Criteria
+
+Admit patients with:
+
+* Inadequate response to initial ED therapy
+* Severe underlying COPD
+* New/worsening hypoxemia or hypercapnia
+* Inability to manage at home
+* Significant comorbidities (heart failure, pneumonia)
+
+### Home Management
+
+The ERS/ATS conditionally recommends home-based management programs for appropriate patients [4](#ref-4), but this requires:
+
+* Adequate response to ED treatment
+* Reliable home support
+* Ability to access care if worsening
+
+### Pulmonary Rehabilitation
+
+**Initiate pulmonary rehabilitation within 3 weeks after discharge** (conditional recommendation) [4](#ref-4), but do NOT start during hospitalization (conditional recommendation against) [4](#ref-4). Only 16% received referrals in one audit [2](#ref-2)—a major missed opportunity.
+
+## Common Pitfalls to Avoid
+
+1. **Oxygen over-administration**: Target 88-92%, not normalization—high-flow oxygen can worsen hypercapnia
+2. **Delayed bronchodilator therapy**: Should be first intervention, not after labs/imaging
+3. **Missing NIV indications**: Check blood gas in all moderate-severe cases
+4. **Inappropriate antibiotic use**: Requires purulent sputum, not just dyspnea
+5. **Ignoring smoking status**: Document and counsel—only 26% of current smokers received cessation advice [2](#ref-2)
+6. **Overlooking alternative dia
+
+--- FUENTE WEB ---
+Título: Management of COPD exacerbations:
+URL: https://discovery.ucl.ac.uk/id/eprint/1547607/1/Hurst_COPD%20Management%20Guideline.pdf
+Score: 0.7211597285837552
+
+Texto:
+## Management of COPD exacerbations:
+
+## A European Respiratory Society/American Thoracic Society (ERS/ATS) guideline
+
+**Authors:** Jadwiga A. Wedzicha (1), Marc Miravitlles (2), John R Hurst (3), Peter M. A. Calverley
+
+(4), Richard K. Albert (5), Antonio Anzueto (6), Gerard J. Criner (7), Alberto Papi (8), Klaus F. Rabe (9), David Rigau (10), Pawel Sliwinski (11), Thomy Tonia (12), Jorgen Vestbo (13), Kevin C. Wilson (14), Jerry A. Krishnan (15).
+1.Airways Disease Section, National Heart and Lung Institute, Imperial College London, UK. Co-chair, representing European Respiratory Society. 2. Pneumology Department, Hospital Universitari Vall d’Hebron. CIBER de Enfermedades Respiratorias (CIBERES), Barcelona, Spain.
+3. UCL Respiratory, University College London, London, UK. 4. Institute of Ageing and Chronic Disease, University of Liverpool, Liverpool, UK. 5. Department of Medicine, University of Colorado, Denver, Aurora, Colorado. 6. University of Texas Health Science Center and South Texas Veterans Health Care System, San Antonio, Texas, U.S.A. 7. Department of Thoracic Medicine and Surgery, Lewis Katz School of Medicine at Temple University, Philadelphia, Pennsylvania, U.S.A. 8. Respiratory Medicine. Department of Medical Sciences, University of Ferrara, Ferrara, Italy. 9. Department of Internal Medicine, Christian-Albrechts University, Kiel and LungenClinic Grosshansdorf, Airway Research Centre North, German Centre for Lung Research, Grosshansdorf, Germany. 10. Iberoamerican Cochrane Center, Barcelona, Spain. 11. 2nd Department of Respiratory Medicine. Institute of Tuberculosis and Lung Diseases, Warsaw, Poland. 12. Institute of Social and Preventive Medicine, University of Bern, Bern, Switzerland. 13. Centre for Respiratory Medicine and Allergy, The University of Manchester and University Hospital South Manchester NHS Foundation Trust, Manchester, UK. 14. Department of Medicine, Boston University School of Medicine, Boston, Massachusetts, U.S.A.
+15**.** University of Illinois Hospital & Health Sciences System, Chicago, U.S.A.; co-chair, representing American Thoracic Society
+## Correspondence
+
+Marc Miravitlles, M.D. Pneumology Department. Hospital Universitari Vall d’Hebron Barcelona, Spain Email: mmiravitlles@vhebron.net
+
+## ABSTRACT
+
+**Background**: This document provides clinical recommendations for treatment of chronic obstructive pulmonary disease (COPD) exacerbations. It represents a collaborative effort between the European Respiratory Society (ERS) and the American Thoracic Society (ATS).
+
+**Methods**: Comprehensive evidence syntheses, including meta-analyses, were performed to summarize all available evidence relevant to the task force’s questions. The evidence was appraised using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach and the results were summarized in evidence profiles. The evidence syntheses were discussed and recommendations formulated by a multi-disciplinary task force of COPD experts.
+
+**Results**: After considering the balance of desirable (benefits) and undesirable consequences (burden, adverse effects, cost), quality of evidence, feasibility, and acceptability of various interventions, the task force made 1) a strong recommendation for non-invasive mechanical ventilation of patients with acute or acute-on-chronic respiratory failure, 2) conditional recommendations for oral corticosteroids in outpatients, oral rather than intravenous corticosteroids in hospitalised patients, antibiotic therapy, home-based management, and the initiation of pulmonary rehabilitation with three weeks after hospital discharge, and 3) a conditional recommendation against the initiation of pulmonary rehabilitation during hospitalisation.
+
+**Conclusion**: The task force provided recommendations related to corticosteroid therapy, antibiotic therapy, non-invasive mechanical ventilation, home-based management, and early pulmonary rehabilitation in patients having a COPD exacerbation. These recommendations should be reconsidered as new evidence becomes available.
+
+## TABLE OF CONTENTS
+
+Introduction Methods Results
+
+Treatment of exacerbations of COPD Question #1: Oral corticosteroids vs. no corticosteroids in ambulatory patients. Question #2: Oral corticosteroids vs. intravenous corticosteroids in hospitalized patients. Question #3: Antibiotics vs. no antibiotics in ambulatory patients. Question #4: Non-invasive mechanical ventilation vs. usual care in hospitalized patients. Question #5: Home-based management vs. hospitalization. Question #6: Pulmonary rehabilitation vs. usual care in hospitalized patients. Summary References
+
+## EXECUTIVE SUMMARY
+
+Chronic obstructive pulmonary disease (COPD) exacerbations are episodes of increased respiratory symptoms, particularly dyspnea, cough, and sputum. The European Respiratory Society (ERS) and American Thoracic Society (ATS) collaborated to develop guidelines that address questions regarding the treatment of COPD exacerbations that are not clearly answered by current guidelines. Key recommendations from the guidelines include the following:
+
+- For ambulatory patients with an exacerbation of COPD, we suggest a short course (14 days or less) of oral corticosteroids (conditional recommendation, very low quality of evidence).
+- For ambulatory patients with an exacerbation of COPD, we suggest the administration of antibiotics (conditional recommendation, moderate quality of evidence). Antibiotic selection should be based upon local sensitivity patterns.
+- For patients who are hospitalized with a COPD exacerbation, we suggest the administration of oral corticosteroids rather than intravenous corticosteroids if gastrointestinal access and function are intact (conditional recommendation, low quality of evidence).
+- For patients who are hospitalized with a COPD exacerbation associated with acute or acute-on-chronic hypercapnic respiratory failure, we recommend the use of noninvasive mechanical ventilation (strong r
+
+--- FUENTE WEB ---
+Título: Management of COPD in the Emergency Department | AFP
+URL: https://www.aafp.org/pubs/afp/issues/2004/0201/p707.html
+Score: 0.7187612038339091
+
+Texto:
+Chronic obstructive pulmonary disease (COPD) accounts for approximately 1 million emergency department visits per year. Given the high rates of hospitalization and the cost of caring for patients with COPD, Cydulka and colleagues conducted a study to determine whether emergency department treatment of COPD was in accordance with published guidelines.
+
+The study combined data from two prospective cohort studies that were part of the Multicenter Airway Research Collaboration, involving 29 emergency departments in the United States and Canada. Patients with COPD and relevant characteristics, including information on outcomes, were identified through chart review and follow-up telephone interviews. Adherence to five published COPD guidelines on evaluation and treatment was assessed. Evaluation components included use of spirometry, arterial blood gas measurement, sputum testing, and chest radiography. Treatment components included use of inhaled beta agonists, anticholinergic agents, methylxanthines, systemic corticosteroids, and antibiotics.
+
+Analysis was performed on 397 mixed COPD-asthma and COPD-only patients. Most patients had severe disease and eventually required hospitalization. Peak expiratory flow was obtained in 32 percent of the patients, and only 10 percent of values measured forced expiratory volume in one second. Adherence to evaluative aspects of the five guidelines was low. Objective measurement of pulmonary function, recommended by all five guidelines, was obtained in 43 percent of patients with mixed disease and in 21 percent of COPD-only patients. One half of patients received recommended blood gas evaluation. Sputum testing was 6 and 7 percent, respectively. Chest radiography was performed in 87 percent of the patients.
+
+Patients were given only a median of one short-acting beta-agonist treatment in the first hour of emergency care. While patients with mixed disease received an anticholinergic aerosol during the first hour of care, no COPD-only patients received this medication. Only one patient received a methylxanthine. Overall, 62 percent were treated in the emergency department with a systemic corticosteroid, 28 percent received antibiotics in the emergency department, and 24 percent of nonadmitted patients received them at discharge. Adherence to the five guidelines regarding treatment was low. Finally, 43 percent of patients reported a relapse event or ongoing exacerbation at the two-week follow-up. More patients with mixed disease experienced relapse than COPD-only patients, and both groups experienced ongoing exacerbation equally.
+
+The authors found low adherence to published guidelines, with considerable potential for improved emergency department care. It is likely that these findings reflect inconsistency among guidelines, resulting in confusion about proper management. The role and use of spirometry, in particular, remain controversial. Agreement among guidelines is much greater regarding treatment—currently supporting the use of inhaled anticholinergics and antibiotics for initial treatment—but adherence in emergency departments was low in this area as well. Emphasis on adaptable guidelines and improved guideline adherence may lead to improved clinical outcomes.
+
+--- FUENTE WEB ---
+Título: https://discovery.ucl.ac.uk/1547607/1/Hurst_COPD%20Management%20Guideline.pdf
+URL: https://discovery.ucl.ac.uk/1547607/1/Hurst_COPD%20Management%20Guideline.pdf
+Score: 0.6895988086864226
+
+Texto:
+1 Management of COPD exacerbations: A European Respiratory Society/American Thoracic Society (ERS/ATS) guideline Authors: Jadwiga A. Wedzicha (1), Marc Miravitlles (2), John R Hurst (3), Peter M. A. Calverley (4), Richard K. Albert (5), Antonio Anzueto (6), Gerard J. Criner (7), Alberto Papi (8), Klaus F. Rabe (9), David Rigau (10), Pawel Sliwinski (11), Thomy Tonia (12), Jorgen Vestbo (13), Kevin C. Wilson (14), Jerry A. Krishnan (15). 1.Airways Disease Section, National Heart and Lung Institute, Imperial College London, UK. Co-chair, representing European Respiratory Society. 2. Pneumology Department, Hospital Universitari Vall d’Hebron. CIBER de Enfermedades Respiratorias (CIBERES), Barcelona, Spain. 3. UCL Respiratory, University College London, London, UK. 4. Institute of Ageing and Chronic Disease, University of Liverpool, Liverpool, UK. 5. Department of Medicine, University of Colorado, Denver, Aurora, Colorado. 6. University of Texas Health Science Center and South Texas Veterans Health Care System, San Antonio, Texas, U.S.A. 7. Department of Thoracic Medicine and Surgery, Lewis Katz School of Medicine at Temple University, Philadelphia, Pennsylvania, U.S.A. 8. Respiratory Medicine. Department of Medical Sciences, University of Ferrara, Ferrara, Italy. 9. Department of Internal Medicine, Christian-Albrechts University, Kiel and LungenClinic Grosshansdorf, Airway Research Centre North, German Centre for Lung Research, Grosshansdorf, Germany. 10. Iberoamerican Cochrane Center, Barcelona, Spain. 11. 2nd Department of Respiratory Medicine. Institute of Tuberculosis and Lung Diseases, Warsaw, Poland. 12. Institute of Social and Preventive Medicine, University of Bern, Bern, Switzerland. 13. Centre for Respiratory Medicine and Allergy, The University of Manchester and University Hospital South Manchester NHS Foundation Trust, Manchester, UK. 14. Department of Medicine, Boston University School of Medicine, Boston, Massachusetts, U.S.A. 15. University of Illinois Hospital & Health Sciences System, Chicago, U.S.A.; co-chair, representing American Thoracic Society Correspondence Marc Miravitlles, M.D. Pneumology Department. Hospital Universitari Vall d’Hebron Barcelona, Spain Email: mmiravitlles@vhebron.net 2 ABSTRACT Background: This document provides clinical recommendations for treatment of chronic obstructive pulmonary disease (COPD) exacerbations. It represents a collaborative effort between the European Respiratory Society (ERS) and the American Thoracic Society (ATS). Methods: Comprehensive evidence syntheses, including meta-analyses, were performed to summarize all available evidence relevant to the task force’s questions. The evidence was appraised using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach and the results were summarized in evidence profiles. The evidence syntheses were discussed and recommendations formulated by a multi-disciplinary task force of COPD experts. Results: After considering the balance of desirable (benefits) and undesirable consequences (burden, adverse effects, cost), quality of evidence, feasibility, and acceptability of various interventions, the task force made 1) a strong recommendation for non-invasive mechanical ventilation of patients with acute or acute-on-chronic respiratory failure, 2) conditional recommendations for oral corticosteroids in outpatients, oral rather than intravenous corticosteroids in hospitalised patients, antibiotic therapy, home-based management, and the initiation of pulmonary rehabilitation with three weeks after hospital discharge, and 3) a conditional recommendation against the initiation of pulmonary rehabilitation during hospitalisation. Conclusion: The task force provided recommendations related to corticosteroid therapy, antibiotic therapy, non-invasive mechanical ventilation, home-based management, and early pulmonary rehabilitation in patients having a COPD exacerbation. These recommendations should be reconsidered as new evidence becomes available. 3 TABLE OF CONTENTS Introduction Methods Results Treatment of exacerbations of COPD Question #1: Oral corticosteroids vs. no corticosteroids in ambulatory patients. Question #2: Oral corticosteroids vs. intravenous corticosteroids in hospitalized patients. Question #3: Antibiotics vs. no antibiotics in ambulatory patients. Question #4: Non-invasive mechanical ventilation vs. usual care in hospitalized patients. Question #5: Home-based management vs. hospitalization. Question #6: Pulmonary rehabilitation vs. usual care in hospitalized patients. Summary References 4 EXECUTIVE SUMMARY Chronic obstructive pulmonary disease (COPD) exacerbations are episodes of increased respiratory symptoms, particularly dyspnea, cough, and sputum. The European Respiratory Society (ERS) and American Thoracic Society (ATS) collaborated to develop guidelines that address questions regarding the treatment of COPD exacerbations that are not clearly answered by current guidelines. Key recommendations from the guidelines include the following: 5  For ambulatory patients with an exacerbation of COPD, we suggest a short course (14 days or less) of oral corticosteroids (conditional recommendation, very low quality of evidence).  For ambulatory patients with an exacerbation of COPD, we suggest the administration of antibiotics (conditional recommendation, moderate quality of evidence). Antibiotic selection should be based upon local sensitivity patterns.  For patients who are hospitalized with a COPD exacerbation, we suggest the administration of oral corticosteroids rather than intravenous corticosteroids if gastrointestinal access and function are intact (conditional recommendation, low quality of evidence).  For patients who are hospitalized with a COPD exacerbation associated with acute or acute-on-chronic hypercapnic respiratory failure, we recommend the use of non-invasive mechanical ventilation (strong recommendation, low quality of evidence).  For
+
+--- FUENTE WEB ---
+Título: Management of patients with COPD in the emergency department and treatment compliance with clinical guideline recommendations at discharge.
+URL: https://pubmed.ncbi.nlm.nih.gov/41985297
+Score: 0.6894032472355642
+
+Texto:
+# Management of patients with COPD in the emergency department and treatment compliance with clinical guideline recommendations at discharge.
+
+Mónica Sachi Martínez Mihara, Isabel Pérez Pañart, María Sánchez Salamero, Eva Campos Picontó, Sara Patricia Canales Villa, Víctor Latorre, Daniel Sáenz Abad
+
+Heart & lung : the journal of critical care · 2026-04-14 · 79:102795 · DOI: 10.1016/j.hrtlng.2026.102795 · PMID: 41985297
+
+Publication type: Journal Article, Observational Study, Research Support, Non-U.S. Gov't
+
+## Background
+
+Chronic obstructive pulmonary disease (COPD) exacerbations are a frequent cause of emergency department visits and are associated with high morbidity, mortality, and healthcare costs. These visits represent an opportunity to optimize patient management and align treatment with guideline recommendations, particularly regarding inhaled triple therapy.
+
+## Objectives
+
+To describe the clinical characteristics and management of COPD patients in the emergency department and to identify factors associated with inhaled triple therapy prescription at discharge.
+
+## Methods
+
+Retrospective observational study including patients aged >18 years attended at the emergency department of the Hospital Clínico Universitario (Zaragoza, Spain) between July and December 2022, with a diagnosis of COPD exacerbation at discharge. Demographic, clinical, laboratory, and therapeutic variables were analyzed. Logistic regression identified independent predictors of inhaled triple therapy prescription at discharge.
+
+## Results
+
+A total of 227 patients were included (mean age: 74.4 years; 70.9% male). Most (93.4%) had a prior COPD diagnosis, and 41.0% were already on maintenance inhaled triple therapy. At discharge, inhaled triple therapy was prescribed in 53.8% of the cases. Independent variables associated with triple therapy prescription included prior use of inhaled triple therapy (odds ratio [OR]:9.4), long-term home oxygen therapy (OR:4.3), and influenza vaccination (OR:3.1). Six months after discharge, 36.0% of patients required hospital admission for COPD exacerbation.
+
+## Conclusions
+
+One-third of COPD patients discharged from the emergency department do not receive guideline-recommended inhaled triple therapy. Interventions aimed at standardizing and optimizing emergency department management are needed to improve adherence to clinical guidelines and improve patient outcomes.
+
+## Keywords
+
+Chronic obstructive pulmonary disease, Emergency department, Exacerbation, Therapy
+
+## MeSH Terms
+
+- Humans
+- Pulmonary Disease, Chronic Obstructive / drug therapy, therapy*
+- Retrospective Studies
+- Emergency Service, Hospital / statistics & numerical data*
+- Female
+- Aged
+- Guideline Adherence*
+- Patient Discharge*
+- Male
+- Administration, Inhalation
+- Spain / epidemiology
+- Emergency Room Visits
+- Bronchodilator Agents / administration & dosage*
+- Practice Guidelines as Topic
+- Aged, 80 and over
+
+
+--- FUENTE WEB ---
+Título: COPD exacerbations: Management - UpToDate
+URL: https://www.uptodate.com/contents/copd-exacerbations-management
+Score: 0.6738375942595224
+
+Texto:
+# COPD exacerbations: Management - UpToDate
+
+[![Image 1: Wolters Kluwer](blob:http://localhost/05fd769993c8b11c48609c2b47f8de28)![Image 2: UpToDate](https://www.uptodate.com/app/assets/utd-logo-CA6-ErWD.svg)](https://www.uptodate.com/contents/search)
+
+[](https://www.uptodate.com/contents/search)
+
+*   [Subscribe](https://store.uptodate.com/)
+*   [Sign in](https://www.uptodate.com/login)
+*   
+[English](https://www.uptodate.com/contents/copd-exacerbations-management)
+
+    *   [Deutsch](https://www.uptodate.com/contents/copd-exacerbations-management#)
+    *   [Español](https://www.uptodate.com/contents/copd-exacerbations-management#)
+    *   [日本語](https://www.uptodate.com/contents/copd-exacerbations-management#)
+    *   [Português](https://www.uptodate.com/contents/copd-exacerbations-management#)
+
+*   [Why UpToDate?](https://www.wolterskluwer.com/en/solutions/uptodate/clinical-decision-support)
+*   [Product](https://www.wolterskluwer.com/en/solutions/uptodate)
+*   [Expert AI](https://www.wolterskluwer.com/en/solutions/uptodate/uptodate-expert-ai)
+*   [Editorial](https://www.wolterskluwer.com/en/solutions/uptodate/about/editorial-process)
+*   [Subscription Options](https://www.wolterskluwer.com/en/solutions/uptodate/subscribe)
+
+How can UpToDate help you?**Select the option** that best describes you
+
+*   [Medical Professional](https://www.wolterskluwer.com/en/solutions/uptodate/professional-preview-individuals)
+*   [Resident, Fellow, or Student](https://www.wolterskluwer.com/en/solutions/uptodate/professional-preview-individuals)
+*   [Hospital or Institution](https://www.wolterskluwer.com/en/solutions/uptodate/who-we-help/hospitals-health-systems)
+*   [Group Practice](https://www.wolterskluwer.com/en/solutions/uptodate/who-we-help/individuals/groups)
+
+[Subscribe](https://store.uptodate.com/)
+
+COPD exacerbations: Management
+
+*   [View Topic](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   [](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   [](https://www.uptodate.com/contents/copd-exacerbations-management)
+*    
+*   [](https://www.uptodate.com/contents/copd-exacerbations-management/print)
+*   [Share](https://www.uptodate.com/contents/copd-exacerbations-management) 
+*   [](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   
+[](javascript:void(0))Font Size
+    *   [Small](javascript:void(0))
+    *   [Normal](javascript:void(0))
+    *   [Large](javascript:void(0))
+
+*   Bookmark 
+*   
+Rate 
+
+Selecting a rating will open a feedback form
+
+*    [Feedback](https://www.uptodate.com/contents/copd-exacerbations-management) 
+*   [Tools](https://www.uptodate.com/contents/copd-exacerbations-management)
+
+Formulary drug information for this topic
+
+No drug references linked in this topic.
+
+*   [Find in topic](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   [Formulary](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   [Print](https://www.uptodate.com/contents/copd-exacerbations-management/print)
+*   [Share](https://www.uptodate.com/contents/copd-exacerbations-management) 
+*    [Feedback](https://www.uptodate.com/contents/copd-exacerbations-management) 
+*   [Reflect on credits for CME](https://www.uptodate.com/contents/copd-exacerbations-management)
+*   
+[](javascript:void(0))Font Size
+    *   [Small](javascript:void(0))
+    *   [Normal](javascript:void(0))
+    *   [Large](javascript:void(0))
+
+## Outline
+
+*   [SUMMARY AND RECOMMENDATIONS](https://www.uptodate.com/contents/copd-exacerbations-management#H22)
+*   [INTRODUCTION AND DEFINITION](https://www.uptodate.com/contents/copd-exacerbations-management#H1)
+*   [INITIAL APPROACH](https://www.uptodate.com/contents/copd-exacerbations-management#H1614247962)
+    *   [Confirm diagnosis and evaluate for alternative cardiopulmonary conditions](https://www.uptodate.com/contents/copd-exacerbations-management#H1821611033)
+    *   [Triage to inpatient versus outpatient care](https://www.uptodate.com/contents/copd-exacerbations-management#H199603161)
+        *   [- Patients with moderate to severe symptoms, or comorbidities](https://www.uptodate.com/contents/copd-exacerbations-management#H3821753786)
+        *   [- Patients with mild symptoms or favorable response to treatment](https://www.uptodate.com/contents/copd-exacerbations-management#H584959571)
+
+*   [OUTPATIENT (HOME OR OFFICE) MANAGEMENT OF COPD EXACERBATIONS](https://www.uptodate.com/contents/copd-exacerbations-management#H542686680)
+    *   [Determine exacerbation severity (outpatient)](https://www.uptodate.com/contents/copd-exacerbations-management#H4169420923)
+    *   [All patients](https://www.uptodate.com/contents/copd-exacerbations-management#H1885441536)
+        *   [- Initiate short-acting bronchodilators (outpatient)](https://www.uptodate.com/contents/copd-exacerbations-management#H542686732)
+        *   [- Continue long-acting bronchodilators](https://www.uptodate.com/contents/copd-exacerbations-management#H2341188309)
+        *   [- Test for influenza and SARS-CoV-2](https://www.uptodate.com/contents/copd-exacerbations-management#H2340410660)
+        *   [- Adjunctive care](https://www.uptodate.com/contents/copd-exacerbations-management#H566699643)
+        *   [- Monitoring](https://www.uptodate.com/contents/copd-exacerbations-management#H2789605070)
+
+    *   [Patients with moderate severity exacerbations](https://www.uptodate.com/contents/copd-exacerbations-management#H2006772961)
+        *   [- Glucocorticoids (outpatient)](https://www.uptodate.com/contents/copd-exacerbations-management#H542686982)
+
+    *   [Patients with ≥2 cardinal exacerbation symptoms](https://www.uptodate.com/contents/copd-exacerbations-management#H718082215)
+        *   [- Antibiotics (outpatient)](https://www.uptodate.com/contents/copd-exacerbations-management#H3994963638)
+
+*   [EMERGENCY DEPARTMENT AND HOSPITAL MANAGEMENT](https://www.uptodate.com/contents/copd-exacerbations-management#H542687361)
+    *   [Classify exacerbation se
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada

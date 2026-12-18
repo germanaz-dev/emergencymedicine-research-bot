@@ -35,8 +35,8 @@
     "axis": "infectious"
   },
   "copd_exacerbation": {
-    "last_seen": "2026-10-05",
-    "times_reviewed": 2,
+    "last_seen": "2026-12-18",
+    "times_reviewed": 3,
     "axis": "respiratory"
   },
   "delirium_elderly": {
