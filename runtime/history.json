@@ -50,8 +50,8 @@
     "axis": "cardinal_symptoms"
   },
   "pocus_shock": {
-    "last_seen": "2026-10-29",
-    "times_reviewed": 4,
+    "last_seen": "2026-12-19",
+    "times_reviewed": 5,
     "axis": "pocus_procedures"
   }
 }
