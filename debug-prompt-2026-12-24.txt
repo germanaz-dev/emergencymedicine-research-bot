@@ -1,0 +1,694 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: undifferentiated shock in emergency medicine
+
+PAPERS RECUPERADOS DE PUBMED:
+No se recuperaron resultados relevantes de PubMed.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: POCUS in Undifferentiated Shock: A Narrative Review - POCUS Journal
+URL: https://pocusjournal.com/article/20704
+Score: 0.69357675
+
+Texto:
+*Shiona Maria Fernandes, MD1\*; Anjana Krishna2; Yousra Anwar2; Anoud Salim Fodkar3; Mubassir Shah Awan3; Fathima Abdul Kareem, MD4; Aishwarya Velineni, MD5; Iman Ibrahim Bhaldar, MD1; Anon Jo Bracy1*
+
+*(1) Ivane Javakhishvili Tbilisi State University, Tbilisi, Georgia*
+
+*(2) David Tvildiani Medical University, Tbilisi, Georgia*
+
+*(3) The University of Georgia, Tbilisi, Georgia*
+
+*(4) Caucasus International University, Tbilisi, Georgia*
+
+*(5) Tbilisi State Medical University, Tbilisi, Georgia*
+
+\*Corresponding Author: Dr. Shiona Maria Fernandes (email: fernandesshiona18@gmail.com)
+
+[Download article PDF – POCUS Journal 2026;11(2):80-86](https://ojs.library.queensu.ca/index.php/pocus/article/view/20704/13570)
+
+DOI: [https://doi.org/10.24908/pocusj.v11i02.20704](https://doi.org/10.24908/pocusj.v11i02.20704)
+
+**Abstract**
+
+**Background**: Undifferentiated shock is a common emergency presentation. Clinical signs alone are not sufficient to identify its cause, which can delay treatment and worsen outcomes. **Methods**: A narrative review of the literature was completed from 2010–2025 on point of care ultrasound (POCUS) protocols, diagnostic accuracy, and outcomes in undifferentiated shock. **Results**: POCUS improved diagnostic accuracy (45–60% to 80–89%) and hemodynamic endpoints in septic shock. However, large randomized controlled trials (FATE-ICU, SHoC-ED) showed no mortality benefit from routine use in unselected populations. Newer tools (VExUS, artificial intelligence-assisted analysis) require further validation. Cost-effectiveness data remain limited. **Conclusions**: POCUS improves diagnostic accuracy and guides targeted treatment, but mortality benefit is context-dependent. It should be applied strategically by trained operators and integrated with clinical assessment rather than as universal screening.
+
+**Introduction**
+
+Undifferentiated shock is defined by inadequate tissue perfusion relative to metabolic demand. Patients typically present with hypotension, tachycardia, altered mental status, and reduced urine output. These features are common across all shock subtypes, which makes early identification of the cause difficult \[1]. Delays in diagnosis are associated with increased morbidity and mortality \[1].
+
+Standard investigations such as computed tomography (CT) and laboratory tests take time and require a degree of patient stability. Point of care ultrasound (POCUS) avoids these limitations by providing real-time bedside imaging without interrupting resuscitation \[2]. A 2022 systematic review found that adding POCUS to clinical assessment improved diagnostic accuracy from 45–60% to 80–89% in emergency department patients with undifferentiated shock \[3]. A 2026 systematic review of 14 studies further confirmed that POCUS-guided resuscitation in septic shock improved hemodynamic outcomes, including mean arterial pressure and lactate clearance \[4].
+
+This review summarizes the current evidence on POCUS in undifferentiated shock, covering protocols, organ-specific findings, diagnostic accuracy, limitations, and emerging advances.
+
+**Methods**
+
+A narrative review of English-language literature on POCUS in undifferentiated shock was completed. PubMed, Embase, and Scopus were searched from January 2010 to March 2026 using terms including “point-of-care ultrasound,” “POCUS,” “shock,” “undifferentiated hypotension,” “RUSH protocol,” and “VExUS.” Systematic reviews, meta-analyses, and randomized controlled trials were prioritized. Selected articles were reviewed for diagnostic accuracy, hemodynamic outcomes, and mortality data. Emerging technologies, including artificial intelligence (AI)-assisted image analysis, were evaluated based on 2023–2026 validation studies.
+
+**Pathophysiology of Shock**
+
+Shock is divided into four main types: hypovolemic, distributive, cardiogenic, and obstructive. All result in inadequate tissue perfusion, but have different causes \[1].
+
+Hypovolemic shock results from loss of intravascular volume through hemorrhage or dehydration, reducing preload and cardiac output. Distributive shock occurs when peripheral vasodilation redistributes blood flow, most commonly in sepsis or anaphylaxis. Cardiogenic shock results from impaired myocardial contractility or mechanical failure. Obstructive shock occurs when something physically blocks cardiac filling or outflow, such as pulmonary embolism or tension pneumothorax \[1,5].
+
+Because these subtypes present similarly on examination, POCUS is particularly valuable for rapid bedside differentiation.
+
+**Principles of POCUS in Shock**
+
+POCUS provides real-time bedside imaging that allows cardiac function, volume status, lung pathology, and vascular abnormalities to be assessed without moving the patient or pausing resuscitation \[2]. It can be repeated serially to track changes over time and guide treatment adjustments.
+
+Its main limitation is operator-dependent study quality. Image quality and interpretation vary with training and experience \[5,6]. Standardized protocols and structured teaching are therefore important for reliable use. A 2024 systematic review of 81 studies confirmed that POCUS accurately diagnoses a broad range of emergency conditions and guides procedural interventions when performed by trained clinicians \[7].
+
+**POCUS Protocols for Shock**
+
+*RUSH Protocol*
+
+The Rapid Ultrasound in Shock (RUSH) protocol uses a pump, tank, and pipes framework. It assesses cardiac function, volume status, and vascular integrity in a structured sequence \[8]. It is the most widely used and validated bedside shock protocol. A 2023 systematic review found that multi-organ POCUS protocols had high sensitivity and positive likelihood ratios for identifying each shock subtype, with the strongest results for obstructive shock \[9] (Figure 1).
+
+![](https://pocusjournal.com/wp-content/uploads/2026/11/20704-Fernandes-et-al-Figure-1-611x1024.avif)
+
+*ACES and SHoC Protocols*
+
+The Abdominal and Cardiac Evaluation with Sonography (A
+
+--- FUENTE WEB ---
+Título: Guideline of the Week - by Emergency Medicine Update
+URL: https://diarmaidmcmenamin.substack.com/p/guideline-of-the-week-010
+Score: 0.6706670012392563
+
+Texto:
+[National Institute of Allergy and Infectious Diseases](https://unsplash.com/@niaid)on
+
+[Unsplash](https://unsplash.com)
+
+The bag of 0.9% saline. The qSOFA score on the whiteboard. The three-hour antibiotic target on every sepsis proforma. You’ve done this hundreds of times.
+
+The Surviving Sepsis Campaign just told us to reconsider all of it.
+
+Published March 2026, the SSC’s latest adult guidelines are the most substantial update since 2021 — 129 statements, 46 of them brand new, published simultaneously in Intensive Care Medicine and Critical Care Medicine and endorsed by 24 professional societies. The nuances that have shifted will affect your next shift.
+
+## Why Was This Guideline Produced?
+
+Sepsis kills approximately 50,000 people a year in the UK. The 2021 SSC guidelines moved away from rigid bundle targets, but five years of new evidence in fluid strategy, antibiotic optimisation, vasopressor timing, and screening tool performance had accumulated — applied inconsistently. The 2026 update sets out to convert conditional suggestions into definitive recommendations. Areas that stayed soft in 2021 — balanced crystalloids, prolonged beta-lactam infusions, peripheral vasopressor initiation — have been re-examined and, where evidence supports it, upgraded.
+
+## New Guideline or Update? What’s Changed?
+
+This is a major update, not a new document. The headline changes: balanced crystalloids are now recommended over 0.9% saline; prolonged beta-lactam infusions are now a recommendation rather than a suggestion; NEWS or NEWS2 is formally endorsed over qSOFA for screening; peripheral vasopressors are explicitly supported; antibiotic timing is stratified by severity; and MAP targets are age-stratified for the first time. These formalise what the evidence has been pointing toward for years. The significance is that they change how protocols are written, how trainees are taught, and how audit standards are set.
+
+## The Top 10 Clinical Points
+
+**1. Switch to balanced crystalloids — and mean it**
+
+For adults with sepsis or septic shock, balanced crystalloids (Hartmann’s, Plasma-Lyte) are now formally recommended over 0.9% saline. Normal saline causes hyperchloraemic acidosis, impairs renal tubular function, and carries a measurable mortality cost. The SMART trial sepsis subgroup showed 31.2% vs 26.3% in-hospital mortality in favour of balanced crystalloids. Audit your department’s default resuscitation fluid.
+
+**2. Tiered antibiotic timing: 1 hour for shock, 3 hours for sepsis**
+
+For septic shock: antimicrobials immediately, ideally within one hour of recognition. For sepsis without shock: within three hours. For low clinical suspicion with no haemodynamic compromise, deferral pending further workup is now supported. This deliberately moves away from a blanket one-hour target for all patients — a change designed to reduce empiric over-prescribing in undifferentiated presentations.
+
+**3. Prolong your beta-lactam infusions**
+
+Extended or continuous infusion of beta-lactams is now a recommendation for maintenance dosing after an initial loading dose. The pharmacokinetic rationale is time-dependent killing: sustained drug levels above MIC outperform bolus dosing. The BLING III trial was neutral on 90-day mortality but showed improved clinical cure; a subsequent meta-analysis confirmed a mortality benefit. The science supports the upgrade even if BLING III alone wouldn’t have made the case.
+
+**4. De-escalate when cultures come back**
+
+Antimicrobial de-escalation based on confirmed microbiological diagnosis has been upgraded from suggestion to recommendation. Broad empirical therapy maintained beyond culture return is no longer the safe default. Stewardship is patient safety — and it’s now stated as such.
+
+**5. Start vasopressors peripherally — don’t wait for central access**
+
+In adults with septic shock, initiate noradrenaline peripherally rather than delaying MAP restoration until a central line is in. Use a large peripheral vein at or proximal to the antecubital fossa. Extravasation rate in the relevant systematic review was 3.4%. The risk of delayed MAP restoration exceeds that. This is what good resus teams already do — it’s now formally endorsed.
+
+**6. NEWS2 over qSOFA for screening**
+
+The guidelines formally recommend NEWS, NEWS2, MEWS, or SIRS over qSOFA as a sole screening tool. qSOFA has poor sensitivity — a study of 36,000 ED patients showed NEWS &gt;5 sensitivity of 86% vs 34% for qSOFA ≥2. For UK practice, this changes nothing operationally since NEWS2 is already embedded in NHS workflows. But it formally closes the door on qSOFA and validates current UK practice.
+
+**7. Lower MAP targets in patients aged 65 and over**
+
+An initial MAP target of 60–65 mmHg is now suggested over the standard ≥65 mmHg in older patients with septic shock. The 65 trial showed no increase in 90-day mortality with permissive hypotension in this group, with lower vasopressor doses and no additional adverse events. Automatic titration to ≥65 mmHg in elderly patients is now evidence-poor — individualise the target.
+
+**8. Use dynamic measures to guide fluid resuscitation**
+
+Passive leg raise, pulse pressure variation, and formal fluid challenge are recommended over static measures such as CVP. CVP as a resuscitation guide has been functionally abandoned at the evidence level for a decade. Its continued use as a primary decision tool is now indefensible.
+
+**9. Plan for fluid removal after resuscitation**
+
+This is a new topic area. Once haemodynamically stable, active fluid removal — via diuresis or ultrafiltration — should be planned, not passively awaited. Positive fluid balance is an independent predictor of worse outcomes. De-resuscitation is now an explicit therapeutic goal, not an afterthought.
+
+**10. Consider prehospital antibiotics when transfer time exceeds one hour**
+
+For patients with definite or probable sepsis with hypotension, antibiotics should be considered prehospital if in-hospital evaluation will take mor
+
+--- FUENTE WEB ---
+Título: Study Details | NCT07209735 | Effectiveness of the MINUTES Bundle for Initial 30-Minute Management of Undifferentiated Circulatory Shock in the Emergency Department | ClinicalTrials.gov
+URL: https://clinicaltrials.gov/study/NCT07209735
+Score: 0.6553185009267503
+
+Texto:
+For general information about clinical research, read
+
+[Learn About Studies(https://clinicaltrials.gov/study-basics/learn-about-studies)](https://clinicaltrials.gov/study-basics/learn-about-studies).
+
+ClinicalTrials.gov is a website and online database of clinical research studies and information about their results. The National Library of Medicine (NLM) maintains the website. **The study sponsor or investigator submits information** about their study to ClinicalTrials.gov and **is responsible for the safety, science, and accuracy** of any study they list.
+
+Before joining a study, talk to your health care professional about possible risks and benefits. To learn more about taking part in studies, read [Learn About Studies](https://clinicaltrials.gov/study-basics/learn-about-studies)(https://clinicaltrials.gov/study-basics/learn-about-studies)
+
+ClinicalTrials.gov ID NCT07209735
+
+Sponsor Assiut University
+
+Information provided by Omnia Esaam Abdelhady, Assiut University (Responsible Party)
+
+Last Update Posted 2026-01-16
+
+(https://clinicaltrials.gov/study/NCT07209735#contact-and-locations)
+
+(https://clinicaltrials.gov/study/NCT07209735#participation-criteria)
+
+Brief Summary
+
+This study aims to validate the effectiveness of the MINUTES bundle on clinical outcomes in patients presenting with undifferentiated shock.
+
+Detailed Description
+
+Undifferentiated circulatory shock represents a critical challenge in emergency medicine (1), requiring rapid assessment and immediate intervention to prevent organ failure and death. Early goal-directed therapy (EGDT) and time-sensitive bundles have proven beneficial in improving outcomes. While specific shock types (e.g., septic, cardiogenic) have established guidelines (2-6), there is limited structured guidance for the initial 30-minute management "golden half hour" of resuscitation when the cause is unknown.
+
+The MINUTES bundle, proposed in recent expert opinion (7), offers a structured approach to streamline early resuscitation and evaluation steps. It includes:
+
+- Maintain ABCs (airway, breathing, circulation)
+- INfuse vasopressors/fluids and INvestigate basic labs
+- Ultrasound (POCUS)
+- Treat underlying Etiology
+- Stabilize systemic perfusion
+
+Official Title
+
+Effectiveness of the MINUTES Bundle for Initial 30-Minute Management of Undifferentiated Circulatory Shock in the Emergency Department
+
+Conditions
+
+Validation of Minute Bundle in Undifferntiated Shock
+
+Intervention/Treatment
+
+- Device: Ultrasound
+
+Other Study ID Numbers
+
+- MINUTES-SHOCK-2025
+
+Study Start (Estimated)
+
+2025-12-20
+
+Primary Completion (Estimated)
+
+2027-10
+
+Study Completion (Estimated)
+
+2027-10-20
+
+Enrollment (Estimated)
+
+202
+
+Study Type
+
+Phase
+
+This section provides contact details for people who can answer questions about joining this study, and information on where this study is taking place.
+
+To learn more, please see the [Contacts and Locations section in How to Read a Study Record](https://clinicaltrials.gov/study-basics/how-to-read-study-record#contacts-and-locations)(https://clinicaltrials.gov/study-basics/how-to-read-study-record#contacts-and-locations)
+
+Study Contact
+
+**Name:** Omnia Esaam Abdelhady
+
+**Phone Number:**
+
+**Email:** [omniaesaam677@gmail.com](https://clinicaltrials.gov/study/NCT07209735/mailto:omniaesaam677@gmail.com?subject=NCT07209735%2C%20MINUTES-SHOCK-2025%2C%20Effectiveness%20of%20the%20MINUTES%20Bundle%20for%20Initial%2030-Minute%20Management%20of%20Undifferentiated%20Circulatory%20Shock%20in%20the%20Emergency%20Department)
+
+No location data
+
+Researchers look for people who fit a certain description, called eligibility criteria. Some examples of these criteria are a person's general health condition or prior treatments.
+
+For general information about clinical research, read[Learn About Studies(https://clinicaltrials.gov/study-basics/learn-about-studies)](https://clinicaltrials.gov/study-basics/learn-about-studies).
+
+Eligibility Criteria
+
+Description
+
+Inclusion Criteria:
+
+- 1\. Adults 18-65 years old
+  
+  2\. Clinical signs of circulatory shock:
+  
+  - SBP &lt;90 mmHg or MAP &lt;65 mmHg
+  - Signs of hypoperfusion (altered mental status, oliguria, elevated lactate) 3. No clear etiology of shock at time of triage
+
+Exclusion Criteria:
+
+- 1- Trauma-related shock 2- Known terminal illness- Transferred after prior resuscitation 4- Pregnant patients 5-Patients with cardiac arrest upon arrival
+
+Ages Eligible for Study
+
+Sexes Eligible for Study
+
+Accepts Healthy Volunteers
+
+This section provides details of the study plan, including how the study is designed and what the study is measuring.
+
+Design Details
+
+Arms and Interventions
+
+Participant Group/Arm Intervention/Treatment 
+
+Participant Group/Arm Intervention/Treatment
+
+- Participants in this arm will receive the structured MINUTES bundle during the first 30 minutes of shock management in the emergency department. The bundle includes: continuous monitoring, intravenous access and fluid resuscitation, early initiation of norepinephrine when indicated, point-of-care ultrasound assessment (cardiac, IVC, and lung ultrasound) to guide diagnosis and resuscitation, essential laboratory tests, early antibiotics if infection is suspected, and source control or stabilization measures.
+
+Participant Group/Arm Intervention/Treatment
+
+- Participants in this arm will receive the structured MINUTES bundle during the first 30 minutes of shock management in the emergency department. The bundle includes: continuous monitoring, intravenous access and fluid resuscitation, early initiation of norepinephrine when indicated, point-of-care ultrasound assessment (cardiac, IVC, and lung ultrasound) to guide diagnosis and resuscitation, essential laboratory tests, early antibiotics if infection is suspected, and source control or stabilization measures.
+
+Primary Outcome Measures
+
+| Outcome Measure | Measure Description | Time Frame |
+|---|---|---|
+| Shock reversal within 6 hours (MAP ≥65 mmHg without vasopressors + improved perfusion) |  | Min
+
+--- FUENTE WEB ---
+Título: A New Emergency Approach for Treating Sudden Dangerous Blood Pressure Drops - Clinical Trials Registry - ICH GCP
+URL: https://ichgcp.net/clinical-trials-registry/555661-effectiveness-of-the-minutes-bundle-for-initial-30-minute-management-of-undifferentiated-circulatory-shock-in-the-emergency-department
+Score: 0.6244648483101243
+
+Texto:
+[![ICHGCP](https://ichgcp.net/img/ichgcp_logo.png)](https://ichgcp.net)
+
+* [ICH GCP](https://ichgcp.net)
+* [US Clinical Trials Registry](https://ichgcp.net/clinical-trials-registry)
+* Clinical Trial NCT07209735
+
+# A New Emergency Approach for Treating Sudden Dangerous Blood Pressure Drops
+
+January 15, 2026 updated by: Omnia Esaam Abdelhady, [Assiut University](https://ichgcp.net/clinical-trials-registry/research/list?spons=Assiut%20University "List all studies sponsored by Assiut University")
+
+When someone arrives at the emergency department with dangerously low blood pressure and doctors can't immediately determine the cause, this medical emergency is called undifferentiated circulatory shock. This condition represents one of the most critical situations in emergency medicine because every minute counts when blood pressure drops too low to properly supply organs with oxygen and nutrients. Without rapid intervention, patients can quickly develop organ failure and face life-threatening complications.
+
+Currently, emergency physicians have established treatment guidelines for specific types of shock where the cause is known - such as septic shock from severe infections or cardiogenic shock from heart problems. However, when the underlying cause isn't immediately clear during those crucial first moments, medical teams must work rapidly without clear structured guidance for those initial critical 30 minutes often called the "golden half hour" of resuscitation.
+
+This clinical trial is testing a new organized approach called the MINUTES bundle, which provides emergency teams with a clear step-by-step process for managing undifferentiated shock during those vital first 30 minutes. The bundle includes: **M**aintaining ABCs (ensuring proper airway, breathing, and circulation), **IN**fusing necessary medications and fluids while **IN**vestigating basic laboratory tests, performing bedside **U**ltrasound imaging, **T**reating the underlying cause once identified, and working to **S**tabilize systemic perfusion throughout the body.
+
+For patients and families, understanding this research is important because it aims to standardize the initial emergency response when someone arrives with dangerously low blood pressure of unknown cause. The study will compare this new MINUTES bundle approach against current standard resuscitation practices to determine which method more effectively reverses shock within six hours. Shock reversal is measured by achieving stable blood pressure without needing supporting medications, along with improved signs that organs are receiving adequate blood flow.
+
+The research is particularly significant because it focuses on adult patients aged 18-65 who arrive at the emergency department with systolic blood pressure below 90 mmHg or mean arterial pressure below 65 mmHg, along with signs of poor blood flow to organs such as confusion, decreased urine output, or elevated lactate levels. The study excludes trauma-related shock, patients with known terminal illnesses, those transferred after prior resuscitation attempts, pregnant patients, and individuals who experience cardiac arrest upon arrival.
+
+This type of research represents the ongoing effort in emergency medicine to develop evidence-based protocols that can be consistently applied across different healthcare settings. By creating standardized approaches for time-sensitive conditions like undifferentiated shock, medical teams can provide more predictable and reliable care during critical situations. The potential benefits extend beyond individual patients to healthcare systems overall, as more effective early interventions may reduce complications, shorten hospital stays, and improve long-term recovery outcomes.
+
+For caregivers and family members, understanding that research continues to refine emergency response protocols can provide reassurance that medical science is constantly working to improve how life-threatening conditions are managed. Studies like this contribute to the collective knowledge that helps emergency departments worldwide provide better care during those crucial first moments when every decision and intervention counts significantly toward patient survival and recovery.
+
+The importance of this research field cannot be overstated, as circulatory shock represents a common pathway for many life-threatening conditions. By improving our understanding of how to best manage the initial phases of undifferentiated shock, we enhance our ability to save lives and prevent long-term complications. This study particularly matters because it addresses the reality that emergency physicians often must begin treatment before having complete diagnostic information, requiring protocols that are both comprehensive and adaptable to evolving clinical situations.
+
+[Read the full description of the study](https://ichgcp.net/clinical-trials-registry/NCT07209735)
+
+## Upcoming Clinical Trials
+
+* NCT07574437
+
+  Recruiting
+
+  [At-Home Bowel Stimulation](https://ichgcp.net/clinical-trials-registry/NCT07574437)
+
+  Post-Operative Ileus (POI)
+* NCT07574450
+
+  Not yet recruiting
+
+  [Taiwan ED Airway Quality Surveillance Registry (TEAR)](https://ichgcp.net/clinical-trials-registry/NCT07574450)
+
+  Airway Management | Emergency Department | Tracheal Intubation | Peri-intubation Adverse Events
+* NCT07574463
+
+  Not yet recruiting
+
+  [Adaptive Digital Exercise Rehabilitation for Children After CHD Surgery](https://ichgcp.net/clinical-trials-registry/NCT07574463)
+
+  Congenital Heart Disease in Children | Congenital Heart Disease (CHD)
+* NCT07574476
+
+  Not yet recruiting
+
+  [Fasting Time and Post-tonsillectomy Pain](https://ichgcp.net/clinical-trials-registry/NCT07574476)
+
+  Tonsillar Disorder
+* NCT07574489
+
+  Not yet recruiting
+
+  [Whole Versus Partial Gland Boost During Prostate SBRT](https://ichgcp.net/clinical-trials-registry/NCT07574489)
+
+  Prostate Cancer | Prostate Adenocarcinoma
+* NCT07574502
+
+  Not yet recruiting
+
+  [Transcutaneous Electr
+
+--- FUENTE WEB ---
+Título: Undifferentiated Shock: Approach to Diagnosis and Stabilization in ED. | RECAPEM
+URL: https://recapem.com/undifferentiated-shock-approach-to-diagnosis-and-stabilization-in-ed
+Score: 0.5997000084582372
+
+Texto:
+**1 December 2022, by Shahriar Lahouti. Last updated 3 August 2025.**
+
+![](https://recapem.com/wp-content/uploads/2025/08/Undifferentiated-Shock-300x288.png)
+
+**CONTENTS**
+
+# **Preface**
+
+[Preface]()
+
+Shock is the clinical expression of circulatory failure. It is defined as a state of systemic hypoperfusion causing inadequate oxygen delivery to the tissues to meet cellular metabolic needs, resulting in cellular and tissue hypoxia. The effects of shock are initially reversible, but it rapidly becomes irreversible, resulting in multiorgan failure (MOF) and death. In this post, the classification, etiologies, and approach to diagnosis and initial stabilization of undifferentiated shock are reviewed.
+
+# **General consideration**
+
+[General consideration]()
+
+**◾️Importance of early recognition of shock state**
+
+- The effects of shock are initially reversible, but can rapidly become irreversible, resulting in multiorgan failure (MOF) and death.
+- Early detection and intervention are critical for improving a patient’s chance of survival.
+
+**◾️Pitfalls of diagnosis and management of shock**
+
+- **Shock has no single definitive diagnostic marker.**
+  
+  - There is no standalone test that can definitively diagnose or exclude shock. For example,
+    
+    - Normal vital signs don’t guarantee stability. A patient may have normal blood pressure or mental status and still be in shock.
+    - Lactate isn’t everything. A normal lactate level does not exclude the presence of shock.
+- There is no standalone test that can definitively diagnose or exclude shock. For example,
+- **Heterogeneous presentation of shock**
+  
+  - The **clinical presentation of shock is highly variable** and influenced by severity, underlying etiology, and the patient’s physiologic reserve. Some key points:
+    
+    - Shock is *classically* associated with hypotension and low cardiac output, but it can also occur with normal or elevated blood pressure, and even increased cardiac output (e.g., early sepsis).
+    - ⎮⚠️ Shock is not synonymous with hypotension.
+  - Shock is
+  - **Multifactorial shock** is common.
+    
+    - For example, a patient with a pulmonary embolism (obstructive shock) who is also bleeding from the GI tract (hypovolemic shock).
+  - **Pre-existing conditions may cloud acute presentation**.
+    
+    - Many patients have complex medical backgrounds (e.g., chronic heart failure, CKD, cognitive impairment), which can obscure the acute picture.
+      
+      - For example, a patient with known severe systolic heart failure who now presents with fever and sepsis. Is the shock primarily cardiogenic or septic?
+      - ⎮💡**Reviewing archival data** (e.g., prior ECGs, echos) can help distinguish chronic vs. new pathology.
+  - Many patients have complex medical backgrounds (e.g., chronic heart failure, CKD, cognitive impairment), which can obscure the acute picture.
+  - **Several shock phenotypes overlap in appearance, especially in late stages**.
+    
+    - For instance, late-phase septic shock may mimic advanced cardiogenic shock.
+  - **Even with a full workup, shock may remain undifferentiated**.
+    
+    - ⎮💡When the cause of shock remains unclear, **sepsis** is the most likely culprit, until proven otherwise.
+  - ⎮💡When the cause of shock remains unclear,
+- The
+
+# **Diagnosis**
+
+[Diagnosis]()
+
+Recognition of shock requires *clinical judgment* based on *a constellation* of signs and symptoms augmented by [**bedside imaging**](#BED) and [**laboratory analysis**](#LAB).
+
+The diagnosis of shock should be **highly suspected** in the presence of **≥** 2 of the following features:
+
+**🟥 Hemodynamics**
+
+- **Hypotension** may be *absolute* (e.g., SBP &lt;90 mm Hg; MAP&lt;65 mm Hg), *relative* (e.g., a drop in SBP &gt;40 mm Hg), or profound (e.g., vasopressor-dependent).
+- **Tachycardia**. Tachycardia is an early compensatory mechanism in patients with shock.
+  
+  - It can be isolated or occur in association with hypotension.
+  - **Shock index (HR/SBP)** is a more helpful way to understand tachycardia within the context of blood pressure (in certain types of shock).
+    
+    - Shock index ***&gt; ~0.8*** suggests significant instability and possible shock [\*](https://pubmed.ncbi.nlm.nih.gov/25782337/).
+    - ⎮💡However, the shock index is not applicable in primarily bradycardia shock.
+  - Shock index
+- **Bradycardia**: Severe bradycardia (e.g., HR&lt; 30 bpm) should always raise concern for shock (even in normotensive patients).
+  
+  - Blood pressure can be maintained by compensatory systemic vasoconstriction, while cardiac output and perfusion may still be poor.
+- **Tachypnea.** It is an early compensatory mechanism in patients with shock and metabolic acidosis, specifically.
+  
+  - It is a useful tool to identify patients at risk of clinical deterioration, as evidenced by its incorporation into the [qSOFA score](#JH).
+- It is a useful tool to identify patients at risk of clinical deterioration, as evidenced by its incorporation into the
+
+**🟥 Oliguria:** A urine output **&lt;0.5 mL/kg/h** is worrisome for renal malperfusion [\*](https://pubmed.ncbi.nlm.nih.gov/28923988/).
+
+- Immediately following Foley catheter placement, the urine output won’t be known. In this situation, scanty and ***dark urine*** is worrisome.
+- Urine output should be monitored by Foley catheter placement early in the ED course, as an accurate estimation requires at least ***30 minutes*** of collection.
+  
+  - During early resuscitation, here are considerations for urine production (urine output, “UOP):
+    
+    - **Normal if  UOP &gt;1 mL/kg/h.**
+    - **Mildly reduced if UOP 0.5-1 mL/kg/h.**
+    - **Severely reduced if  UOP&lt; 0.5 mL/kg/h**.
+- During early resuscitation, here are considerations for urine production (urine output, “UOP):
+
+**🟥 Mental status changes.**
+
+- **New onset of change in baseline sensorium** *can be* a sign of shock state [\*](https://pubmed.ncbi.nlm.nih.gov/28923988/).
+  
+  - It is a continuum that begins with agitation, progresses to c
+
+--- FUENTE WEB ---
+Título: Undifferentiated Shock – Diagnosis and Treatment : Emergency Care BC
+URL: https://emergencycarebc.ca/clinical_resource/clinical-summary/undifferentiated-shock-diagnosis-and-treatment
+Score: 0.5829220962398193
+
+Texto:
+[![Logo](https://emergencycarebc.ca/wp-content/themes/emn/images/logo_ecbc.svg)](https://emergencycarebc.ca)
+
+MenuBack
+
+# POINT-OF-CARE EMERGENCY CLINICAL SUMMARY
+
+## Member Login
+
+![close-x-white](https://emergencycarebc.ca/wp-content/themes/emn/images/icons/icon-exit.svg)
+
+You must be a logged in member to see the content you clicked on.
+
+[![](https://emergencycarebc.ca/wp-content/themes/emn/images/global-symbols/reply-icon.svg)
+
+Go back](javascript:history.back();)
+
+## INDEX
+
+[![Logo](https://emergencycarebc.ca/wp-content/themes/emn/images/logo.svg)](https://emergencycarebc.ca)
+
+## Undifferentiated Shock – Diagnosis and Treatment
+
+Cardinal Presentations / Presenting Problems, Critical Care / Resuscitation
+
+Last Reviewed on Feb 17, 2022
+
+Read Disclaimer
+
+By  [Samantha Jang-Stewart](#),Kevin Choi
+
+## Context
+
+* Shock is a state of acute cardiocirculatory failure resulting in end-organ hypoxia and dysfunction.
+* Promptly recognizing and treating shock is important as it is associated with high mortality
+* Shock has many etiologies and is the final common pathway of death.
+* Approach to undifferentiated shock requires simultaneous resuscitation and investigation.
+
+![](https://www.bcemergencynetwork.ca/wp-content/uploads/2022/12/table-shock.jpg)
+
+Table 1 Categories of shock
+
+## Diagnostic Process
+
+Approach to undifferentiated shock
+
+1. Recognize shock.
+
+* No single clinical finding or investigation can rule in or rule out shock. Diagnosis is based on a combination of clinical findings.
+* Shock is commonly associated with hypotension, but it can also occur with normal blood pressure.
+* Shock red flags
+  + Ill appearance.
+  + Altered mental status.
+  + HR > 100, MAP < 65, SBP < 90, shock index (SI) > 0.8.
+  + RR > 20.
+  + Urine output < 0.5 ml/kg/h.
+  + Skin – cool peripheries, mottling, urticaria.
+  + Lactate > 4 mM/L or arterial base deficit < -4mEq/L.
+
+1. Primary survey (ABCDE)
+
+* **Airway**: assess airway patency.
+* **Breathing**: assess oxygenation and ventilation.
+  + Consider the need for intubation and mechanical ventilation. Minimize induction agents to avoid hemodynamic collapse.
+* **Circulation**: assess pulse, BP, telemetry, signs of obvious bleeding.
+  + Obtain large bore peripheral IV access. Obtain intraosseous access if peripheral IV access is difficult. Do not delay resuscitation for central line access.
+* **Disability**: assess for level of consciousness and signs of spinal cord injury.
+* **Exposure:** assess skin for urticaria, angioedema (signs of anaphylaxis).
+* **Rule out conditions requiring immediate intervention**: tension pneumothorax, massive hemothorax, cardiac tamponade, MI, significant arrhythmias, massive PE, anaphylaxis, hypovolemia.
+
+1. Initiate empiric resuscitation unless the cause of shock is clear and is rapidly reversed.
+
+* Fluid resuscitation.
+  + Fluid challenge with 300-500 ml of a crystalloid solution over 20-30 min. Repeat according to fluid responsiveness based on changes in BP, HR, urine output.
+  + Be cautious with excessive fluid administration, especially if suspecting cardiogenic shock or massive PE.
+  + Colloids like albumin are theoretically better intravascular volume expanders but there is no evidence of mortality benefit over crystalloids.
+
+* Consider vasoactive agents if hypotension persists (MAP <65) despite fluid resuscitation.
+  + Typical first line agent is norepinephrine with initial dose of 0.2 mcg/kg/min. Norepinephrine can initially be given through peripheral IV until central line access is available.
+  + Vasopressin and epinephrine infusions can be used as second-line agents for severe cases of shock.
+* Consider the use of inotropes if suspecting cardiogenic shock. Dobutamine is commonly used as a first line agent.
+* Start broad-spectrum antibiotics if suspecting sepsis. Early antibiotic therapy improves outcomes in sepsis.
+* Consider empiric corticosteroids for chronic steroid users or shock refractory to vasopressors and fluid resuscitation. Options include dexamethasone 6 mg IV or hydrocortisone 100 mg IV.
+* Sodium bicarbonate therapy for severe metabolic acidosis is commonly used but there is no evidence of mortality benefit.
+
+1. Secondary survey focused on determining the cause of shock.
+
+* History: trauma, infection, immunosuppression, corticosteroid use, exposure to allergen, chest pain, toxic ingestions.
+* Head to toe examination.
+* Point of care ultrasound (FAST, RUSH).
+  + Recent systematic review suggests ultrasound measurement of IVC is not a reliable indicator of volume status.
+* Suggested initial investigations.
+  + Blood tests: ABG, lactate, CBC, serum chemistry, LFT, troponin, BNP, coagulation studies.
+  + ECG – ACS.
+  + CXR – heart failure or pneumonia.
+  + CT scan depending on working differential.
+* Consider placing arterial line and/or central line.
+
+1. Reassess indicators of adequate hemodynamic support.
+
+* MAP > 65 with clinical signs of adequate tissue perfusion (mental status, skin appearance, urine output).
+* Decreasing serial lactate measurements.
+
+6. Transition to ICU.
+
+## Quality Of Evidence*?*
+
+![](https://emergencycarebc.ca/wp-content/themes/emn/images/global-symbols/close-x-white.svg)
+
+### High
+
+We are highly confident that the true effect lies close to that of the estimate of the effect. There is a wide range of studies included in the analyses with no major limitations, there is little variation between studies, and the summary estimate has a narrow confidence interval.
+
+### Moderate
+
+We consider that the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is substantially different. There are only a few studies and some have limitations but not major flaws, there are some variations between studies, or the confidence interval of the summary estimate is wide.
+
+### Low
+
+When the true effect may be substantially different from the estimate of the effect. The studies have major flaws, there is important variations between studies, of the confidence in
+
+--- FUENTE WEB ---
+Título: The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11270766
+Score: 0.572397870781862
+
+Texto:
+# The MINUTES bundle for the initial 30 min management of undifferentiated circulatory shock: an expert opinion
+
+Ahmed Hasanin, Filippo Sanfilippo, Martin W Dünser, Hassan M Ahmed, Laurent Zieleskiewicz, Sheila Nainan Myatra, Maha Mostafa
+
+International Journal of Emergency Medicine · 2024-07-25 · 17:96 · DOI: 10.1186/s12245-024-00660-y · PMID: 39054461 · PMCID: PMC11270766
+
+## Abstract
+
+Acute circulatory shock is a life-threatening emergency requiring an efficient and timely management plan, which varies according to shock etiology and pathophysiology. Specific guidelines have been developed for each type of shock; however, there is a need for a clear timeline to promptly implement initial life-saving interventions during the early phase of shock recognition and management. A simple, easily memorable bundle of interventions could facilitate standardized management with clear targets and specified timeline. The authors propose the “MINUTES” acronym which summarizes essential interventions which should be performed within the first 30 min following shock recognition. All the interventions in the MINUTES bundle are suitable for any patient with undifferentiated shock. In addition to the acronym, we suggest a timeline for each step, balancing the feasibility and urgency of each intervention. The MINUTES acronym includes seven sequential steps which should be performed in the first 30 min following shock recognition: Maintain “ABCs”, INfuse vasopressors and/or fluids (to support hemodynamic/perfusion) and INvestigate with simple blood tests, Ultrasound to detect the type of shock, Treat the underlying Etiology, and Stabilize organ perfusion.
+
+## Keywords
+
+Shock, Ultrasound, Vasopressors, Fluids, Norepinephrine, Hypotension, Congestion
+
+## Background
+
+Acute circulatory shock is a life-threatening and highly time-sensitive emergency [1]. For its acute nature, circulatory shock is usually managed by frontline physicians, who are, sometimes, of limited knowledge and experience. Moreover, they may work in limited resource settings. Hence, having a clear, timely, easily memorizable approach may facilitate their performance and finally improve patient’s management.
+
+According to the type of shock, clinical guidelines have been developed and are regularly updated to optimize patient’s management. Once the specific diagnosis of shock has been made, evidence-based management for each type (e.g., septic, hemorrhagic, cardiogenic shock) is well established by international guidelines [2–6]. However, it is critical to minimize the time between shock recognition and initiation of shock- or disease-specific therapies. Currently, specific recommendations for the management of shock due to any etiology in the initial few minutes are lacking.
+
+All physicians, especially junior staff, may benefit from a common pathway to manage patients with undifferentiated shock during the first minutes. Such a common pathway should be applicable to all patients, independently of what type of shock is subsequently diagnosed. In case of rapid clinical deterioration, it is widely accepted that provision of basic and advanced life support must be the first priority [7]. However, it is unclear how these first steps should be implemented, specifically regarding their timing and order.
+
+The aim of this review is to propose a simplified bundle for the initial management of patients with undifferentiated shock. Based on pathophysiological knowledge and scientific evidence, the expert panel suggests an acronym that could help acute care physicians in this task by applying a bundle of sequential interventions. The acronym “MINUTES” was intentionally selected to summarize not only the most important and initial actions but also to focus on the importance of a timely and sequential approach for the main supportive and diagnostic steps. We believe that under most circumstances, the bundle can be accomplished within the first 30 min after shock recognition.
+
+## Do the current guidelines cover the early phase of shock adequately?
+
+Despite the presence of dedicated guidelines for several types of shock, most of these represent recommendations in separate statements without specific order of interventions nor a timeframe for achieving each management step [2–6]. For instance, the Surviving Sepsis Campaign considers several interventions according to different sections (hemodynamic, infection, initial resuscitation, etc.), but a timely approach is not present for all interventions. Moreover, actions should be undertaken to stabilize the patient and decrease mortality and morbidity before the cause of shock is recognized.
+
+Indeed, several guidelines focus on the management of the cause of shock. A summary of the existing guidelines for different types of circulatory shock and the recommendations of its initial management is shown in Table 1. Considering the identified potential gap in clinically-oriented guidelines for the initial management of undifferentiated shock, the expert panel thinks that more attention is required towards common major supportive steps. We think that the proposed first management steps should be implemented independently from the cause of shock and before diagnosis is made, in order to reduce the period of “under-perfusion” and organ damage. Notably, the expert panel also suggests a timeframe for the accomplishment of each phase.
+
+**Table 1** · Guidelines for different types of circulatory shock and recommendations to be implemented within the first 30 min
+
+|  | Latest guidelines | Recommendations to be implemented within the first 30–60 min |
+|---|---|---|
+| Septic shock | Surviving sepsis campaign 2021 [2] | Measure lactate levels. Obtain blood cultures before administering antibiotics. Administer broad-spectrum antibiotics. Begin to rapidly administer 30 ml/kg crystalloid for hypotension or lactate ≥ 4 mmol/L. |
+| Cardiogenic shock | American Heart Association 2022 [3] | No specific timeline recommendations |
+| Hypo
+
+--- FUENTE WEB ---
+Título: Undifferentiated Shock: Early Recognition, Types & Emergency Management | Medflix
+URL: https://www.youtube.com/watch?v=GUf2-5xVf8M
+Score: 0.5617005077843423
+
+Texto:
+# Undifferentiated Shock: Early Recognition, Types & Emergency Management | Medflix
+
+Undifferentiated shock is a time-critical medical emergency where early recognition and appropriate resuscitation can be lifesaving. But how do you identify shock when the underlying cause is unclear—and even when blood pressure is normal?
+
+In this Medflix session, explore a practical clinical approach to recognising, differentiating and managing undifferentiated shock in emergency and critical care settings.
+
+Learn about:
+🚨 Early recognition of compensated, decompensated & refractory shock
+❤️ Differentiating hypovolemic, cardiogenic, distributive, obstructive & neurogenic shock
+🔍 Clinical assessment, investigations & haemodynamic evaluation
+🩺 Identifying shock mimics and recognising atypical presentations
+💉 Practical approaches to resuscitation and cause-specific management
+🫁 Clinical frameworks including HELM, VIP, MINUTES & focused ultrasound (FoCUS/RUSH)
+
+🎯 A must-watch for Emergency Physicians, Intensivists, Internal Medicine Physicians, Residents & Critical Care Clinicians.
+
+👉 Don’t forget to install Medflix for more such expert-led sessions
+🌐 www.medflix.app/app
+
+#UndifferentiatedShock #EmergencyMedicine #CriticalCare #ShockManagement #SepticShock #InternalMedicine #EmergencyCare #ClinicalApproach #MedicalEducation #Medflix
+
+- **Author:** Medflix App
+- **Channel:** <https://www.youtube.com/@MedflixApp>
+- **Subscribers:** 6.12K
+- **Published:** 2026-10-28
+- **View count:** 214 views
+
+## Transcript
+
+pats even he does not know when a patient is in shock or not only 20 two-thirds of the times he's right and when we look at shock we presume that it is always hypotension but that is not so and I'm going to take you through that and why why hypotension is not equal to shock it is a timesensitive emergency where every minute counts and if you delay your diagnosis and your management then you might lose organs and then finally the patient we are still dealing with a patient where I do not know what the type of shock is and I will give you the approach of rapid recognition and simultaneous resuscitation. Hello, thank you for tuning in. If you want to come back to this video later, just [music] tap on the like button. It will save it to your like videos so it's easier to find. And don't forget to hit on the bell icon to get notified whenever we drop new content. Stay curious, keep learning, and see [music] you on the next stage. Yes. Hello friends. Uh in the next 30 35 minutes I'm going to take you through uh the entire approach to a patient with undifferiated shock. And as you can see in this cartoon Mr. house who's usually very good with all the atypical presentations. Even he does not know when a patient is in shock or not. Only 20 twothirds of the times he's right. And when we look at shock, we presume that it is always hypotension, but that is not so. And I'm going to take you through that and why why hypotension is not equal to shock. And uh I've tried to put a cartoon here who probably looks like me. I I like beginning with quotes and Ludwick said that progress is only possible by passing from a state of undifferentiated wholeness to differentiation of parts and that's what our topic is and I would go a step further by saying differentiating undifferentiated shock is not a lost art and we need to use the science and the art to try and save the life of a patient. One of the biggest challenges for a physician in day-to-day life, in an emergency physician's life or a critical care physician's life, is a difficult airway, an acute desaturation, and most often an undifferentiated undiagnosed shock. The three wise men were asked, "When does life begin?" And they said, "At the moment of conception, at birth, when you get your driver's license." So, we need to ask the right questions. And my question here is what questions do I want answered to approach the undifferiated shock? And my three questions would be is this shock is it early or refractory? How fast can I differentiate the shock into its type? And how can I simultaneously resuscitate to keep this patient alive? So the objectives of my talk are going to be most important keep the patient alive till you can fathom what the problem is. Rapid recognition of the shock and its stages. Understanding the physiology and the types of shock. Ruling out mimics of shock. Resuscitate, evaluate and diagnose simultaneously. And that's very important. Manage undifferiated shock and that there are some pneumonics like helm VIP minutes and the rush pocus protocol which I will allure to very soon. identify the cause and the type of shock again and specify the treatment for the specific ideology of the shock. So I'm trying to uh take you through the entire thing and let's deep dive now. So what is shock? Shock is a state of acute circulatory failure that leads to inadequate tissue perusion causing cellular hypoxia. So basically I'm not going to uh be very philosoph this thing here physiological but we need to understand that the tissues are not getting perfused well and they are devoid of any oxygen and therefore there
+
+will be a buildup of the lactate and finally it leads to organ dysfunction. But what is important for us to understand in shock is it is a timesensitive emergency where every minute counts and if you delay your diagnosis and your management then you might lose organs and then finally the patient. It's very interesting to note how much tolerance to hypoxia the tissues have. So when a tissue is oxygen deprived the brain can only tolerate up to 3 minutes and 3 to 5 minutes onwards it becomes an irreversible brain damage. Whereas the heart and the liver may tolerate up to 15 minutes the kidneys again up to 15 minutes skeletal muscles up to one and a half hours and vascular smooth muscles up to one day. We should also not forget the reperfusion injury that the patient might have. So shock is not always hypotension and it is divided into three main categories a
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
