@@ -1,0 +1,645 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: high sensitivity troponin in acute coronary syndrome
+
+PAPERS RECUPERADOS DE PUBMED:
+--- PAPER PUBMED ---
+Título: Diagnosis and management of acute coronary syndrome in patients with chronic kidney disease.
+Revista: Indian heart journal
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43179933
+DOI: 10.1016/j.ihj.2026.11.526
+URL: https://pubmed.ncbi.nlm.nih.gov/43179933/
+
+Abstract:
+This joint position statement of the Cardiological Society of India (CSI) and the Indian Society of Nephrology (ISN) provides a practical, evidence-informed approach to the diagnosis and management of acute coronary syndrome (ACS) in patients with chronic kidney disease (CKD). Conventional cardiovascular risk factors, together with CKD-specific mechanisms such as secondary hyperparathyroidism, vascular calcification, chronic inflammation, oxidative stress and platelet dysfunction, contribute to the high burden of coronary artery disease (CAD) in this population. Atypical presentations, baseline electrocardiographic abnormalities and chronically elevated cardiac troponin concentrations can complicate the diagnosis of ACS. Management should follow the standard ACS framework, with appropriate modification according to CKD stage, bleeding risk, comorbidities and dialysis or transplant status. Primary percutaneous coronary intervention (PCI) remains the preferred reperfusion strategy for STEMI when timely PCI is available; fibrinolysis remains an option when timely PCI cannot be achieved and there are no contraindications. Invasive management should be considered in appropriately selected patients with NSTE-ACS, while the risks of bleeding and contrast-associated acute kidney injury (CA-AKI) should be actively addressed. Pharmacological therapy includes antiplatelet and anticoagulant agents, renin-angiotensin system blockers, statins, mineralocorticoid receptor antagonists and sodium-glucose cotransporter-2 inhibitors, with appropriate dose adjustment and monitoring according to renal function. Contrast-sparing strategies, including ultra-low-contrast angiography and intravascular imaging-guided zero-contrast PCI, may further reduce renal risk. This statement also highlights the need for multidisciplinary decision-making and further research, particularly in patients with advanced CKD and dialysis dependence, who remain underrepresented in randomised cardiovascular trials.
+
+--- PAPER PUBMED ---
+Título: Diagnostic Laboratory and Imaging Features Across Cardio Kidney Metabolic Syndrome Stages.
+Revista: International journal of molecular sciences
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43176363
+DOI: 10.1161/CIR.0000000000001273
+URL: https://pubmed.ncbi.nlm.nih.gov/43176363/
+
+Abstract:
+Cardiovascular-kidney-metabolic (CKM) syndrome encompasses interacting metabolic risk factors, chronic kidney disease, and cardiovascular disease. The same CKM stage can include heterogeneous patterns of cardiac and kidney involvement, making complementary laboratory and imaging assessment essential. This review examines established and emerging diagnostic tools across the CKM continuum. Estimated glomerular filtration rate and urine albumin-to-creatinine ratio remain the foundation of kidney assessment, with creatinine-cystatin C estimation or measured filtration used when greater precision is clinically relevant. Natriuretic peptides and high-sensitivity cardiac troponins can support recognition of pre-heart failure and myocardial injury, while echocardiography and selected cardiovascular imaging define structural, functional, and coronary phenotypes. Kidney imaging addresses disease cause, chronicity, obstruction, structural abnormalities, and selected cardiorenal complications. Novel molecular panels, urinary proteomics, vascular stiffness measures, and functional kidney MRI may improve phenotyping, but prognostic association should be distinguished from incremental predictive value and clinical benefit. Urinary sodium testing is discussed separately as a short-term management tool for assessing natriuretic response during acute decompensated heart failure, rather than as a biomarker for chronic CKM staging. Integrating validated measures according to clinical indication can improve organ-level characterization without implying routine advanced testing at every stage. Implementation of emerging tools requires external validation, assay and imaging standardization, cost-effectiveness assessment, and evidence of improved treatment decisions and patient outcomes.
+
+--- PAPER PUBMED ---
+Título: Recent advances in cardiovascular biomarker detection: Established and emerging biomarkers, detection technologies, and multi-marker strategies.
+Revista: Clinica chimica acta; international journal of clinical chemistry
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43119194
+DOI: 10.1016/j.cca.2026.123006
+URL: https://pubmed.ncbi.nlm.nih.gov/43119194/
+
+Abstract:
+Cardiovascular diseases (CVDs) caused 19.8 million deaths worldwide in 2022, accounting for approximately 32% of global deaths. Biomarkers support the assessment of acute coronary syndrome (ACS), myocardial injury, and heart failure (HF), but reflect different aspects of disease. Cardiac troponins indicate myocardial injury, while high-sensitivity cardiac troponin (hs-cTn) refers to assays for cardiac troponin rather than a separate biomarker. CK-MB and myoglobin have limited roles when hs-cTn is available, whereas natriuretic peptides remain established HF markers. This review examines clinical evidence published between 2023 and 2026 on emerging biomarkers, detection technologies, and multi-biomarker strategies for diagnosis, prognosis, and treatment monitoring. A meta-analysis of 11 studies involving 2413 participants reported an area under the curve (AUC) of 0.779 for circulating miR-21 in distinguishing ACS from non-ACS controls, although heterogeneity was high (I2 = 94.23%). In 244 hemodialysis patients with left ventricular ejection fraction ≥40%, adding galectin-3 to a clinical model increased the AUC for cardiovascular death or acute HF hospitalization from 0.678 to 0.735. In 751 patients with ACS, adding GDF-15 to the GRACE 2.0 score modestly increased the C-index for long-term mortality from 0.74 to 0.76. The technologies reviewed include immunoassays, electrochemical and optical biosensors, microfluidics, molecularly imprinted sensors, and mass spectrometry. Their clinical suitability depends not only on detection limits but also on sample matrix, measuring range, precision, interference, assay time, agreement with established methods, and validation in patient cohorts. Standardization, reproducibility, cost, and independent clinical validation remain barriers to routine use.
+
+--- PAPER PUBMED ---
+Título: Biomarkers for differential diagnosis of myocarditis, acute coronary syndrome, and sepsis-induced cardiomyopathy.
+Revista: Frontiers in cardiovascular medicine
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43005361
+DOI: 10.1007/s11936-019-0757-9
+URL: https://pubmed.ncbi.nlm.nih.gov/43005361/
+
+Abstract:
+Diagnosing acute myocardial injury remains a significant challenge in contemporary cardiovascular and critical care medicine. Myocarditis, acute coronary syndrome (ACS), and sepsis-induced cardiomyopathy (SICM) frequently present with overlapping features, chest pain, elevated cardiac biomarkers, and electrocardiographic abnormalities, yet require divergent management, making rapid and accurate etiological diagnosis essential for optimal patient outcomes. This narrative review synthesizes current evidence on the pathophysiology and biomarker signatures of myocarditis, ACS, and SICM, and examines how these signatures can be integrated into a practical diagnostic approach for the emergency department and intensive care unit. High-sensitivity cardiac troponin (hs-cTn) remains the central biomarker of acute myocardial injury, but its kinetics differ across the three conditions. A steep rise and fall in ACS, a sustained moderate elevation in myocarditis, and a gradual, severity-parallel course in sepsis. Among complementary biomarkers, C-reactive protein lacks specificity, whereas procalcitonin supports the recognition of bacterial sepsis in SICM, and natriuretic peptides reflect myocardial wall stress, disproportionately elevated relative to troponin in SICM. Emerging molecular biomarkers, circulating microRNAs (like miR-4763-3p and miR-155) and extracellular matrix remodeling markers, show promise for distinguishing inflammatory from ischemic myocardial injury, but remain investigational owing to the lack of standardized assays and practical constraints on acute bedside use. Therefore diagnosis rests on an integrated, multimodal assessment. The differential diagnosis of acute myocardial injury requires a systematic, biomarker-centered multimodal approach. Future research should prioritize the prospective validation of multi-biomarker panels and the development of rapid non-invasive tools to reduce reliance on emergency coronary angiography.
+
+--- PAPER PUBMED ---
+Título: Triple-rule-out computed tomography (CT) angiography revisited: selective contemporary use enabled by sequential acquisition and modern cardiovascular computed tomography (CT).
+Revista: Clinical radiology
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43002982
+DOI: 10.1016/j.crad.2026.107485
+URL: https://pubmed.ncbi.nlm.nih.gov/43002982/
+
+Abstract:
+Triple-rule-out computed tomography angiography (TRO-CTA) was introduced to evaluate acute coronary syndrome (ACS), pulmonary embolism (PE), and acute aortic syndrome (AAS) in a single emergency department (ED) examination. Early single-pass protocols were limited by compromise bolus timing, retrospective gating over a long z-axis, high radiation and iodine burden, and inconsistent coronary image quality, and routine use appropriately declined as dedicated coronary CT angiography (CCTA) and high-sensitivity troponin algorithms matured. A subset of patients nevertheless remains difficult to triage: older or multimorbid patients with overlapping symptoms, nonspecific troponin or D-dimer elevation, or limited access to subspecialty interpretation. Wide-detector and high-pitch acquisition, low-tube-voltage imaging, iterative and deep-learning reconstruction, and artificial intelligence (AI)-based motion correction have reduced the penalties that constrained early protocols, and sequential multiphase acquisition images each territory within its own enhancement window from one coordinated injection. This review reappraises TRO-CTA from a contemporary cardiovascular CT perspective. Dedicated coronary, pulmonary, or aortic CTA remains preferred when one diagnosis is dominant, and selective TRO-CTA is confined to stable patients with persistent diagnostic ambiguity after first-tier evaluation. For contemporary sequential multiphase TRO-CTA, evidence remains largely limited to single-center feasibility and image-quality studies; robust prospective comparative data on diagnostic timeliness, missed diagnoses, downstream testing, and clinical outcomes remain lacking. Value is additionally context-dependent, varying with ED case-mix, scanner platform, availability of expert interpretation, local disease prevalence, and access to staged reassessment. Contemporary TRO-CTA is therefore a selective, institution-calibrated option requiring explicit activation criteria, demonstrated coronary image quality, and prospective multicenter evaluation.
+
+--- PAPER PUBMED ---
+Título: Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis.
+Revista: Journal of the American College of Cardiology
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42949674
+DOI: 10.1016/j.jacc.2026.09.019
+URL: https://pubmed.ncbi.nlm.nih.gov/42949674/
+
+Abstract:
+High-sensitivity cardiac troponin (hs-cTn) assays have solved the problem of detecting myocardial injury and, in doing so, created the problem of classifying it. Abnormal troponin concentrations are now known to be common across a wide spectrum of cardiac and systemic disease, and the central challenge of contemporary practice is no longer whether myocardial injury can be detected, but whether it can be correctly classified. Misclassification occurs in both directions and with real consequence: nonischemic myocardial injury is frequently mislabeled as secondary myocardial infarction (MI), contributing to the overdiagnosis of MI, and chronic myocardial injury, which carries a risk of subsequent MI or cardiovascular death approaching that of primary MI, is routinely dismissed once infarction has been excluded. This narrative review argues that accurate classification cannot be delegated to an algorithm and instead requires integrated, context-aware interpretation grounded in 4 domains: 1) the analytical and biological properties of hs-cTnI and hs-cTnT, including assay-specific and sex-specific thresholds, clearance kinetics, and sources of analytical interference and false-positive results; 2) the capabilities and limitations of guideline-endorsed serial testing, including the European Society of Cardiology 0/1h and 0/2h algorithms, point-of-care platforms, and artificial intelligence-based decision support; 3) rigorous application of the Fifth Universal Definition of Myocardial Infarction, in particular the distinctions between myocardial injury, necrosis, and infarction, and between diagnosis and risk stratification; and 4) recognition of the non-acute coronary syndrome conditions-chronic kidney disease, heart failure, sepsis, tachyarrhythmias, pulmonary embolism, takotsubo syndrome, and others-in which troponin elevation is expected rather than anomalous. We provide explicit bedside guidance for the situations that clinicians find most difficult, including suspected secondary MI, the observe zone, and troponin elevation without a dynamic pattern. Finally, we review emerging understanding of troponin biology, clearance, proteolysis and fragmentation, macrotroponin, antitroponin autoantibodies, and extracellular vesicle-associated troponin, which may eventually allow the assay itself to carry more of the interpretive burden. Until then, that burden rests with the clinician.
+
+--- PAPER PUBMED ---
+Título: Occlusive Myocardial Infarction: A Practical Review of STEMI-Negative Coronary Occlusion in Acute Coronary Syndromes.
+Revista: Medicina (Kaunas, Lithuania)
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42942374
+DOI: 10.1016/j.jacadv.2025.102227
+URL: https://pubmed.ncbi.nlm.nih.gov/42942374/
+
+Abstract:
+ST-segment elevation myocardial infarction (STEMI) and non-ST-segment elevation myocardial infarction (NSTEMI) remain the dominant operational categories for acute coronary syndrome triage because they are simple, widely implemented, and closely linked to reperfusion pathways. However, diagnostic ST-segment elevation and acute coronary occlusion are not synonymous. A clinically important subgroup of patients classified as NSTEMI have total or near-total culprit-artery occlusion and may experience delayed angiography despite ongoing myocardial ischemia. This structured narrative review examines the rationale, evidence, electrocardiographic patterns, quantitative bedside criteria, and emerging technologies relevant to occlusion myocardial infarction (OMI), with particular emphasis on STEMI-negative coronary occlusion. Conventional STEMI criteria are highly specific but incompletely sensitive for acute coronary occlusion, particularly in posterior or circumflex infarction, early anterior occlusion, left bundle branch block, ventricular paced rhythm, and transient reperfusion. Recognition of OMI therefore requires integration of ECG morphology, reciprocal changes, serial ECG evolution, clinical presentation, troponin kinetics, and adjunctive imaging rather than reliance on ST-segment thresholds alone. Practical patterns include hyperacute T waves, the de Winter pattern, posterior OMI, modified Sgarbossa-positive conduction abnormalities, subtle anterior OMI, and selected high-risk ischemic patterns. Artificial intelligence may improve scalable detection of subtle occlusion patterns, although external validation, workflow integration, explainability, and prospective outcome studies remain necessary. Current evidence supports OMI as a promising complementary diagnostic framework rather than an established replacement for guideline-based STEMI/NSTEMI classification. Prospective implementation studies are required to determine whether OMI-guided pathways improve clinical outcomes without unacceptable false-positive catheterization-laboratory activation.
+
+--- PAPER PUBMED ---
+Título: Artificial Intelligence in Acute Coronary Syndromes: From Early Diagnosis to Culprit Lesion Characterization, Coronary Physiology, and Risk Stratification.
+Revista: Diagnostics (Basel, Switzerland)
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 42938268
+DOI: 10.1016/j.isci.2026.115026
+URL: https://pubmed.ncbi.nlm.nih.gov/42938268/
+
+Abstract:
+Artificial intelligence (AI) is being investigated across the acute coronary syndrome (ACS) care pathway, including early diagnosis, coronary lesion characterization, procedural guidance, and risk prediction. This comprehensive review examines the current evidence across the entire ACS trajectory, with particular emphasis on clinically actionable and interventional applications. AI-enabled electrocardiography (ECG) may improve detection of myocardial infarction, including occlusion myocardial infarction (OMI) that does not meet conventional STEMI criteria. Models combining clinical data and high-sensitivity troponin may improve early rule-out and rule-in. In coronary imaging, AI can quantify plaque characteristics and assist with the interpretation of OCT and IVUS, while image-derived physiology may help assess non-culprit lesions. However, better diagnostic accuracy does not necessarily translate into better revascularization decisions. AI-based models can also estimate post-ACS ischemic, bleeding, and mortality risk, although evidence that their use improves treatment or outcomes remains limited. The next priority is prospective evaluation of whether these tools improve decisions, workflow, and patient outcomes across diverse clinical settings.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: Safety and Efficacy of an Accelerated Troponin Protocol For Evaluation of ACS - REBEL EM - Emergency Medicine Blog
+URL: https://rebelem.com?p=21769
+Score: 0.767167
+
+Texto:
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2026/02/XOTB-REBELEM-three-quarter-banner-800x150%402x.png?fit=1600%2C300&ssl=1)
+
+#### 🔑 Key Points
+
+- 🏥**Multicenter Trial:** Stepped-wedged RCT performed across 9 emergency departments including 4 free-standing EDs
+- 👥**High Enrollment:** Very large sample size in both the standard care and accelerated protocol groups
+- ♥️**No increase in safe discharges:** An accelerated (0/1-hour) troponin protocol did not increase the proportion of patients who could be safely discharged from the emergency department.
+- 🟰 **Non-inferior to standard of care:** The accelerated protocol was noninferior to standard care with regards to death or MI and coronary revascularization procedures at 30 days.
+
+#### 💼Case
+
+A 52 year old woman with a history of hypertension presents to your emergency department (ED) with a complaint of chest pain intermittently for the past 1-2 days. The exam is unremarkable and chest pain is resolved in the emergency department. EKG shows some old nonspecific T-wave abnormalities, but no acute ST-segment changes. Her initial troponin is negative, and the rest of her labs are within normal limits. You’ve seen some literature supporting the safe discharge of similar patients after a negative one-hour repeat troponin. You wonder whether that would be a reasonable strategy for this patient.
+
+#### 📝 Introduction
+
+Over 20 million patients are evaluated in the United States each year for suspected myocardial infarction (MI), at a cost of $5-10 billion annually. Less than 5% of these patients have an acute coronary syndrome. Most institutions utilize a 0/3-hour protocol for serial troponin measurement, although some observational studies and randomized studies outside the US have suggested that 0/1-hour protocol may be a safe and effective way to manage these patients \[1,2,3]. This study was the first randomized controlled trial in the US comparing a 0/1-hour protocol to the standard 0/3-hour protocol, with regards to the proportion of patients that could be safely discharged and the comparative 30-day outcomes (death or MI).
+
+#### 🧾 Paper
+
+**Miller J, et al.** Rapid Acute Coronary Syndrome Evaluation Over One Hour With High-Sensitivity Cardiac Troponin I: A United States-Based Stepped-Wedge, Randomized Trial. *Ann Emerg Med*. 2024. PMID: [38888531](https://pubmed.ncbi.nlm.nih.gov/38888531/)
+
+#### ![🔙](https://s.w.org/images/core/emoji/17.0.2/svg/1f519.svg)Previously Covered On REBEL
+
+#### ⚙️ What They Did
+
+- Does an accelerated protocol with high-sensitivity cardiac troponins drawn at 0/1 hours result in a higher proportion of patients safely discharged from the ED (no 30-day death or MI), as compared to a 0/3-hour standard care protocol of serial troponin measurements?
+- And does this accelerated protocol result in a non-inferior outcome with regards to 30-day death or MI and coronary revascularization?
+
+<!--THE END-->
+
+- Prospective, stepped-wedge, randomized trial enrolling patients in nine ED’s in a single healthcare system in Michigan.
+
+|  |  |
+|---|---|
+| **Inclusion Criteria:** | **Exclusion Criteria**: |
+
+**Intervention Group:**
+
+Accelerated (0/1-hour) protocol
+
+**Comparator Group:**
+
+Standard care (0/3-hour) protocol
+
+|  |  |
+|---|---|
+| **Primary Outcome:** | **Secondary Outcomes:** |
+
+**Other Outcome:**
+
+- Investigators also performed a sensitivity analysis on the primary endpoint, including only patients without coronavirus disease 2019 (COVID-19) infection.
+
+#### 📈 Results:
+
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2026/10/Accelerated-Troponin-Results.jpg?resize=900%2C506&ssl=1)
+
+#### 💥 Critical Results
+
+![](https://i0.wp.com/rebelem.com/wp-content/uploads/2026/10/Accelerated-Troponin-Critical-Results.jpg?resize=900%2C506&ssl=1)
+
+- Primary outcome – the study did not meet its primary endpoint as the accelerated protocol was not superior to standard care in the proportion of patients who were safely discharged from the ED.
+- The upper limit of absolute risk difference in safety outcomes (death/MI) was within the prespecified 0.5% noninferiority margin. This confirmed that the accelerated protocol was not inferior to standard care regarding 30-day death/MI in patients not admitted to the hospital. There was no significant difference between the groups in death/MI or revascularization procedures.
+
+#### 💪🏽 Strengths
+
+- **Randomized Controlled Trial:** the first US randomized controlled trial to compare the safety and effectiveness of the 0/1-hour (accelerated) protocol compared to 0/3-hour (standard care) protocol with a high-sensitivity troponin I (hs-cTnI) assay. It confirms the findings of the RAPID-TnT trial (Chew et al, 2019) \[4] and others, supporting the use of an accelerated protocol.
+- **Multiple Centers:** 9 emergency departments (EDs), including four free-standing EDs, which have not been included in many clinical trials.
+- **Large, diverse sample size:** enrolled 32,609 patients over the course of less than 9 months, far exceeding the RAPID-TnT trial in Australia. A majority of patients (&gt;51%) did not present with either chest pain or shortness of breath, mirroring the broad use of troponin testing in the United States.
+- **Tables and Figures:** clearly defining their standard and accelerated protocols, and the cluster allocation in the stepped-wedge study design.
+- **Comparison:** compared their findings to the well-known RAPID-TnT trial, though that trial utilized Troponin-T (hs-cTnT), as opposed to Troponin-I (hs-cTnI) used in this trial.
+- **Demographics:** The standard protocol had 22.6% Black patients, and the accelerated protocol had 33.2% Black patients enrolled. This population is often underrepresented in clinical trials, and this study provides further background on their health needs.
+- **Efficiency:** This trial adds to the body of literature supporting the safety and efficacy of an accelerated 0/1-hour protocol for the disposition of patients evaluated for possible ACS, compared to t
+
+--- FUENTE WEB ---
+Título: High Sensitivity Troponin — Maimonides Emergency Medicine Residency
+URL: https://www.maimonidesem.org/blog/high-sensitivity-troponin
+Score: 0.7466294263004153
+
+Texto:
+Today I will be discussing the high sensitivity troponin test for diagnosing acute coronary syndrome in the emergency department. Many emergency departments nationwide (and worldwide) have transitioned towards using high-sensitivity troponins. It is crucial to understand the test, benefits compared to standard troponin, use, and interpretation.
+
+**High Sensitivity Troponin vs. Standard Troponin for Detection of ACS**
+
+- High sensitivity troponin recommended by the
+  
+  [American College of Cardiology (ACC) in 2022](https://www.jacc.org/doi/10.1016/j.jacc.2022.08.750) as gold standard for use in diagnosing ACS in the emergency department. Plethora of evidence demonstrating high sensitivity troponin's ability to detect:
+  
+  - A greater number of MIs within 30 days (without change in mortality rate)
+  
+  <!--THE END-->
+  
+  - Lower concentrations of troponin compared to standard troponin (mild/subclinical injury)
+  - ACS earlier in course, often 1-3 hours after myocardial injury
+
+**Use of High Sensitivity Troponin in the ED**
+
+- Recommended use in patients with symptoms concerning for ACS in the ED:
+
+<!--THE END-->
+
+1. Obtain high-sensitivity troponin
+2. rapid rule-out of ACS with a non-ischemic ECG and either 1) one very low troponin result (depending on onset time of chest pain &gt;3hrs) OR 2) very low change between two consecutive troponins (aka low delta troponin)
+
+<!--THE END-->
+
+- Below is an algorithm from
+  
+  [Ali-EM](https://www.aliem.com/high-sensitivity-cardiac-troponins-chest-pain-evaluation-2022-acc-pathway/) for recommended use. Troponins are recommended by the AHA/ACC to be trended every 3 hours, if trending is clinically indicated. Protocols are institution-specific.
+
+![](https://images.squarespace-cdn.com/content/v1/5b8645f7266c07b084eb29c7/219f4733-2e32-4be3-82c7-bcd13d20b7b8/HST+algorithm.png)
+
+**Interpretation of High-Sensitivity Troponin**
+
+- Normal values vary based on type of high sensitivity troponin (institution-specific) and sex:
+  
+  - High Sensitivity Troponin I (hs-TnI) Males: &lt;20 ng/L and Females: &lt;15 ng/L
+  - High Sensitivity Troponin T (hs-TnT) Males: &lt;14 ng/L and Females: &lt;9 ng/L
+- Limitations
+  
+  - Because high sensitivity troponin tests detect lower troponin levels, there are more likely to be false positives for ACS detection (especially in chronic illness / stress / stable CAD / HF / CKD). This may result in unnecessary testing and invasive measures. Further clinical trials are required to guide clinical-decision making in these situations. Troponins should only be ordered when clinically relevant, and should be carefully interpreted based on clinical context.
+
+--- FUENTE WEB ---
+Título: (PDF) Effectiveness of Point-of-Care High-Sensitivity Troponin Testing in the Emergency Department: A Randomized Controlled Trial
+URL: https://www.researchgate.net/publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial
+Score: 0.7431139743396501
+
+Texto:
+ArticlePDF Available
+
+# Effectiveness of Point-of-Care High-Sensitivity Troponin Testing in the Emergency Department: A Randomized Controlled Trial
+
+* April 2025
+* [Annals of Emergency Medicine](journal/Annals-of-Emergency-Medicine-0196-0644) 86(2)
+
+DOI:[10.1016/j.annemergmed.2025.03.005](https://doi.org/10.1016/j.annemergmed.2025.03.005)
+
+* License
+* [CC BY 4.0](https://www.researchgate.net/deref/https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F)
+
+[Viola I L Thulin](scientific-contributions/Viola-I-L-Thulin-2309969936)
+
+[Viola I L Thulin](scientific-contributions/Viola-I-L-Thulin-2309969936)
+
+* This person is not on ResearchGate, or hasn't claimed this research yet.
+
+[Silje M F Jordalen](scientific-contributions/Silje-Marie-Farestveit-Jordalen-2257325071)
+
+[Silje M F Jordalen](scientific-contributions/Silje-Marie-Farestveit-Jordalen-2257325071)
+
+* This person is not on ResearchGate, or hasn't claimed this research yet.
+
+[Gard M.S. Myrmel](profile/Gard-Myrmel)
+
+* [Haukeland University Hospital](https://www.researchgate.net/institution/Haukeland_University_Hospital)
+
+[Ole Christian Lekven](scientific-contributions/Ole-Christian-Lekven-2239224373)
+
+[Ole Christian Lekven](scientific-contributions/Ole-Christian-Lekven-2239224373)
+
+* This person is not on ResearchGate, or hasn't claimed this research yet.
+
+Show all 16 authorsHide
+
+[Download full-text PDF](https://www.researchgate.net/profile/Paul-Collinson-2/publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial/links/6814a73c60241d51402182a1/Effectiveness-of-Point-of-Care-High-Sensitivity-Troponin-Testing-in-the-Emergency-Department-A-Randomized-Controlled-Trial.pdf)
+
+[Read full-text](publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial#read)
+
+[Download citation](https://www.researchgate.net/publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial/citation/download)
+
+---
+
+[Read full-text](publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial#read)[Download citation](https://www.researchgate.net/publication/390640274_Effectiveness_of_Point-of-Care_High-Sensitivity_Troponin_Testing_in_the_Emergency_Department_A_Randomized_Controlled_Trial/citation/download)
+
+[Illustration of laboratory assays, turnaround time, and diagnostic rules.](https://www.researchgate.net/figure/llustration-of-laboratory-assays-turnaround-time-and-diagnostic-rules_fig1_390640274)
+
+[Baseline characteristics and adjudicated index diagnosis.
+
+…](https://www.researchgate.net/figure/Baseline-characteristics-and-adjudicated-index-diagnosis_tbl1_390640274)
+
+[…](https://www.researchgate.net/figure/Continued_tbl2_390640274)
+
+Figures - uploaded by [Paul O Collinson](profile/Paul-Collinson-2)
+
+Author content
+
+All figure content in this area was uploaded by Paul O Collinson
+
+Content may be subject to copyright.
+
+**Discover the world's research**
+
+* 25+ million members
+* 160+ million publication pages
+* 2.3+ billion citations
+
+[Join for free](signup.SignUp.html)
+
+Content uploaded by [Paul O Collinson](profile/Paul-Collinson-2)
+
+Author content
+
+All content in this area was uploaded by Paul O Collinson on May 02, 2025
+
+Content may be subject to copyright.
+
+Effectiveness of Point-of-Care High-Sensitivity
+
+Troponin Testing in the Emergency Department: A
+
+Randomized Controlled Trial
+
+Viola I. L. Thulin, MD; Silje M. F. Jordalen, MD; Gard M. S. Myrmel, MD; Ole Christian Lekven, MD; Jeyaseelan Krishnapillai, MD;
+
+Ole Thomas Steiro, MD, PhD; Richard Body, MD, PhD; Paul Collinson, MD; Fred S. Apple, PhD; Louise Cullen, MD, PhD;
+
+Tone M. Norekvål, PhD; Torbjørn Wisløff, MSc, PhD; Kjell Vikenes, MD, PhD; Rune O. Bjørneklett, MD, PhD;
+
+Torbjørn Omland, MD, PhD; Kristin M. Aakre, MD, PhD\*
+
+\*Corresponding Author. E-mail: Kristin.moberg.aakre@helse-bergen.no.
+
+Study objective: To compare the effectiveness of high-sensitivity cardiac troponin (hs-cTn) point-of-care testing to central
+
+laboratory hs-cTn measurements when investigating patients presenting to the emergency department (ED) with symptoms of
+
+acute coronary syndrome.
+
+Methods: The WESTCOR point-of-care study was a single-center prospective randomized controlled trial where we randomized
+
+patients presenting with possible acute coronary syndrome in a 1:1 fashion to receive either 0/1-hour centralized hs-cTnT
+
+measurements (control) or 0/1-hour point-of-care hs-cTnI testing (intervention). We deﬁned length of stay (LOS) in the ED as the
+
+primary endpoint and the minimum clinically meaningful difference as 15 minutes.
+
+Results: We included 1,494 patients in the ﬁnal analysis, 728 in the point-of-care group, and 766 in the control group. The
+
+median (interquartile range) age was 61 (22) years, and 635 (42.5%) were women. Median LOS in the ED was 174 (95%
+
+conﬁdence interval [CI] 167 to 181) and 180 (95% CI 175 to 189) minutes in the point-of-care and control group, respectively,
+
+resulting in a reduction in median LOS of 6 minutes (95% CI 4 to 17). Acute myocardial infarction, death, or acute
+
+revascularization occurred in 83/728 (11.4%) of point-of-care and 72/766 (9.4%) of control patients.
+
+Conclusions: We found that implementing point-of-care hs-cTnI testing in the ED with a 0/1-hour diagnostic algorithm did not
+
+lead to a clinically meaningful reduction in ED LOS. We observed no difference in the incidence of myocardial infarction, acute
+
+coronary revascularization, or death during 30 days follow-up. [Ann Emerg Med. 2025;-:1-12.]
+
+Please see page XX for the Editor’s Capsule Summary of this article.
+
+Keywords: Accelerated diagnostic protocol, Chest pain, Cardiac biomarkers, Acute coronary syndrome, Emergency department crowding.
+
+0196-0644/$-see front matter
+
+Copyright © 2
+
+--- FUENTE WEB ---
+Título: Assessing modified HEART scores with high-sensitivity troponin for low-risk chest pain in the emergency department | Internal and Emergency Medicine | Springer Nature Link
+URL: https://link.springer.com/article/10.1007/s11739-024-03845-8
+Score: 0.7222192490933187
+
+Texto:
+## Abstract
+
+The accuracy of using HEART (history, electrocardiogram, age, risk factors, and troponin) scores with high-sensitivity cardiac troponin (hs-cTn) to risk stratify emergency department (ED) chest pain patients remains uncertain. We aim to compare the performance accuracy of determining major adverse cardiac event (MACE) among three modified HEART (mHEART) scores with the use of hs-cTn to risk stratify ED chest pain patients. This retrospective single-center observational study included ED patients with suspected acute coronary syndrome who had HEAR scores calculated and at least one hs-cTnI result. Various hs-cTnI parameters, including 99th percentile upper reference limit (URL, i.e., positive, ≥ 53 ng/l for females and ≥ 78 ng/l for males), limit of quantitation (LoQ, i.e., negative: &lt; 20 ng/l), and limit of detection (LoD, &lt; 3 ng/l), were used to calculate a troponin score (T-score). Patients with a T-score of 0 or mHEART score of 0–3 were considered low risk. The study compared the accuracy of different mHEART scores in predicting 30-day and 180-day MACE outcomes. A total of 10,495 patients were included, with 337 (3.21%) and 647 (6.16%) experiencing 30-day and 180-day MACE. The 30-day MACE rates were 0.53%, 1.37%, and 2.00% for patients whose hs-cTnI was beyond the cutoffs of LoD, LoQ, and URL, respectively. However, when low risk was defined as an mHEART score of 0–3, the 30-day MACE rates ranged from 0.33 to 0.62% across different mHEART scores. The mHEART score for risk stratification of low-risk chest pain patients shows acceptable accuracy in predicting MACE outcomes.
+
+### Similar content being viewed by others
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3Aplaceholder%2Fimages/placeholder-figure-springernature.png)![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1186%2Fs12245-020-00300-1/MediaObjects/12245_2020_300_Fig1_HTML.png)![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs11739-017-1743-4/MediaObjects/11739_2017_1743_Fig1_HTML.gif)
+
+## Data availability
+
+The datasets generated and analyzed during the current study are available from the corresponding author on reasonable request.
+
+## References
+
+01. Laureano-Phillips J, Robinson RD, Aryal S et al (2019) HEART score risk stratification of low-risk chest pain patients in the emergency department: a systematic review and meta-analysis. Ann Emerg Med 74(2):187–203.
+    
+    [https://doi.org/10.1016/j.annemergmed.2018.12.010](https://doi.org/10.1016/j.annemergmed.2018.12.010)
+02. Mahler SA, Riley RF, Hiestand BC et al (2015) The HEART Pathway randomized trial: identifying emergency department patients with acute chest pain for early discharge. Circ Cardiovasc Qual Outcomes 8(2):195–203.
+    
+    [https://doi.org/10.1161/CIRCOUTCOMES.114.001384](https://doi.org/10.1161/CIRCOUTCOMES.114.001384)
+03. Stopyra JP, Snavely AC, Lenoir KM et al (2020) HEART pathway implementation safely reduces hospitalizations at one year in patients with acute chest pain. Ann Emerg Med 76(5):555–565.
+    
+    [https://doi.org/10.1016/j.annemergmed.2020.05.035](https://doi.org/10.1016/j.annemergmed.2020.05.035)
+04. Brady W, de Souza K (2018) The HEART score: a guide to its application in the emergency department. Turk J Emerg Med 18(2):47–51.
+    
+    [https://doi.org/10.1016/j.tjem.2018.04.004](https://doi.org/10.1016/j.tjem.2018.04.004)
+05. Six AJ, Backus BE, Kelder JC (2008) Chest pain in the emergency room: value of the HEART score. Neth Heart J 16(6):191–196.
+    
+    [https://doi.org/10.1007/BF03086144](https://doi.org/10.1007/BF03086144)
+06. Chew DP, Lambrakis K, Blyth A et al (2019) A Randomized trial of a 1-hour troponin T protocol in suspected acute coronary syndromes: the rapid assessment of possible acute coronary syndrome in the emergency department with high-sensitivity troponin T study (RAPID-TnT). Circulation 140(19):1543–1556.
+    
+    [https://doi.org/10.1161/CIRCULATIONAHA.119.042891](https://doi.org/10.1161/CIRCULATIONAHA.119.042891)
+07. Mahler SA, Ashburn NP, Paradee BE, Stopyra JP, O’Neill JC, Snavely AC (2024) Safety and effectiveness of the high-sensitivity cardiac troponin HEART pathway in patients with possible acute coronary syndrome. Circ Cardiovasc Qual Outcomes 17(3):e010270.
+    
+    [https://doi.org/10.1161/CIRCOUTCOMES.123.010270](https://doi.org/10.1161/CIRCOUTCOMES.123.010270)
+08. Ma CP, Wang X, Wang QS, Liu XL, He XN, Nie SP (2016) A modified HEART risk score in chest pain patients with suspected non-ST-segment elevation acute coronary syndrome. J Geriatr Cardiol 13(1):64–69.
+    
+    [https://doi.org/10.11909/j.issn.1671-5411.2016.01.013](https://doi.org/10.11909/j.issn.1671-5411.2016.01.013)
+09. Apple FS, Sandoval Y, Jaffe AS, Ordonez-Llanos J (2017) Bio-Markers ITFoCAoC. Cardiac troponin assays: guide to understanding analytical characteristics and their impact on clinical care. Clin Chem 63(1):73–81.
+    
+    [https://doi.org/10.1373/clinchem.2016.255109](https://doi.org/10.1373/clinchem.2016.255109)
+10. Chapman AR, Anand A, Boeddinghaus J et al (2017) Comparison of the efficacy and safety of early rule-out pathways for acute myocardial infarction. Circulation 135(17):1586–1596.
+    
+    [https://doi.org/10.1161/CIRCULATIONAHA.116.025021](https://doi.org/10.1161/CIRCULATIONAHA.116.025021)
+11. Morrow DA (2017) Clinician’s guide to early rule-out strategies with high-sensitivity cardiac troponin. Circulation 135(17):1612–1616.
+    
+    [https://doi.org/10.1161/CIRCULATIONAHA.117.026717](https://doi.org/10.1161/CIRCULATIONAHA.117.026717)
+12. Alkhalaileh H, Wei R, Cordero Rivera A et al (2024) Evaluation of age and sex differences in contemporary versus high-sensitivity troponin I measurement in hospitalized patients. J Clin Med.
+    
+    [https://doi.org/10.3390/jcm13082428](https://doi.org/10.3390/jcm13082428)
+13. Sajeed SM, De Dios MP, Ong DWJ, Punyadasa AC (2020) Performance of the modified HEART score in 
+
+--- FUENTE WEB ---
+Título: Martin Than
+URL: https://orcid.org/0000-0001-9399-5227
+Score: 0.7191598956408665
+
+Texto:
+# Martin Than
+
+- **ORCID iD:** [0000-0001-9399-5227](https://orcid.org/0000-0001-9399-5227)
+- **Websites:** <http://www.scopus.com>
+- **Other IDs:** Scopus Author ID: 9740810600
+
+## Works (223)
+
+- [ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial](https://doi.org/10.1161/circulationaha.126.080866). Circulation, 2026-12-08. DOI: 10.1161/CIRCULATIONAHA.126.080866
+- [Troponin Thresholds for Risk Stratification of Chest Pain Patients Presenting to the Emergency Department: Alternatives to the 99th Percentile](https://doi.org/10.1093/clinchem/hvag139). Clinical Chemistry, 2026-11-02. DOI: 10.1093/clinchem/hvag139
+- [Analytical Verification of a Point-of-Care High-Sensitivity Troponin I Assay](https://doi.org/10.1093/jalm/jfag143). The Journal of Applied Laboratory Medicine, 2026-09-22. DOI: 10.1093/jalm/jfag143
+- [Improving Care by FAster risk-STratification through use of high sensitivity point-of-care troponin in patients presenting with possible acute coronary syndrome in the EmeRgency department (ICare-FASTER): a stepped-wedge cluster randomized trial](https://doi.org/10.64898/2026.04.21.26351433). 2026-04-23. DOI: 10.64898/2026.04.21.26351433
+- [Analytical Verification of a Point-of-Care High-Sensitivity Troponin I Assay](https://doi.org/10.1093/jalm/jfaf181). The Journal of Applied Laboratory Medicine, 2026-03-05. DOI: 10.1093/jalm/jfaf181
+- [Potential impact of a point-of-care high-sensitivity cardiac troponin assay on emergency department length of stay and patient disposition: findings from a cardiac emergency department](https://doi.org/10.1136/emermed-2025-214985). Emergency Medicine Journal, 2026-01. DOI: 10.1136/emermed-2025-214985
+- [Improving Care with the First measurement of high-sensitivity troponin T (ICare-FirsT) to enable early rule out and reduce length of stay: a diagnostic and observational study](https://doi.org/10.1136/emermed-2024-214754). Emergency Medicine Journal, 2025-09. DOI: 10.1136/emermed-2024-214754
+- [Response to: Clinical Reflections on the Impact of High‐Sensitivity Troponin I Assay Changes on Emergency Department Diagnosis and Disposition](https://doi.org/10.1111/1742-6723.70079). Emergency Medicine Australasia, 2025-06. DOI: 10.1111/1742-6723.70079
+- [Effect of change of high‐sensitivity troponin I assay on emergency department diagnosis and disposition of patients with possible acute coronary syndrome](https://doi.org/10.1111/1742-6723.70022). Emergency Medicine Australasia, 2025-04. DOI: 10.1111/1742-6723.70022
+- [Evidence-based medicine and the cardiac troponin 99th percentile for the diagnosis of acute myocardial infarction](https://doi.org/10.1093/ehjacc/zuaf007). European Heart Journal: Acute Cardiovascular Care, 2025-03-22. DOI: 10.1093/ehjacc/zuaf007
+- [Analytical verification of the Atellica VTLi point of care high sensitivity troponin I assay](https://doi.org/10.1515/cclm-2024-0312). Clinical Chemistry and Laboratory Medicine (CCLM), 2025-01-29. DOI: 10.1515/cclm-2024-0312
+- [Attitudes towards artificial intelligence in emergency medicine](https://doi.org/10.1111/1742-6723.14345). EMA - Emergency Medicine Australasia, 2024. DOI: 10.1111/1742-6723.14345
+- [Derivation and Validation of Thresholds Using Synthetic Data Methods for Single-Test Screening of Emergency Department Patients with Possible Acute Myocardial Infarction Using a Point-of-Care Troponin Assay](https://doi.org/10.1093/jalm/jfae001). Journal of Applied Laboratory Medicine, 2024. DOI: 10.1093/jalm/jfae001
+- [Determination of a whole-blood single-test low-risk threshold for a point-of-care high-sensitivity troponin assay](https://doi.org/10.1136/emermed-2023-213689). Emergency Medicine Journal, 2024. DOI: 10.1136/emermed-2023-213689
+- [Determination of Clinically Acceptable Analytical Variation of Cardiac Troponin at Decision Thresholds](https://doi.org/10.1093/clinchem/hvae059). Clinical Chemistry, 2024. DOI: 10.1093/clinchem/hvae059
+- [External validation of a rapid algorithm using high-sensitivity troponin assay results for evaluating patients with suspected acute myocardial infarction](https://doi.org/10.1136/emermed-2023-213539). Emergency Medicine Journal, 2024. DOI: 10.1136/emermed-2023-213539
+- [Making the most of what we have: What does the future hold for Emergency Department data?](https://doi.org/10.1111/1742-6723.14475). EMA - Emergency Medicine Australasia, 2024. DOI: 10.1111/1742-6723.14475
+- [Point-of-care high-sensitivity cardiac troponin in suspected acute myocardial infarction assessed at baseline and 2 h](https://doi.org/10.1093/eurheartj/ehae343). European Heart Journal, 2024. DOI: 10.1093/eurheartj/ehae343
+- [Protocol for Improving Care by FAster risk-STratification through use of high sensitivity point-of-care troponin in patients presenting with possible acute coronary syndrome in the EmeRgency department (ICare-FASTER): a stepped-wedge cluster randomised quality improvement initiative](https://doi.org/10.1136/bmjopen-2023-083752). BMJ Open, 2024. DOI: 10.1136/bmjopen-2023-083752
+- [Emergency department use of a high-sensitivity point-of-care troponin assay reduces length of stay: an implementation study preliminary report](https://doi.org/10.1093/ehjacc/zuae114). European Heart Journal: Acute Cardiovascular Care, 2024-12-24. DOI: 10.1093/ehjacc/zuae114
+- [Updated guidelines for SSTIs: sensible recommendations for greater consistency](https://doi.org/10.1007/s43678-024-00770-9). Canadian Journal of Emergency Medicine, 2024-09. DOI: 10.1007/s43678-024-00770-9
+- [Analytic Result Variation for High-Sensitivity Cardiac Troponin: Interpretation and Consequences](https://doi.org/10.1016/j.cjca.2023.04.013). Canadian Journal of Cardiology, 2023. DOI: 10.1016/j.cjca.2023.04.013
+- [Clinical Utility of D-Dimer for Rule-Out or Rule-In of Venous Thromboembolism in Syncope](ht
+
+--- FUENTE WEB ---
+Título: High-Sensitivity Cardiac Troponin and the 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guidelines for the Evaluation and Diagnosis of Acute Chest Pain
+URL: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678
+Score: 0.7181813917769206
+
+Texto:
+[Skip to main content](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#main)
+
+[Advertisement](https://www.ahajournals.org/action/clickThrough?id=501065&url=%2Fadvertising-disclaimer&loc=%2Fdoi%2F10.1161%2FCIRCULATIONAHA.122.059678&pubId=41707835&placeholderId=501029&productId=501016 "ad disclaimer")
+
+*   [Become a member](http://professional.heart.org/professional/membership/membership-tiers.jsp)
+*   [Volunteer](http://professional.heart.org/professional/registration/volunteerForm.jsp)
+*   [Donate](https://mygiving.heart.org/-/XZTZBDFD?s_src=20U2W1UEMG&s_subsrc=ahajournals_top_donate_button)
+
+![Image 1: AHA Logo](https://www.ahajournals.org/pb-assets/images/icons/AHA_HT_RGB-1711480382163.svg)
+
+[![Image 2: Go to homepage](https://www.ahajournals.org/pb-assets/images/logo-publisher-white-1696767979407.svg)](https://www.ahajournals.org/ "Go to homepage")
+
+*   [Journals](https://www.ahajournals.org/action/showPublications)
+*   [Browse](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#)[Collections](https://www.ahajournals.org/collections)[Guideline Hub](https://www.ahajournals.org/guidelines)[Browse Subjects](https://www.ahajournals.org/subjects)[AHA Journal Podcasts](https://www.ahajournals.org/podcasts)[Trend Watch](https://www.ahajournals.org/trend-watch)  
+*   [Resources](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#)[CME](https://www.ahajournals.org/cme)[AHA Journals @ Meetings](https://www.ahajournals.org/meetings)[Journal Metrics](https://www.ahajournals.org/metrics)[Early Career Resources](https://www.ahajournals.org/early-career)  
+*   [Information](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#)[For Authors](https://www.ahajournals.org/author-hub)[For Reviewers](https://www.ahajournals.org/for-reviewers)[For Subscribers](https://www.ahajournals.org/custserv)[For International Users](https://www.ahajournals.org/international-users)  
+*   [Alerts](https://www.ahajournals.org/action/showPreferences?menuTab=Alerts)
+
+*   [Shopping cart with 0 item Cart](https://www.ahajournals.org/action/showCart?FlowID=1 "Cart") 
+*   [Search](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#header-quick-search-wrapper "Search")
+*   [Sign in](https://www.ahajournals.org/action/ssostart?idp=https://ahasso.heart.org&redirectUri=%2Fdoi%2F10.1161%2FCIRCULATIONAHA.122.059678)[REGISTER](https://www.ahajournals.org/action/ssostart?idp=https://ahasso.heart.org&redirectUri=%2Fdoi%2F10.1161%2FCIRCULATIONAHA.122.059678) 
+
+Quick Search in Journals
+
+Enter search term 
+
+Quick Search anywhere
+
+Enter search term 
+
+Quick search in Citations
+
+Journal Year Volume Issue Page 
+
+Searching: 
+
+This Journal
+
+[This Journal](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#quick-search-form-bf098d8d-a87d-4b3f-ac41-9efb62de42ac-0)[Anywhere](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#quick-search-form-bf098d8d-a87d-4b3f-ac41-9efb62de42ac-1)[Citation](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#quick-search-form-bf098d8d-a87d-4b3f-ac41-9efb62de42ac-2)
+
+[Advanced Search](https://www.ahajournals.org/search/advanced)Search
+
+[](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#header-quick-search-wrapper)
+
+[navigate the sidebar menu](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#)
+
+[Sign in](https://www.ahajournals.org/action/ssostart?idp=https://ahasso.heart.org&redirectUri=%2Fdoi%2F10.1161%2FCIRCULATIONAHA.122.059678)[REGISTER](https://www.ahajournals.org/action/ssostart?idp=https://ahasso.heart.org&redirectUri=%2Fdoi%2F10.1161%2FCIRCULATIONAHA.122.059678)
+
+Quick Search anywhere
+
+Enter search term 
+
+*   [Publications](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#publications)
+    *   [Arteriosclerosis, Thrombosis, and Vascular Biology](https://www.ahajournals.org/journal/atvb)
+    *   [Circulation](https://www.ahajournals.org/journal/circ)
+    *   [Circulation Research](https://www.ahajournals.org/journal/res)
+    *   [Hypertension](https://www.ahajournals.org/journal/hyp)
+    *   [Stroke](https://www.ahajournals.org/journal/str)
+    *   [Journal of the American Heart Association](https://www.ahajournals.org/journal/jaha)
+    *   [Circulation: Arrhythmia and Electrophysiology](https://www.ahajournals.org/journal/circep)
+    *   [Circulation: Cardiovascular Imaging](https://www.ahajournals.org/journal/circimaging)
+    *   [Circulation: Cardiovascular Interventions](https://www.ahajournals.org/journal/circinterventions)
+    *   [Circulation: Population Health and Outcomes](https://www.ahajournals.org/journal/circpopoutcomes)
+    *   [Circulation: Genomic and Precision Medicine](https://www.ahajournals.org/journal/circgen)
+    *   [Circulation: Heart Failure](https://www.ahajournals.org/journal/circheartfailure)
+    *   [Stroke: Vascular and Interventional Neurology](https://www.ahajournals.org/journal/svin)
+    *   [Annals of Internal Medicine: Clinical Cases](https://www.ahajournals.org/aimcc)
+
+*   [Information](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#information)
+    *   [For Authors](https://www.ahajournals.org/author-hub)
+    *   [For Reviewers](https://www.ahajournals.org/for-reviewers)
+    *   [For Subscribers](https://www.ahajournals.org/custserv)
+    *   [For International Users](https://www.ahajournals.org/international-users)
+
+*   [Submit & Publish](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059678#submit-publish)
+    *   [Submit to the AHA](https://www.ahajournals.org/submit)
+    *   [Editorial Policies](https://www.ahajournals.org/policies)
+    *   [Open Science](https://www.ahajournals.org/open-science)
+    *   [Value of Many Voices](https://www.ahajournals.org/values)
+    *   [Publishing with the AHA](https://www.ahajournals.org/publish)
+    *   [Open Access Information](https://www.ahajournals.org/open-access-information)
+
+*   [Resources](https://www.ahajournals.org/doi/10
+
+--- FUENTE WEB ---
+Título: Frontiers | Clinical characteristics and diagnostic challenges of non-ST-segment elevation acute coronary syndrome patients with normal electrocardiograms: a review
+URL: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1835982/full
+Score: 0.7147336722182913
+
+Texto:
+## Abstract
+
+Non-ST-segment elevation acute coronary syndrome (NSTE-ACS) represents a major subtype of acute coronary syndrome (ACS). A clinically relevant but often overlooked subgroup of patients presents with typical ischemic symptoms despite a normal initial 12-lead electrocardiogram (ECG), creating real diagnostic difficulty. This narrative review synthesizes current evidence across several domains: epidemiology, pathophysiology, clinical presentation, diagnostic evaluation, and management of NSTE-ACS patients with normal ECGs. A structured literature search of PubMed, Web of Science, and the China National Knowledge Infrastructure (CNKI) databases, with emphasis on prospective cohort studies, registries, systematic reviews, meta-analyses, and current European Society of Cardiology (ESC) and American College of Cardiology/American Heart Association (ACC/AHA) guideline recommendations. Depending on the definition of “normal ECG” and study population, approximately 1%–8% of confirmed NSTE-ACS patients present with a normal initial ECG. These patients frequently exhibit single-vessel disease, non-obstructive coronary artery disease, or alternative mechanisms such as coronary vasospasm and microvascular dysfunction. High-sensitivity cardiac troponin (hs-cTn) assays using rapid 0/1-h or 0/2-h algorithms constitute the diagnostic cornerstone, while coronary computed tomography angiography (CCTA) provides valuable anatomical assessment, particularly in low-to-intermediate-risk patients. This review presents an integrated diagnostic algorithm, critically evaluates the complementary roles of multimodality imaging techniques, and discusses future directions including artificial intelligence-assisted ECG interpretation and wearable monitoring technologies.
+
+## 1 Introduction
+
+Non-ST-segment elevation acute coronary syndrome (NSTE-ACS), encompassing unstable angina (UA) and non-ST-segment elevation myocardial infarction (NSTEMI), is a major clinical entity caused by myocardial ischemia resulting from partial or intermittent coronary artery occlusion, without persistent ST-segment elevation on the surface electrocardiogram (ECG) (). The initial evaluation of NSTE-ACS relies primarily on clinical presentation, ECG changes, and cardiac biomarkers—particularly high-sensitivity cardiac troponin (hs-cTn) (). However, a clinically important subgroup of patients presents with typical ischemic chest pain despite a normal 12-lead ECG at the time of initial assessment. This scenario creates a significant diagnostic dilemma, as the absence of ECG abnormalities may lead to underestimation of risk, delayed diagnosis, and adverse outcomes (, ).
+
+The prevalence of this phenomenon is not negligible. The numbers are telling. Depending on the study population and the definition of “normal ECG,” approximately 1%–8% of confirmed NSTE-ACS patients present with a normal initial ECG (–). Interestingly, among ACS patients who initially present with a normal ECG, approximately 23%–27% are subsequently diagnosed with NSTEMI based on elevated troponin levels (, ). These two metrics reflect different perspectives: the former quantifies the proportion of NSTE-ACS patients with normal ECG, while the latter captures the proportion of normal-ECG ACS patients who ultimately prove to have NSTEMI. Taken together, these data call into question the reliability of ECG alone for excluding myocardial ischemia and point to the need for a multimodal diagnostic approach.
+
+The pathophysiological mechanisms underlying a normal ECG in NSTE-ACS involve multiple factors, including the extent, location, and duration of ischemia, as well as the presence of collateral circulation. Subendocardial or limited ischemia may not generate sufficient electrical changes for detection by standard 12-lead ECG, while transient ischemic episodes may resolve before ECG recording (, ). Additionally, non-atherosclerotic causes, including coronary vasospasm, microvascular dysfunction, and myocardial bridging, may produce ACS-like symptoms with minimal or no ECG changes (, ).
+
+Advances in diagnostic technology have improved the detection and risk stratification of these patients. High-sensitivity troponin assays enable earlier and more accurate identification of myocardial injury even without ECG changes (). Coronary computed tomography angiography (CCTA) and stress echocardiography provide useful anatomical and functional information (–). Emerging ECG analysis techniques, including synthesized 18-lead ECG and machine learning-enhanced algorithms, show promise in detecting subtle ischemic changes (, ). Despite these advances, management is still difficult, and clear guidance for this specific subgroup within current guidelines is limited.
+
+This review aims to systematically synthesize the clinical characteristics, diagnostic challenges, and evolving management strategies for NSTE-ACS patients presenting with normal ECGs, with particular emphasis on integrating current guideline recommendations, presenting an evidence-based diagnostic algorithm, and identifying future research directions. By critically evaluating the available evidence and identifying knowledge gaps, this review seeks to improve clinical awareness and optimize patient outcomes.
+
+## 2 Methods
+
+A comprehensive literature search was conducted across PubMed, Web of Science, and the China National Knowledge Infrastructure (CNKI) databases, covering the period from January 2000 to March 2026. The search strategy employed a combination of Medical Subject Headings (MeSH) terms and free-text keywords related to non-ST-segment elevation acute coronary syndrome (NSTE-ACS), normal electrocardiogram, diagnosis, biomarkers, imaging, risk stratification, and prognosis. Particular emphasis was placed on prospective cohort studies, registries, systematic reviews, meta-analyses, and current European Society of Cardiology (ESC) and American College of Cardiology/American Heart Association (ACC/AHA) guidelines [(48](
+
+--- FUENTE WEB ---
+Título: Clinical performance of the next generation Elecsys Troponin T high-sensitivity Gen 6 assay in acute coronary syndrome (PERFORM-TSIX): study design | Clinical Research in Cardiology | Springer Nature Link
+URL: https://link.springer.com/article/10.1007/s00392-025-02842-x
+Score: 0.704205337915533
+
+Texto:
+## Abstract
+
+### Background
+
+High-sensitivity cardiac troponin (hs-cTn) assays are the gold standard for the early diagnosis and risk stratification of acute myocardial infarction (AMI). PERFORM-TSIX (clinicaltrials.gov identifier: NCT06734117) is a prospective, international, observational, longitudinal cohort study to evaluate the clinical performance of the next-generation Elecsys® Troponin T hs Gen 6 assay; the study design is presented here.
+
+### Objectives
+
+The primary objective is to determine the sensitivity of the Troponin T hs Gen 6 assay for the detection of centrally adjudicated AMI diagnosis at 3 h post-emergency department (ED) presentation. Secondary objectives include evaluation of clinical performance at 0, 1-, 5-, and 6-h post-ED presentation and validation of thresholds for a 0/1-h algorithm to rule out AMI. Exploratory objectives include validation of thresholds for a 0/1-h algorithm to rule in AMI and a 0/2-h algorithm to rule in/out AMI and evaluation of prognostic performance at 30 and 180 days.
+
+### Methods
+
+PERFORM–TSIX enrolled 5631 participants across 50 sites from the USA, Europe, China, and Japan. Patients aged ≥ 20 years presenting to the ED with symptoms/signs of acute coronary syndrome were enrolled. All patients were required to have cTn measured as part of their routine care; AMI diagnosis was adjudicated by an independent clinical events committee in accordance with the Fourth Universal Definition of MI, blinded to the results of the Troponin T hs Gen 6 assay.
+
+### Conclusion
+
+PERFORM-TSIX will determine the clinical performance of the Troponin T hs Gen 6 assay for the diagnosis of AMI in a large, diverse global population.
+
+### Graphical Abstract
+
+![](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00392-025-02842-x/MediaObjects/392_2025_2842_Figa_HTML.png)
+
+### Similar content being viewed by others
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1186%2Fs12872-022-02778-4/MediaObjects/12872_2022_2778_Fig1_HTML.png)![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs12291-021-01015-7/MediaObjects/12291_2021_1015_Fig1_HTML.png)
+
+## Introduction
+
+Chest discomfort and other symptoms suggestive of acute myocardial infarction (AMI) are common reasons for patients to present to the emergency department (ED) \[[1](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR1)]. In addition to clinical assessment and an electrocardiogram (ECG), measurements of cardiac troponin (cTn) are integral to the risk stratification and early diagnosis of AMI \[[2](#ref-CR2),[3](#ref-CR3),[4](#ref-CR4),[5](#ref-CR5),[6](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR6)]. Diagnosis of AMI requires the detection of acute myocardial injury, defined as a rise and/or fall in cTn with at least one value above the sex-specific 99th percentile upper reference limit (URL), combined with clinical evidence of myocardial ischemia \[[5](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR5)].
+
+Clinical outcomes are dependent on a rapid and accurate diagnosis of AMI to ensure prompt treatment and coronary revascularization, as well as efficient disposition from the ED \[[7](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR7)]. cTn measured by a high-sensitivity (hs) assay is considered the gold standard for the early risk stratification and diagnosis of AMI and is recommended by international guidelines \[[8](#ref-CR8),[9](#ref-CR9),[10](#ref-CR10),[11](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR11)]. The International Federation of Clinical Chemistry (IFCC) designates a cTn assay as hs when cTn is measurable above the lower limit of detection in more than half of all males and females in a healthy reference population, and the assay achieves a coefficient of variation (CV) of &lt; 10% at the sex-specific 99th percentile URL \[[12](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR12), [13](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR13)]. The introduction of hs-cTn assays allowed for the development of several accelerated algorithms, such as the European Society of Cardiology (ESC) 0/− 1 and − 2 h (h) algorithms, to support timely clinical decisions \[[8](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR8), [9](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR9), [14](#ref-CR14),[15](#ref-CR15),[16](#ref-CR16),[17](#ref-CR17),[18](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR18)].
+
+The next-generation Elecsys® Troponin T hs Gen 6 assay (Roche Diagnostics, Rotkreuz, Switzerland) has been developed using electrochemiluminescence technology to allow for rapid, quantitative *in vitro* determination of cTnT in serum and plasma. This assay has previously demonstrated higher analytical sensitivity and accuracy, especially at lower cTnT concentrations than earlier assay generations, as well as improved interference tolerance, most notably with respect to hemolysis \[[19](https://link.springer.com/article/10.1007/s00392-025-02842-x#ref-CR19)]. This aims to optimize the performance of the assay for standard-of-care applications. Here, we present the design of PERFORM-TSIX, a prospective, international, observational, multicenter, longitudinal cohort study that aims to evaluate the clinical performance of the new Troponin T hs Gen 6 assay. The study is being conducted across multiple global regions in a representative, diverse population of patients presenting to the ED with suspected acute coronary syndrome (ACS), which may lead to a diagnosis of AMI.
+
+## Methods
+
+### Study design and study population
+
+The PERFORM-TSIX study (retrospectively registered at clinicaltrials.gov \[NCT06734117, December 2024]) is a prospective, international, observational, multicenter, longitudinal cohort study that aimed to enroll 5600 patients
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
