@@ -1,0 +1,808 @@
+Eres un médico de urgencias experto, editor científico y analista crítico de evidencia.
+
+Tema de actualización: acute ischemic stroke thrombectomy selection
+
+PAPERS RECUPERADOS DE PUBMED:
+--- PAPER PUBMED ---
+Título: Hypoperfusion intensity ratio in acute ischemic stroke: evidence and limits of clinical use.
+Revista: European journal of radiology
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43240244
+DOI: 10.1016/j.ejrad.2026.113397
+URL: https://pubmed.ncbi.nlm.nih.gov/43240244/
+
+Abstract:
+The hypoperfusion intensity ratio (HIR) describes the proportion of severely delayed tissue within a hypoperfused region, complementing absolute lesion volumes. Its physiological interpretation and clinical implications remain uncertain. This critical narrative review examines HIR measurement, tissue evolution, prognosis, and clinical use in acute ischemic stroke, primarily anterior-circulation large-vessel occlusion. Available studies associate HIR with collateral phenotypes, conditional infarct growth, and selected tissue and functional outcomes. These findings support complementary risk assessment, not direct measurement of collateral circulation or tissue viability. Interpretation requires consideration of absolute tissue burden, imaging timing, reperfusion status, and measurement conditions. Differences in definitions, postprocessing, cutoffs, and overlapping cohorts limit comparisons and generalizability. In direct comparisons of models with and without HIR, in-sample fit or apparent discrimination sometimes improved, but out-of-sample validation was not reported. Prognostic associations do not establish differential treatment benefit. Exploratory interactions do not show that HIR-guided management improves outcomes. We propose evaluating HIR-assisted imaging reassessment after interhospital transfer through prospective comparisons with usual care. These studies should assess missed tissue progression, additional testing, treatment delays, and functional outcomes to determine whether additional risk information improves clinical decisions and patient outcomes.
+
+--- PAPER PUBMED ---
+Título: Intravenous thrombolysis without thrombectomy in the 4.5-24-hour time window guided by perfusion imaging: a systematic review and meta-analysis.
+Revista: BMC neurology
+Fecha: 2026
+Tipo: Journal Article, Systematic Review, Meta-Analysis
+PMID: 43229048
+DOI: 10.1161/STROKEAHA.124.048536
+URL: https://pubmed.ncbi.nlm.nih.gov/43229048/
+
+Abstract:
+Recent clinical trials have demonstrated improved neurological outcomes with intravenous thrombolysis (IVT) compared to standard care (SC) in patients presenting beyond 4.5 h. This review provides updated outcomes of IVT versus SC in the 4.5-24-hour time window for non-thrombectomy patients selected by perfusion imaging. Systematic review and meta-analysis of published, phase III randomized clinical trials through April 2026 of anterior and posterior circulation ischemic stroke patients comparing IVT with SC at 4.5-24 h, selected by perfusion imaging, when thrombectomy was not planned. The primary and secondary outcomes were 90-day modified Rankin Scale (mRS) scores 0-1 and 0-2, respectively. Safety outcomes included symptomatic intracranial hemorrhage (sICH) and 90-day mortality. Common-effects models via the Mantel-Haenszel method were used to calculate risk ratios (RR) and 95% confidence intervals (CIs) for the outcomes. Three studies and a combined 1,454 patients (IVT group: n = 732; SC group: n = 722) were included in the pooled analysis. IVT significantly increased the rate of 90-day mRS scores 0-1 (RR 1.36, 95% CI 1.18-1.58; p < 0.01) and 0-2 (RR 1.20, 95% CI 1.08-1.33; p < 0.01), though was also associated with higher sICH rates (RR 6.56, 95% CI 2.15-20.00; p < 0.01). No statistically significant difference in mortality was observed between the groups (RR 1.09, 95% CI 0.79-1.50; p = 0.61). Although the exploratory subgroup analysis showed that internal carotid artery occlusion patients had similar rates of excellent 90-day outcomes with IVT and SC, interaction testing did not demonstrate a heterogeneous treatment effect of IVT by occlusion site. Our findings suggest that non-thrombectomy patients selected by perfusion imaging in the 4.5-24-hour time window have better clinical outcomes with IVT, despite higher rates of sICH and no statistically significant difference in mortality. This metaanalysis was registered with PROSPERO (CRD420261388845).
+
+--- PAPER PUBMED ---
+Título: Perfusion Imaging in Acute Ischemic Stroke: Pathophysiology, Interpretation, and Clinical Utility.
+Revista: Stroke
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43222545
+DOI: 10.1161/STROKEAHA.126.058509
+URL: https://pubmed.ncbi.nlm.nih.gov/43222545/
+
+Abstract:
+Perfusion imaging has revolutionized stroke medicine by enabling in vivo visualization of ischemic tissue, a concept derived from pioneering animal experiments, and has expanded eligibility for reperfusion therapies. Although recent trials showed that reperfusion is beneficial even in patients with a large baseline core, perfusion imaging remains clinically meaningful in managing ischemic stroke patients. Here, we review the pathophysiology of cerebral perfusion and offer pragmatic tips for setting up, reading, and interpreting perfusion studies to minimize technical artifacts and increase confidence in their use. We then discuss its 3 major clinical values: (1) informing acute treatment decisions (patient selection for late-window intravenous thrombolysis and, in some cases, thrombectomy), (2) enhancing diagnostic performance (stroke mimics, stroke mechanism, and distal-medium vessel occlusions), and (3) improving prognostic performance (by measuring collateral perfusion). Finally, we outline future studies and novel perfusion metrics that could strengthen its clinical utility and our understanding of pathophysiology.
+
+--- PAPER PUBMED ---
+Título: Cerebral small vessel disease and acute stroke: a continuum of vascular brain injury.
+Revista: Frontiers in neurology
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43213804
+DOI: 10.1001/jamanetworkopen.2023.49628
+URL: https://pubmed.ncbi.nlm.nih.gov/43213804/
+
+Abstract:
+Cerebral small vessel disease (CSVD) is usually considered a chronic vascular disorder and an important risk factor for stroke, but its role in acute stroke development and recovery remains incompletely understood. Acute stroke care appropriately prioritizes rapid characterization of the presenting event, assessment of tissue injury, and delivery of time-sensitive reperfusion or hemorrhage-directed treatment. Yet acute stroke occurs within a brain whose microvasculature may already be altered by CSVD. However, successful recanalization does not necessarily ensure adequate tissue reperfusion or prevent ongoing microvascular and neurovascular-unit injury. In this Perspective, we propose a continuum of vascular brain injury to describe the dynamic relationship between pre-existing CSVD and acute stroke. CSVD may directly underlie selected ischemic and hemorrhagic strokes; in other patients, it may represent a pre-existing vascular brain state that modifies tissue vulnerability, blood-brain barrier (BBB) function, microvascular responses, and neurological recovery after a stroke caused by another mechanism. We discuss the hypothesis that pre-existing small-vessel abnormalities may limit tissue-level recovery after macrovascular recanalization, while emphasizing that a direct causal link between CSVD and post-thrombectomy no-reflow has not been established. This framework supports broader assessment of CSVD burden, microvascular function, tissue vulnerability, and brain reserve, and identifies priorities for longitudinal and mechanistic studies. At present, CSVD burden should inform prognostic characterization and research stratification, not withholding or de-escalating established acute stroke therapies.
+
+--- PAPER PUBMED ---
+Título: Management of Acute Ischemic Stroke: A Clinical Primer.
+Revista: Circulation
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43186063
+DOI: 10.1161/CIRCULATIONAHA.126.080049
+URL: https://pubmed.ncbi.nlm.nih.gov/43186063/
+
+Abstract:
+Acute ischemic stroke is a leading cause of death and a major source of long-term disability in the United States and worldwide. The 2026 American Heart Association/American Stroke Association Guideline for the Early Management of Patients with Acute Ischemic Stroke recently published a revised framework that included several key recommendations for interventions to optimize outcomes. Key advances include tenecteplase as a formal alternative to alteplase for thrombolysis; extension of the time window for intravenous thrombolysis to 9 hours from last known well and to wake-up stroke and 24 hours in selected patients with large-vessel occlusion who cannot undergo thrombectomy, in selected patients with salvageable tissue on perfusion or diffusion-FLAIR imaging; expansion of endovascular thrombectomy eligibility to patients with large predicted ischemic cores; and the first dedicated pediatric reperfusion recommendations. Additional updates address blood pressure management after reperfusion, dual antiplatelet therapy, and early initiation of direct oral anticoagulants in patients with concurrent atrial fibrillation. This primer synthesizes the evidence base to provide a concise summary of time-sensitive treatment for the management of acute ischemic stroke.
+
+--- PAPER PUBMED ---
+Título: Cerebral protective effect of selective head mild hypothermia combined with target vessel cold saline infusion on acute ischemic stroke patients undergoing endovascular mechanical thrombectomy: a randomized controlled trial.
+Revista: Frontiers in neurology
+Fecha: 2026
+Tipo: Journal Article, Randomized Controlled Trial
+PMID: 43121300
+DOI: 10.3389/fneur.2024.1408111
+URL: https://pubmed.ncbi.nlm.nih.gov/43121300/
+
+Abstract:
+Ischemia/reperfusion injury significantly contributes to poor outcomes in acute ischemic stroke (AIS) patients undergoing endovascular mechanical thrombectomy (EMT). This study investigates the neuroprotective effect of mild head hypothermia combined with cold saline infusion during EMT. This randomized controlled trial enrolled 73 patients with middle cerebral artery (MCA) M1 occlusion. Patients were randomized to either the hypothermia group (Group M), receiving mild head hypothermia plus cold saline infusion, or the control group (Group C), receiving standard EMT. The primary analysis was the change in NIHSS score from baseline (ΔNIHSS); the categorical total effective rate, pre-specified at trial registration, was retained as a secondary, exploratory endpoint. A total of 37 patients in Group M and 36 patients in Group C were included in the analysis, with 33 and 32 completing the 90-day follow-up, respectively. Group M showed significantly better outcomes than Group C, with lower NIHSS scores at postoperative day 4 (9.65 ± 6.03 vs. 13.06 ± 6.88, p = 0.027) and a higher effective treatment rate (81.1% vs. 47.2%, p = 0.002). At 90 days, mRS scores were similar between groups (p = 0.651), with comparable rates of good outcomes (mRS 0-2: 33.3% vs. 33.3%, p = 1.0). However, the rate of neurological deterioration within 90 days was lower in Group M (8.3% vs. 27.8%, p = 0.028). Target hypothermia was successfully achieved, as evidenced by significantly lower nasopharyngeal temperature (NPT) levels in Group M at target vessel (T1) and 15 min after successful thrombectomy (T2) (p < 0.001). No significant between-group differences were observed in S100β or NSE levels at any time point (all p > 0.05). Complication rates were similar. Neuroprotective effects could not be corroborated by the measured biomarkers, and infarct volume was not assessed. Mild head hypothermia combined with cold saline infusion was associated with improved early neurological recovery and reduced early neurological deterioration, without significantly improving long-term functional outcomes or increasing perioperative complications; however, the absence of a sham saline control precludes separating the effect of hypothermia from the mechanical flushing effect of intra-arterial saline. https://www.chictr.org.cn/searchprojEN.html, ChiCTR2200057982.
+
+--- PAPER PUBMED ---
+Título: Rescue endovascular thrombectomy for early neurological deterioration in mild large vessel occlusion stroke: a meta-analysis.
+Revista: Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology
+Fecha: 2026
+Tipo: Journal Article, Meta-Analysis, Systematic Review
+PMID: 43113812
+DOI: 10.1016/j.ijsu.2021.105906
+URL: https://pubmed.ncbi.nlm.nih.gov/43113812/
+
+Abstract:
+For patients with mild large vessel occlusion (LVO) ischemic stroke who experience early neurological deterioration (END) despite best medical therapy (BMT), rescue endovascular thrombectomy (EVT) is a potential salvage strategy, but its safety and efficacy are not well established. We conducted a systematic review and meta-analysis to compare outcomes of rescue EVT versus continued BMT in this population. A search of MEDLINE, SCOPUS and the Cochrane Library identified observational cohort and single-arm studies. Data were pooled using a random-effects model to assess reperfusion, functional outcome (modified Rankin Scale [mRS]), symptomatic intracranial hemorrhage (sICH), and mortality. Ten studies (6 single-arm, 4 cohort) involving 499 patients were included. In single-arm analyses, rescue EVT achieved successful reperfusion in 88% (95% CI, 83-92%) of patients. Excellent outcome was observed in 49% (95% CI, 36-63%), and functional independence in 65% (95% CI, 56-75%). The rates of sICH and mortality were 4% (95% CI, 0-8%) and 8% (95% CI, 5-11%), respectively. In comparative cohort studies, rescue EVT was associated with a higher probability of excellent outcome (RR 3.60; 95% CI 1.88-6.89; P < 0.001) and functional independence (RR 2.04; 95% CI 1.42-2.94; P < 0.001) compared with continued BMT. No significant between-group differences were observed in sICH or mortality. Among selected patients with mild LVO who developed END after initial BMT, rescue EVT was associated with improved functional outcomes compared with continued BMT in retrospective observational studies. However, these findings should be interpreted cautiously. Prospective, multicenter trials with standardized END definitions and treatment protocols are required.
+
+--- PAPER PUBMED ---
+Título: Adjunctive Intra-Arterial Thrombolysis After Successful Endovascular Thrombectomy for Acute Ischemic Stroke: A Systematic Review, Meta-Analysis, and Trial Sequential Analysis.
+Revista: Neurology international
+Fecha: 2026
+Tipo: Journal Article, Review
+PMID: 43083410
+DOI: 10.1007/s00415-025-13289-5
+URL: https://pubmed.ncbi.nlm.nih.gov/43083410/
+
+Abstract:
+Background: Successful endovascular thrombectomy does not always result in optimal neurological recovery in patients with acute ischemic stroke, likely because macrovascular recanalization may not fully restore distal or microvascular perfusion. Adjunctive intra-arterial thrombolysis (IAT) has emerged as a potential strategy to enhance reperfusion after thrombectomy, but its efficacy and safety remain uncertain. Methods: We conducted a systematic review and meta-analysis of randomized controlled trials comparing adjunctive intra-arterial thrombolysis after successful endovascular reperfusion versus standard care or placebo in acute ischemic stroke. We searched PubMed, Scopus, Web of Science, and Embase from inception to August 2026. Meta-analysis was performed using Review Manager (RevMan 5.4). Outcomes included excellent functional outcome (modified Rankin Scale [mRS] 0-1), functional independence (mRS 0-2), mortality, Barthel Index, EuroQol five-dimension (EQ-5D) scores, intracranial hemorrhage (ICH), symptomatic ICH, and systemic bleeding. Subgroup analyses were conducted according to thrombolytic agent and circulation territory. Exploratory trial sequential analysis (TSA) assessed the accumulating evidence for selected outcomes under specified assumptions. Results: Nine trials contributed data on 2810 patients. Adjunctive intra-arterial thrombolysis increased the likelihood of excellent functional outcome at 90 days compared with control (risk ratio [RR] 1.23, 95% confidence interval [CI] 1.13-1.35; p < 0.00001), with low statistical heterogeneity (I2 = 17%). TSA supported this finding under the specified assumptions, with the required information size of 1321 patients exceeded. Functional independence did not differ significantly (RR 1.03, 95% CI 0.96-1.10); its TSA remained inconclusive, with 2805 patients representing 8.2% of the required information size of 34,407. Mortality (RR 1.05, 95% CI 0.90-1.23), symptomatic ICH (RR 1.19, 95% CI 0.83-1.71), and systemic bleeding did not differ significantly; these findings do not exclude clinically important harm. Any ICH was more frequent with IAT (RR 1.17, 95% CI 1.03-1.32; p = 0.02), but TSA was inconclusive. EQ-5D scores did not differ significantly. Subgroup findings were exploratory. Conclusions: Adjunctive IAT after successful thrombectomy was associated with a higher likelihood of excellent functional recovery at 90 days. TSA supported this benefit under the stated assumptions but did not establish that future evidence cannot change the estimate. IAT was associated with a modest increase in any ICH that was not confirmed by TSA. Evidence for functional independence and symptomatic hemorrhage remains inconclusive, and nonsignificant safety comparisons should not be interpreted as equivalence. Further trials should evaluate efficacy, patient selection, agent and dose, circulation territory, and adequately powered safety outcomes.
+
+CONTEXTO WEB COMPLEMENTARIO:
+--- FUENTE WEB ---
+Título: Ahmed Sherif on Facebook: "🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE What to DO • Who gets thrombolysis • Who gets thrombectomy • …"
+URL: https://www.facebook.com/groups/151661228188147/posts/29479923291601885
+Score: 0.80730873
+
+Texto:
+# Ahmed Sherif on Facebook: "🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE What to DO • Who gets thrombolysis • Who gets thrombectomy • …"
+
+🧠⚡ ACUTE ISCHEMIC STROKE — 2026 UPDATE
+What to DO • Who gets thrombolysis • Who gets thrombectomy • Imaging & BP targets • What changed
+
+Albers GW, Heit JJ. Treatment of Acute Ischemic Stroke: A Review.
+
+JAMA. Published online 12 November 2026
+
+DOI: 10.1001/jama.2026.19482 
+
+This JAMA review synthesizes the 2026 AHA/ASA acute ischemic stroke guideline plus major recent reperfusion trials. The major evolution is clear:
+
+🧠 STROKE TREATMENT IS NO LONGER JUST “TIME-BASED”
+
+It is increasingly TIME + VESSEL + TISSUE based
+
+➡️ Is the deficit disabling?
+
+➡️ Is there an LVO?
+
+➡️ How much core is already infarcted?
+
+➡️ Is there salvageable penumbra?
+
+---
+
+🚨 1️⃣ FIRST MINUTES — DON'T DELAY REPERFUSION
+
+Immediate:
+
+🫁 ABC / physiological stabilization
+
+🕒 Establish LAST KNOWN WELL
+
+🧠 Neurological assessment / NIHSS
+
+🩸 Glucose immediately
+
+📞 Activate stroke team
+
+🧠 Urgent noncontrast CT
+
+Why CT?
+
+Mainly to:
+
+✅ exclude ICH
+
+✅ assess major established infarction
+
+Early noncontrast CT is not highly sensitive for early ischemia—reported sensitivity within the first 6 h is only ~40–60%. MRI DWI is substantially more sensitive, but CT is usually faster and more accessible. 
+
+---
+
+🩻 2️⃣ SUSPECT LVO? → GET VASCULAR IMAGING FAST
+
+CTA / MRA
+
+has >95% sensitivity for detecting LVO.
+
+Obtain urgently when LVO is suspected.
+
+⚠️ BUT:
+
+CTA should NOT delay IV thrombolysis
+
+if the patient is otherwise eligible.
+
+The practical imaging workflow is:
+
+NCCT → CTA ± CTP
+
+or:
+
+MRI DWI + MRA ± MR perfusion
+
+The figure on page 5 beautifully demonstrates the central concept:
+
+🔴 CORE = irreversibly injured tissue
+
+🟢 PENUMBRA = hypoperfused but potentially salvageable tissue. 
+
+---
+
+💉 3️⃣ IV THROMBOLYSIS — THE FIRST KEY QUESTION
+
+IS THE DEFICIT DISABLING?
+
+This is more important than the NIHSS number alone.
+
+A deficit is generally disabling if, if unchanged, it would prevent:
+
+- normal ADLs
+
+- return to work
+
+- meaningful usual function.
+
+Examples:
+
+🗣️ aphasia
+
+💪 functionally important weakness
+
+👁️ disabling visual deficit
+
+✋ dominant-hand dysfunction
+
+Therefore:
+
+LOW NIHSS ≠ AUTOMATICALLY “NO THROMBOLYSIS”
+
+If the deficit is disabling, a low NIHSS should not exclude treatment. 
+
+---
+
+⏱️ WITHIN 4.5 HOURS
+
+Eligible patient + disabling deficit + no contraindication:
+
+🥇 TENECTEPLASE OR ALTEPLASE
+
+💉 TENECTEPLASE
+
+0.25 mg/kg IV bolus
+
+MAX 25 mg
+
+Single bolus.
+
+💉 ALTEPLASE
+
+0.9 mg/kg — MAX 90 mg
+
+➡️ 10% as bolus
+
+➡️ remaining 90% over 60 min
+
+Tenecteplase has the major logistical advantage of a single 5–10 sec bolus, particularly useful when rapid transfer for thrombectomy is required. 
+
+---
+
+🎯 WHAT IS THE BENEFIT?
+
+Pooled thrombolysis data:
+
+Early alteplase:
+
+mRS 0–1: 33.8% vs 28.7%
+
+and treatment benefit is greatest when administered early.
+
+Among patients treated within 3 h:
+
+32.9% vs 23.1%
+
+achieved mRS 0–1.
+
+A useful way to remember the net benefit:
+
+🟢 ~10 MORE / 100 PATIENTS
+
+achieve an excellent functional outcome with early thrombolysis
+
+but approximately:
+
+🔴 2–3 MORE / 100
+
+develop symptomatic ICH. 
+
+🧠 MEMORY:
+
+TIME IS BRAIN — EVEN WITH MODERN IMAGING
+
+---
+
+🚫 4️⃣ MINOR NONDISABLING STROKE
+
+This is different.
+
+If symptoms are:
+
+minor + NONDISABLING
+
+routine IV thrombolysis is generally not recommended.
+
+➡️ Antiplatelet treatment is preferred when appropriate.
+
+The distinction is:
+
+DISABLING vs NONDISABLING
+
+not:
+
+❌ “NIHSS high vs low.” 
+
+---
+
+🌙 5️⃣ WAKE-UP STROKE / UNKNOWN ONSET
+
+🚫 DO NOT AUTOMATICALLY EXCLUDE THEM
+
+Use advanced imaging to ask:
+
+> Does this brain still look treatable?
+
+Two approaches:
+
+🧠 MRI
+
+DWI-positive / FLAIR-negative mismatch
+
+suggests recent ischemia.
+
+OR
+
+🩻 CT/MR perfusion
+
+demonstrates:
+
+small core + salvageable penumbra
+
+➡️ selected patients may receive IV thrombolysis.
+
+---
+
+⏱️ 4.5–9 HOURS
+
+Selected patients with:
+
+✅ disabling stroke
+
+✅ favorable perfusion-core mismatch
+
+may still receive IV thrombolysis.
+
+EXTEND:
+
+mRS 0–1:
+
+35.4% alteplase vs 29.5% placebo
+
+RR 1.44.
+
+But this is critical:
+
+Patients without salvageable tissue treated beyond 4.5 h did worse in pooled analyses—including mortality 17% vs 4%.
+
+🧠 AFTER 4.5 h:
+
+TISSUE SELECTION BECOMES CRUCIAL. 
+
+---
+
+⏰ 6️⃣ CAN IV THROMBOLYSIS GO BEYOND 9 HOURS?
+
+Yes—but this is highly selected, not “thrombolyse everyone to 24 h.”
+
+Recent trials support IV thrombolysis up to:
+
+24 HOURS
+
+in carefully selected patients with:
+
+🟢 salvageable tissue on perfusion imaging
+
+particularly where:
+
+an LVO is present but thrombectomy is unavailable.
+
+In one trial of LVO patients unable to access thrombectomy:
+
+Tenecteplase:
+
+mRS 0–1 33.0%
+
+vs standard treatment: 24.2%
+
+but sICH:
+
+3.0% vs 0.8%. 
+
+Important:
+
+🚨 THIS DOES NOT MEAN IV LYSIS SHOULD REPLACE AVAILABLE THROMBECTOMY.
+
+---
+
+🩸 7️⃣ BP TARGETS FOR THROMBOLYSIS
+
+Before IV thrombolysis:
+
+🎯 BP <185/110 mmHg
+
+After thrombolysis:
+
+🎯 BP <180/105 mmHg
+
+for the first 24 h
+
+Once BP is safely controlled:
+
+DO NOT unnecessarily delay reperfusion. 
+
+---
+
+🚫 8️⃣ MAJOR THROMBOLYSIS CONTRAINDICATIONS
+
+Key examples highlighted by the review:
+
+🩸 intracranial haemorrhage
+
+🩸 active internal bleeding
+
+🧠 major head trauma / haemorrhagic stroke / intracranial or spinal surgery within ~3 months
+
+🧠 high-risk intracranial structural lesion
+
+🩸 persistent BP >185/110 despite treatment
+
+🩸 platelets <100 ×10⁹/L
+
+🩸 INR >1.7
+
+🩸 recent heparin with elevated aPTT
+
+🧠 extensive established infarction.
+
+Do not delay treatment for unnecessary laboratory investigations when there is no clinical reason to suspect an abnormality. 
+
+---
+
+🧠 9️⃣ LARGE VESSEL OCCLUSION — THROMBECTOMY
+
+Classic major LVOs include:
+
+ICA
+
+M1 MCA
+
+Basilar artery
+
+For eligible proximal anterior-circulation LVO:
+
+⏱️ 0–6 h → EVT RECOMMENDED
+
+and in appropriately selected patients:
+
+⏱️ 6–24 h → EVT RECOMMENDED
+
+Advanced imaging becomes particularly important in the delayed window. 
+
+---
+
+💉 BRIDGING THROMBOLYSIS OR DIRECT EVT?
+
+For an IV-thrombolysis-eligibl
+
+--- FUENTE WEB ---
+Título: Ischemic Stroke Guidelines: Guidelines Summary
+URL: https://emedicine.medscape.com/article/1916852-guidelines
+Score: 0.7623837724512126
+
+Texto:
+## Latest Medscape Guidelines
+
+- ### Acute Ischemic Stroke Early Management: 2026 AHA/ASA Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/acute-ischemic-stroke-aha-asa-guideline-2026a1000tea)
+- ### Stroke Rehabilitation, Adults: VA/DoD 2024 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/stroke-rehabilitation-adults-va-dod-guideline-2026a1000ycy)
+- ### Visual Impairment After Stroke: ESO 2025 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/visual-impairment-after-stroke-guideline-2026a1000c5a)
+- ### Stroke: ISWP/SIGN 2023 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/national-clinical-guideline-stroke-2023a10008ip)
+- ### Stroke and Transient Ischaemic Attack, Over 16s: NICE 2022 Guideline Summary
+  
+  [Read full article](https://reference.medscape.com/cc2/p10/stroke-and-transient-ischaemic-attack-over-16s-diagnosis-and-2022a100123e)
+
+## Guidelines Summary
+
+### American Heart Association/American Stroke Association
+
+Updated guidelines from the American Heart Association (AHA) and the American Stroke Association (ASA) extend the time limit on mechanical clot removal from 6 hours to up to 24 hours in select patients. \[[108](javascript:void%280%29;)] The new guidelines recommend thrombectomy in eligible patients 6 to 16 hours after a stroke. \[[145](javascript:void%280%29;), [146](javascript:void%280%29;)] They also broaden the eligibility criteria by allowing patients who are ineligible for IV tPA to undergo mechanical thrombectomy within 6 hours.
+
+Patients should be considered for thrombectomy in under 6 hours after stroke onset if they have a large clot in one of the large vessels at the base of the brain and meet the following criteria:
+
+- Prestroke modified Rankin Scale (mRS) score of 0 to 1;
+- Causative occlusion of the internal carotid artery or middle cerebral artery segment 1 (M1);
+- Age over 18 years;
+- National Institutes of Health Stroke Scale score of 6 or greater; and
+- Alberta Stroke Program Early CT Score of 6 or greater.
+
+The AHA and ASA also issued guidelines for the reduction of stroke risk specifically in women. These gender-specific recommendations include the following: \[[24](javascript:void%280%29;), [25](javascript:void%280%29;)]
+
+- A stroke risk score should be developed specifically for women
+- Women with a history of high blood pressure before pregnancy should be considered for low-dose aspirin and/or calcium supplement treatment to reduce the risk of preeclampsia
+- Blood pressure medication may be considered for pregnant women with moderately high blood pressure (150-159 mmHg/100-109 mmHg), and pregnant women with severe high blood pressure (160/110 mmHg or above) should be treated
+- Women should be screened for high blood pressure before they start using birth control pills because of an increased risk of stroke
+- Women with migraine headaches with aura should be encouraged to quit smoking to reduce the risk of stroke
+- Women over age 75 should be screened for atrial fibrillation
+
+### European Stroke Organisation
+
+The European Stroke Organisation published guidelines on mechanical thrombectomy (MT) in acute ischemic stroke. \[[147](javascript:void%280%29;)] Recommendations include the following:
+
+- MT plus best medical management (BMM) is recommended for adults with anterior circulation large vessel occlusion-related acute ischemic stroke presenting within 6 hours after symptom onset.
+- MT plus BMM is recommended for adults with anterior circulation large vessel occlusion-related acute ischemic stroke presenting between 6 and 24 hours from time last known well and fulfilling the inclusion criteria for the DEFUSE-3 and DAWN clinical trials.
+- Intravenous (IV) thrombolysis plus MT is recommended for patients with large vessel occlusion-related ischemic stroke. Both treatments should be performed as soon as possible after the patient arrives to the hospital.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended for patients ≥ 80 years with large vessel occlusion-related acute ischemic stroke presenting within 6 hours of symptom onset.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended in the 0–6-hour time window for patients with large vessel occlusion-related anterior circulation stroke without evidence of extensive infarct core.
+- MT plus BMM (including IV thrombolysis when indicated) is recommended in the 6–24-hour time window for patients with large vessel occlusion-related anterior circulation stroke who fulfill the inclusion criteria for the DEFUSE-3 and DAWN clinical trials.
+- Advanced imaging is not necessary for patient selection in adult patients with anterior circulation large vessel occlusion-related acute ischemic stroke presenting from 0–6 hours from time last known well. Advanced imaging is necessary in this group, however, if patients present beyond 6 hours from time last known well.
+
+### Evaluating and managing stroke in patients with COVID-19
+
+Because patients with COVID-19 infection have high risk of developing acute stroke, an international panel of stroke experts from 18 countries issued a set of recommendations for managing acute ischemic stroke patients with either suspected or confirmed infection with the virus. \[[148](javascript:void%280%29;), [149](javascript:void%280%29;)] Their recommendations include the following:
+
+- Due to the high rate of mortality in COVID-19 patients who have multiple organ dysfunctions/failure, a Sequential Organ Failure Assessment (SOFA) score may be helpful in devising a treatment plan.
+- It is reasonable to perform chest CT and/or radiography to identify radiologic abnormalities suggestive of COVID-19 infection.
+- It is important to take into account risk factors for contrast-induced nephropathy due to the high rate of renal insufficiency in patients with COVID-19.
+- Tests for assessing coagulation profile such as thromboelastography a
+
+--- FUENTE WEB ---
+Título: European Society for Minimally Invasive Neurological Therapy (ESMINT) Guidelines on Mechanical Thrombectomy in Acute Ischaemic Stroke
+URL: https://files.magicapp.org/guideline/2244827f-e327-473b-a657-1d14874c7166/published_guideline_5286-1_0.pdf
+Score: 0.7591747405998991
+
+Texto:
+European Stroke Organisation (ESO) – European Society for Minimally Invasive Neurological Therapy (ESMINT) Guidelines on Mechanical Thrombectomy in Acute Ischaemic Stroke Contact Guillaume Turc Neurology Department, GHU Psychiatrie et Neurosciences, Sainte-Anne Hospital, 1 rue Cabanis, 75014 Paris, France g.turc@ghu-paris.fr European Stroke Organisation (ESO) – European Society for Minimally Invasive Neurological Therapy (ESMINT) Guidelines on Mechanical 2 of 86 Sections Summary of recommendations ................................................................................................................................................................................................ 4 1 - European Stroke Organisation (ESO) – European Society for Minimally Invasive Neurological Therapy (ESMINT) Guidelines on Mechanical Thrombectomy in Acute Ischaemic Stroke ...................................................................................................................................................14 2 - Authors .................................................................................................................................................................................................................................15 3 - Abstract ................................................................................................................................................................................................................................16 4 - Summary table of recommendation ...............................................................................................................................................................................17 5 - Plain language summary ...................................................................................................................................................................................................20 6 - Introduction .........................................................................................................................................................................................................................21 7 - Methods ................................................................................................................................................................................................................................22 8 - Results ...................................................................................................................................................................................................................................24 8.1 - Early time window (0-6h) .....................................................................................................................................................................................24 8.2 - Late time window (6-24h) ....................................................................................................................................................................................28 8.3 - Bridging therapy vs. thrombectomy alone .......................................................................................................................................................33 8.4 - Prehospital score scales ........................................................................................................................................................................................37 8.5 - Mothership vs. drip-and-ship ..............................................................................................................................................................................39 8.6 - Patients over 80 .....................................................................................................................................................................................................40 8.7 - Low and high NIHSS scores .................................................................................................................................................................................44 8.8 - Large infarct volume & low ASPECTS ...............................................................................................................................................................47 8.9 - Advanced imaging (perfusion, collaterals) ........................................................................................................................................................52 8.10 - Center requirements ...........................................................................................................................................................................................56 8.11 - Reperfusion target: TICI 3 vs. TICI 2b .............................................................................................................................................................59 8.12 - Stent retriever vs. contact aspiration ..............................................................................................................................................................60 8.13 - Anesthaesia modalities .......................................................................................................................................................................................66 8.14 - Blood pressure target ..........................................................................................................................................................................................70 8.15 - Cervical artery stenting ......................................................................................................................................................................................71 9 - Discussion ................................................................................................................................................
+
+--- FUENTE WEB ---
+Título: Canadian Stroke Best Practice Recommendations: Endovascular Thrombectomy for Acute Ischemic Stroke, Interim Update 2025 | Canadian Journal of Neurological Sciences | Cambridge Core
+URL: https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/canadian-stroke-best-practice-recommendations-endovascular-thrombectomy-for-acute-ischemic-stroke-interim-update-2025/BDD528F39C8BC04CAE534737A270DF35
+Score: 0.7403062119527615
+
+Texto:
+## Introduction
+
+Recent evidence has prompted an interim revision of the existing 2022 *Canadian Stroke Best Practice Recommendations (CSBPR) for Acute Stroke Management*, 7th edition, related to the delivery of endovascular treatment for patients with acute ischemic stroke.[Reference Heran, Lindsay and Gubitz1](#ref1) This manuscript presents an update of the recommendations for endovascular treatment, addressing the issues of posterior circulation stroke, stroke with large core and stroke with medium vessel occlusion (MeVO).
+
+These updated recommendations supersede the endovascular thrombectomy (EVT) recommendations included in the 2022 publication of the CSBPR acute stroke management module only as they pertain to these topics.[Reference Heran, Lindsay and Gubitz1](#ref1) Additional resources to support timely implementation and quality monitoring are available at [www.strokebestpractices.ca](https://www.strokebestpractices.ca).
+
+## Methodology
+
+The methodology for the development of the CSBPR has been previously published[Reference Heran, Lindsay and Gubitz1](#ref1) and can be found in detail at [www.strokebestpractices.ca](https://www.strokebestpractices.ca). Interim analyses are undertaken when new evidence emerges for a topic covered within the module that has a direct impact on current practice and warrants an immediate shift in the recommendations ahead of the prescheduled full module update.
+
+For the interim analysis, the chairs and expert advisors of the acute stroke management scientific writing group were convened, and a structured literature review was conducted (to April 2025). The evidence was synthesized, and draft recommendations were developed. These underwent review by a broader set of collaborators, and final wording was confirmed through consensus.
+
+## Synthesis of the literature
+
+Over the past decade, the use of EVT for acute ischemic stroke has evolved, particularly in terms of patient selection criteria. Initially, EVT was limited to individuals with anterior circulation large vessel occlusion (LVO), small infarct core (Alberta Stroke Program Early CT Score \[ASPECTS] ≥ 6) and treatment within a narrow time window (typically up to 6 hours from symptom onset). The superiority of EVT over best medical management was established in landmark trials such as MR CLEAN,[Reference Berkhemer, Fransen and Beumer2](#ref2) ESCAPE[Reference Goyal, Demchuk and Menon3](#ref3) and SWIFT PRIME.[Reference Saver, Goyal and Bonafe4](#ref4) Subsequent studies, including DAWN[Reference Nogueira, Jadhav and Haussen5](#ref5) and DEFUSE 3,[Reference Albers, Marks and Kemp6](#ref6) expanded eligibility to patients presenting up to 24 hours from last known well, provided there was a mismatch between clinical deficit and infarct core identified through advanced imaging. More recently, trials including SELECT-2,[Reference Sarraj, Hassan and Abraham7](#ref7) ANGEL-ASPECT[Reference Huo, Ma and Tong8](#ref8) and TENSION[Reference Bendszus, Fiehler and Subtil9](#ref9) have further studied the benefits of EVT in patients with larger infarct cores (e.g., ASPECTS 3–5 or core volumes up to 100–150 mL). Treatment with EVT has been explored for the treatment of basilar artery occlusions (ATTENTION,[Reference Tao, Nogueira and Zhu10](#ref10) BAOCHE [Reference Jovin, Li and Wu11](#ref11) and BASICS[Reference Langezaal, van der Hoeven and MontAlverne12](#ref12)) and for medium and distal occlusions (ESCAPE-MeVO[Reference Goyal, Ospel and Ganesh13](#ref13) and DISTAL[Reference Psychogios, Brehm and Ribo14](#ref14)).
+
+Evidence from a series of trials suggests that EVT without intravenous thrombolysis was not non-inferior to thrombectomy preceded by thrombolysis with alteplase in eligible patients.[Reference Majoie, Cavalcante and Gralla15](#ref15) The BRIDGE-TNK trial found that outcomes were better in patients who received both tenecteplase and thrombectomy than those receiving thrombectomy alone.[Reference Qiu, Li and Sang16](#ref16)
+
+The treatment of patients with medium to large core infarcts has been investigated in several recent trials using various inclusion criteria. LASTE,[Reference Costalat, Jovin and Albucher17](#ref17) TENSION,[Reference Bendszus, Fiehler and Subtil9](#ref9) ANGEL-ASPECT[Reference Huo, Ma and Tong8](#ref8) and SELECT-2,[Reference Sarraj, Hassan and Abraham7](#ref7) all enrolled patients with anterior circulation LVO and low ASPECTS scores or large infarct volumes. LASTE included 333 patients with ASPECTS 0–5 (if less than 80 years old) identified on non-contrast CT, randomized within 6.5 hours of symptom onset. TENSION enrolled 253 patients with ASPECTS 3–5, on baseline CT or diffusion-weighted imaging – magnetic resonance imaging (DWI-MRI) and occlusion defined by computed tomography angiography (CTA) or magnetic resonance angiography (MRA), treated within 12 hours. SELECT-2 included 352 patients with ASPECTS 3–5 or infarct core measuring 50–100 mL using CT perfusion or DWI-MRI, with a treatment window of up to 24 hours. ANGEL-ASPECTS included 456 patients with either an ASPECTS of 3–5 (regardless of core volume) or an ASPECTS of 0–2 with an infarct core volume of 70–100 mL, assessed within 24 hours of symptom onset. Additionally, patients with ASPECTS &gt;5 were included only if they had a core volume between 70 and 100 mL and presented between 6 and 24 hours after onset.
+
+All four trials were stopped early as EVT was associated with significantly improved functional outcomes (favorable shift in the distribution of modified Rankin scores (mRS) at 90 days compared to best medical management alone). The benefit was consistent across subgroups, including those with ASPECTS as low as 3 and large core volumes. While symptomatic intracranial hemorrhage (sICH) occurred more frequently in the EVT group, overall mortality was either unchanged or reduced. The results were similar in RESCUE-Japan LIMIT,[Reference Yoshimura, Sakai and Yamagami18](#ref18) although less benefit was seen in
+
+--- FUENTE WEB ---
+Título: Indications for thrombectomy in acute ischemic stroke from emergent large vessel occlusion (ELVO): report of the SNIS Standards and Guidelines Committee | Journal of NeuroInterventional Surgery
+URL: https://jnis.bmj.com/content/11/3/215
+Score: 0.738609986823474
+
+Texto:
+Article Text
+
+**PDF**![Download PDF](https://jnis.bmj.com/sites/default/themes/bmjj/img/icon-pdf.png)
+
+![Loading](https://jnis.bmj.com/sites/all/modules/contrib/panels_ajax_tab/images/loading.gif "Loading")
+
+## Statistics from Altmetric.com
+
+## Introduction
+
+This document aims to provide an update on indications for mechanical thrombectomy in acute ischemic stroke (AIS) from emergent large vessel occlusion (ELVO) in the anterior circulation. This reflects new evidence building on the Society of NeuroInterventional Surgery (SNIS) recommendations published in 2015.[1](#ref-1) Recommendations herein supersede those of previous SNIS guidelines where overlap exists. Previous publications included an overview of prehospital care, a summary of the role of intravenous (IV) and intra-arterial (IA) therapies, a review of technical aspects of thrombectomy, and initial hospital management.[1–3](#ref-1) This guideline focuses on updated indications for thrombectomy of anterior circulation AIS. Evaluation and management of posterior circulation ELVO will be summarized in separate recommendations.
+
+## Materials and methods
+
+The Standards and Guidelines Committee of the SNIS, a multidisciplinary society representing the leaders in the field of endovascular therapy for neurovascular disease, prepared this document based on a comprehensive review of the available English language literature relating to the topic. Recommendations follow the American College of Cardiology/American Heart Association (ACC/AHA) classification of recommendation/level of evidence and definition of classes and levels of evidence used in American Heart Association/American Stroke Association (AHA/ASA) recommendations.[4](#ref-4) Throughout this document, we will refer to the specific selection criteria from the recent randomized trials and registries of modern thrombectomy approaches, which are summarized in [table 1](#T1).
+
+Randomized trials and registries of modern approaches to thrombectomy
+
+## Indications for thrombectomy
+
+Defining the criteria to evaluate and select patients with ELVO for endovascular treatment is critically important, since between 3% and 22% of patients with AIS are potentially eligible for mechanical thrombectomy, depending on the specific selection criteria used.[5–7](#ref-5) Time of symptom onset (or last known well, magnitude of early ischemic change on initial imaging, clinical severity of stroke symptoms, pre-stroke level of functioning and anatomic location of the ELVO are the most important determinants of candidacy for mechanical thrombectomy.
+
+### Time from symptom onset
+
+MR CLEAN,[8](#ref-8) EXTEND-IA,[9](#ref-9) and SWIFT PRIME[10](#ref-10) proved the value of thrombectomy in anterior circulation AIS within the first 6 hours of symptom onset. Specifically, 33% of patients achieved a good clinical outcome (defined as modified Rankin Scale (mRS) score 0–2) with thrombectomy versus 19% with medical therapy in MR CLEAN (with an OR of 1.67). In EXTEND-IA, the respective outcomes were 71% versus 40% (generalized OR=2.0). In SWIFT PRIME, they were 60% versus 35% (calculated risk ratio 1.70). THRACE[11](#ref-11) provided additional data for thrombectomy up to 5 hours (53% of patients with thrombectomy achieved a good clinical outcome vs 42% with medical management, OR=1.55). The REVASCAT[12](#ref-12) and ESCAPE[13](#ref-13) trials provided initial evidence for the benefit of thrombectomy for patients with anterior circulation AIS up to 8 hours (44% with thrombectomy vs 28% with medical management, adjusted OR=2.1) and 12 hours (53% rate of good clinical outcome with thrombectomy versus 29% with medical management, rate ratio 1.8), respectively. A subgroup analysis of 59 patients enrolled within an extended time window (groin puncture within 6–12 hours) in ESCAPE showed similar treatment effects regardless of early and late windows.[14](#ref-14) A treatment effect favoring thrombectomy was seen across all clinical outcomes.
+
+Two recent multicenter randomized controlled trials (RCTs) of mechanical thrombectomy initiated at a later time windows of up to 16 hours (endovascular therapy following imaging evaluation for ischemic stroke 3 \[DEFUSE 3][15](#ref-15)) and 24 hours from symptom onset (diffusion-weighted imaging \[DWI] or CT perfusion \[CTP] assessment with clinical mismatch in the triage of wake-up and late presenting strokes undergoing neurointervention with Trevo \[DAWN][16](#ref-16)) have shown that endovascular therapy is safe and highly effective in carefully selected patients with advanced CTP/magnetic resonance (MR) DWI-PWI imaging in comparison with medical management alone. In DEFUSE 3, 45% of patients achieved good clinical outcome with thrombectomy versus 17% with medical therapy, OR=2.67.[15](#ref-15) In DAWN, there was a similar treatment effect with rates of good clinical outcomes of 49% versus 13%, with an adjusted difference of 33%.[16](#ref-16)
+
+At first glance, the results of DEFUSE 3 and DAWN suggest a ‘late time window paradox’ where patients treated with thrombectomy at a later time showed the largest absolute difference in good clinical outcome in comparison with earlier randomized thrombectomy trials. This finding seems to contradict the time-dependency effect of thrombectomy in which each 1 hour delay to reperfusion lowers the chances of good clinical outcome observed in HERMES.[17](#ref-17) However, a more critical concept illustrated by DEFUSE 3 and DAWN was that collateral flow, in addition to elapsed time, together contribute to duration of tissue viability during ischemia. The use of strict imaging-based selection criteria in DEFUSE 3 and DAWN allowed for the surrogate assessment of collaterals, which now represents an important variable in selection of patients for thrombectomy.
+
+While RCTs are considered ‘the gold standard’ for establishing clinical evidence, their design and applicability to daily clinical practice can be significantly limited by the trials’ selection
+
+--- FUENTE WEB ---
+Título: AHA/ASA GUIDELINES
+URL: https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf
+Score: 0.7116728667961278
+
+Texto:
+# AHA/ASA GUIDELINES
+
+# Guidelines for the Early Management of Patients with Acute Ischemic Stroke: 2019
+
+# Update to the 2018 Guidelines for the Early Management of Acute Ischemic Stroke
+
+A guideline for healthcare professionals from the American Heart Association/American Stroke Association
+
+##### AUTHORS
+
+William J. Powers, MD, FAHA, Chair; Alejandro A. Rabinstein, MD, FAHA, Vice Chair; Teri Ackerson, BSN, RN; Opeolu M. Adeoye, MD, MS, FAHA; Nicholas C. Bambakidis, MD, FAHA; Kyra Becker, MD, FAHA; José Biller, MD, FAHA; Michael Brown, MD, MSc; Bart M. Demaerschalk, MD, MSc, FAHA; Brian Hoh, MD, FAHA; Edward C. Jauch, MD, MS, FAHA; Chelsea S. Kidwell, MD, FAHA; Thabele M. Leslie-Mazwi, MD; Bruce Ovbiagele, MD, MSc, MAS, MBA, FAHA; Phillip A. Scott, MD, MBA, FAHA; Kevin N. Sheth, MD, FAHA; Andrew
+
+M. Southerland, MD, MSc, FAHA; Deborah V. Summers, MSN, RN, FAHA; David L.
+Tirschwell, MD, MSc, FAHA; on behalf of the American Heart Association Stroke Council
+
+##### Slides Prepared by:
+
+José Biller, MD, FACP, FAAN, FANA, FAHA Professor and Chair, Department of Neurology Loyola University Chicago Stritch School of Medicine
+
+William J. Powers, MD, FAHA Professor of Neurology, Department of Neurology University of North Carolina at Chapel Hill
+
+##### Applying Classification of Recommendations and Level of Evidence
+
+# Applying Classification of Recommendations and Level of Evidence
+
+**COR:** *Estimate of* **LOE:** *Rating the* Guidelines are not a *the magnitude type, quantity,* commandment or a *and certainty of and consistency* legal decree. They *benefit in of data from* are a resource and a *proportion to risk clinical trials and* roadmap *other sources*
+
+✓ Class I (Strong) Benefit >>>Risk ✓ “…for most patients, under most
+
+circumstances”
+
+### Introduction
+
+##### Acute Ischemic Stroke (AIS)
+
+- Time critical
+- Early management key to optimizing outcomes
+- New evidence has produced major changes in treatment **This guideline is a comprehensive guide to AIS management from symptom onset in the prehospital setting through 2 weeks poststroke.**
+
+### Outline
+
+**1. Prehospital Stroke Management and Systems of Care**
+**2. Emergency Evaluation and Treatment**
+**3. General Supportive Care and Emergency Treatment**
+**4. In-Hospital Management of AIS. General Supportive Care**
+**5. In-Hospital Management of AIS: Treatment of Acute Complications**
+**6. In-Hospital Institution of Secondary Stroke Prevention**
+
+### Prehospital Stroke Management and Systems of Care
+
+**1.1** Prehospital Systems
+**1.2** EMS Assessment and Management
+**1.3** EMS Systems
+**1.4** Hospital Stroke Capabilities
+**1.5** Hospital Stroke Teams
+**1.6** Telemedicine
+**1.7** Organization and Integration of Components
+**1.8** Establishment of Data Repositories
+**1.9** Stroke System Care Quality Improvement Process
+
+### Prehospital Stroke Management and Systems of Care
+
+Increase Utilization of Acute Stroke Therapies and Improve Outcomes Via:
+
+- Increased awareness of stroke signs and symptoms
+- Maximize utilization of EMS via 9-1-1
+- Optimize prehospital management & triage
+- Establish and continually improve quality of care at stroke centers
+- Ensure rapid transport across hospitals when necessary
+
+**Prehospital Stroke Management and Systems of Care 1.1 Prehospital Systems**
+
+|Recommendations|COR|LOE|
+|---|---|---|
+|1. Public health leaders, along with medical professionals and others, should design and implement public education programs focused on stroke systems and the need to seek emergency care (by calling 9-1-1) in a rapid manner. These programs should be sustained over time and designed to reach racially/ethnically, age, and sex diverse populations.|I|B-NR|
+|2. Such educational programs should be designed to specifically target the public, physicians, hospital personnel, and emergency medical services (EMS) personnel to increase use of the 9-1-1 EMS system, to decrease stroke onset to emergency department (ED) arrival times, and to increase timely use of thrombolysis and thrombectomy.|I|C-EO|
+|3. Activation of the 9-1-1 system by patients or other members of the public is strongly recommended. 9-1-1 dispatchers should make stroke a priority dispatch, and transport times should be minimized.|I|B-NR|
+
+**Prehospital Stroke Management and Systems of Care 1.2 EMS Assessment and Management**
+
+|Recommendations|COR|LOE|
+|---|---|---|
+|1. The use of a stroke assessment tool by first aid providers, including EMS dispatch personnel, is recommended.|I|B-NR|
+|2. EMS personnel should provide prehospital notification to the receiving hospital that a suspected stroke patient is en route so that the appropriate hospital resources may be mobilized before patient arrival.|I|B-NR|
+
+##### Prehospital Stroke Management and Systems of Care EMS Systems
+
+**EMS should develop triage paradigms and protocols:**
+
+- Use validated screens for stroke
+- Identify regional hospitals that can give IV alteplase and those that can perform thrombectomy
+- AHA mission lifeline has proposed a severity based triage algorithm
+- Uncertainty exists over optimal algorithm and optimal prehospital LVO screen
+- Customization of proposed algorithm to account for local factors is needed
+
+**Prehospital Stroke Management and Systems of Care 1.3 EMS Systems**
+
+|Recommendations|COR|LOE|
+|---|---|---|
+|1. Regional systems of stroke care should be developed. These should consist of the following: (a) Healthcare facilities that provide initial emergency care, including administration of IV alteplase, and, (b) Centers capable of performing endovascular stroke treatment with comprehensive periprocedural care to which rapid transport can be arranged when appropriate.|I|A|
+|2. EMS leaders, in coordination with local, regional, and state agencies and in consultation with medical authorities and local experts, should develop triage paradigms and protocols to ensure that patients with a known or suspected stroke are rapidly identified and assessed by use of a validated and standardized tool for 
+
+--- FUENTE WEB ---
+Título: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association
+URL: https://www.world-stroke.org/assets/voices_changing_stroke/prabhakaran-et-al-2026-2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke-a-guideline-from_%281%29_2.pdf
+Score: 0.7083152291219318
+
+Texto:
+## Stroke
+
+## <u>AHA/ASA GUIDELINE</u>
+
+# 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline
+
+# From the American Heart Association/American Stroke Association
+
+*Endorsed by the American Association of Neurological Surgeons/Congress of Neurological Surgeons, Neurocritical Care Society, the* *Society for Academic Emergency Medicine, the Society of NeuroInterventional Surgery, and the Society of Vascular and Interventional* *Neurology.* *The American Academy of Neurology affirms the value of this statement as an educational tool for neurologists.*
+
+##### Guideline Writing Group
+
+Shyam Prabhakaran, MD, MS, FAHA, Chair; Nestor R. Gonzalez, MD, MSCR, FAHA, Co-Vice Chair; Kori S. Zachrison, MD, MSc, FAHA, Co-Vice Chair*; Opeolu Adeoye, MD, MS, FAHA; Anne W. Alexandrov, PhD, AGACNP-BC, ANVP-BC, ASC-BC; Sameer A. Ansari, MD, PhD, FAHA†; Sherita Chapman, MD, FAHA; Alexandra L. Czap, MD; Oana M. Dumitrascu, MD, MSc, FAHA; Koto Ishida, MD, FAHA‡; Ashutosh P. Jadhav, MD, PhD, FAHA§; Brenda Johnson, DNP, MSN, FNP-BC, ANVP, FAHA; Karen C. Johnston, MD, MSc, FAHA; Pooja Khatri, MD, MSc, FAHA;
+
+W. Taylor Kimberly, MD, PhD, FAHA; Vivien H. Lee, MD, FAHA; Thabele M. Leslie-Mazwi, MD; Brian Mac Grory, MB BCh BAO, MHSc, MRCP, FAHA; Tracy E. Madsen, MD, MCTR, PhD, FAHA∥; Bijoy Menon, MD; Eva A. Mistry, MBBS, MSCI, FAHA#; Soojin Park, MD, FAHA**; Stephanie Parker, MHA, BSN, RN; Natalia Pérez de la Ossa, MD, PhD; Mathew Reeves, BVSc, PhD, FAHA; Tania Saiz††; Phillip A. Scott, MD, MBA, FAHA; Dana Schwartzberg††; Sunil A. Sheth, MD; Peter B. Sporns, MD, MHBA; Sabrina Times, DHSc, MPH; Stavropoula Tjoumakaris, MD, MBA‡‡; Stacey Q. Wolfe, MD; Shadi Yaghi, MD, FAHA
+##### Peer Review Committee
+
+Enrique C. Leira, MD, MS, FAHA, Chair; Joseph P. Broderick, MD, FAHA Vice Chair; Antonio Arauz, MD, PhD; Downloaded from [http://ahajournals.org](http://ahajournals.org) by on June 8, 2026 Agnieszka Ardelt, MD, PhD, MBA, FAHA; Mona Bahouth, MD, PhD*; Anna Finley Caulfield, MD**; Colin P. Derdeyn, MD, FAHA; Layne Dylla, MD, PhD∥; Michael Frankel, MD; Heather J. Fullerton, MD, MAS; Waldo R. Guerrero, MD§; Edward C. Jauch, MD, MS, MBA, FAHA; Kimberly P. Kicielinski, MD, MSPH; Yvonne Labram, PharmD, BCPS††, Patrick Lyden, MD, FAHA; Elisabeth B. Marsh, MD, FAHA; William J. Meurer, MD; J. Mocco, MD, MS, FAHA; Aditya Pandey, MD‡‡; Alejandro A. Rabinstein, MD, FAHA; Karen Rapp, RN, BSN; Christopher T. Richards, MD, MS; Marcelo Rocha, MD, PhD; Regina Royan, MD, MPH; Edgar A. Samaniego, MD, MS; Navdeep S. Sangha, MD‡; Clemens Schirmer, MD, PhD, FAHA†; Alexis N. Simpkins, MD, PhD, MS, FAHA; Christopher Streib, MD, MS; David Tirschwell, MD, MSc, FAHA; Elizabeth Zink, PhD, RN
+
+*AHA Stroke Council Scientific Statement Oversight Committee Liaison. †Society of NeuroInterventional Surgery Representative. ‡American Academy of Neurology Representative. §Society of Vascular and Interventional Neurology Representative. ∥Society for Academic Emergency Medicine Representative. #Stroke Performance Measures Oversight Committee liaison. **Neurocritical Care Society Representative. ††Patient Representative. ‡‡American Association of Neurological Surgeons/ Congress of Neurological Surgeons Representative. AHA Stroke Council Scientific Statement Oversight Committee members, see page e•••. Supplemental Material is available at [https://www.ahajournals.org/doi/suppl/10.1161/STR.0000000000000513](https://www.ahajournals.org/doi/suppl/10.1161/STR.0000000000000513). The American Heart Association/American Stroke Association request that this document be cited as follows: Prabhakaran S, Gonzalez NR, Zachrison KS, Adeoye O, Alexandrov AW, Ansari SA, Chapman S, Czap AL, Dumitrascu OM, Ishida K, Jadhav AP, Johnson B, Johnston KC, Khatri P, Kimberly WT, Lee VH, Leslie-Mazwi TM, Mac Grory B, Madsen TE, Menon B, Mistry EA, Park S, Parker S, Perez de la Ossa N, Reeves M, Saiz T; Scott PA, Schwartzberg D, Sheth SA, Sporns PB, Times S, Tjoumakaris S, Wolfe SQ, Yaghi S. 2026 Guideline for the early management of patients with acute ischemic stroke: a guideline from the American Heart Association/American Stroke Association. *Stroke*. 2026;57:e•••–e•••. doi: 10.1161/STR.0000000000000513 © 2026 American Heart Association, Inc. *Stroke* is available at www.ahajournals.org/journal/str
+
+*Stroke.* 2026;57:e00–e00. DOI: 10.1161/STR.0000000000000513 TBD 2026 e1
+
+Prabhakaran et al 2026 Acute Ischemic Stroke Guideline
+
+**AIM:** The “2026 Guideline for the Early Management of Patients With AIS” replaces the “2018 Guidelines for the Early Management of Patients With AIS” and the 2019 update to reflect recent advances in evidence. This updated guideline is intended to provide a comprehensive, up-to-date, evidence-based set of recommendations, advising management from prehospital evaluation through acute treatment and early in-hospital management of complications and initiation of early secondary prevention measures. The intended audience includes prehospital care professionals, physicians, allied health professionals, and hospital administrators.
+
+**AND GUIDELINESMETHODS:** A search for literature derived from research principally involving human subjects, published in English since the **CLINICAL STATEMENTS** last AIS guideline in 2018 and the 2019 update, and indexed in MEDLINE, PubMed, Cochrane Library, and other selected databases relevant to this guideline, was conducted between September and December 2024. Additional high impact studies and articles published through March 2025 were added later, where appropriate.
+
+**STRUCTURE:** This guideline represents the most current and comprehensive evidence available in AIS care. Key updates include the incorporation of new evidence related to thrombolytic choice and eligibility, determination of eligibility for endovascular thrombectomy, and management of hyperglycemia and dysphagia; a focused consideration of the pediatric population; and modification of the approach to thrombolysis contraindi
+
+--- FUENTE WEB ---
+Título: Indications for Mechanical Thrombectomy for Acute Ischemic Stroke: Current Guidelines and Beyond.
+URL: https://pubmed.ncbi.nlm.nih.gov/34785611
+Score: 0.7051147996728757
+
+Texto:
+# Indications for Mechanical Thrombectomy for Acute Ischemic Stroke: Current Guidelines and Beyond.
+
+Ashutosh P Jadhav, Shashvat M Desai, Tudor G Jovin
+
+Neurology · 2021-11-16 · 97(20 Suppl 2):S126-S136 · DOI: 10.1212/WNL.0000000000012801 · PMID: 34785611
+
+Publication type: Journal Article, Review
+
+## Purpose Of The Review
+
+This article reviews recent breakthroughs in the treatment of acute ischemic stroke, mainly focusing on the evolution of endovascular thrombectomy, its impact on guidelines, and the need for and implications of next-generation randomized controlled trials.
+
+## Recent Findings
+
+Endovascular thrombectomy is a powerful tool to treat large vessel occlusion strokes and multiple trials over the past 5 years have established its safety and efficacy in the treatment of anterior circulation large vessel occlusion strokes up to 24 hours from stroke onset.
+
+## Summary
+
+In 2015, multiple landmark trials (MR CLEAN, ESCAPE, SWIFT PRIME, REVASCAT, and EXTEND IA) established the superiority of endovascular thrombectomy over medical management for the treatment of anterior circulation large vessel occlusion strokes. Endovascular thrombectomy has a strong treatment effect with a number needed to treat ranging from 3 to 10. These trials selected patients based on occlusion location (proximal anterior occlusion: internal carotid or middle cerebral artery), time from stroke onset (early window: up to 6-12 hours), and acceptable infarct burden (Alberta Stroke Program Early CT Score [ASPECTS] ≥6 or infarct volume <50 mL). In 2017, the DAWN and DEFUSE-3 trials successfully extended the time window up to 24 hours in appropriately selected patients. Societal and national thrombectomy guidelines have incorporated these findings and offer Class 1A recommendation to a subset of well-selected patients. Thrombectomy ineligible stroke subpopulations are being studied in ongoing randomized controlled trials. These trials, built on encouraging data from pooled analysis of early trials (HERMES collaboration) and emerging retrospective data, are studying large vessel occlusion strokes with mild deficits (National Institutes of Health Stroke Scale <6) and large infarct burden (core volume >70 mL).
+
+## MeSH Terms
+
+- Humans
+- Ischemic Stroke / surgery*
+- Practice Guidelines as Topic
+- Thrombectomy / methods*
+
+
+INSTRUCCIONES IMPORTANTES:
+- PubMed es el eje principal.
+- Tavily es solo contexto complementario.
+- No uses manuales generales como fuente principal.
+- No inventes PMID, DOI, autores ni revistas.
+- Diferencia evidencia fuerte, moderada, débil y especulativa.
+- Extensión orientativa: 1500 a 2200 palabras.
+- Escribe para médicos de urgencias y residentes.
+- Incluye implicaciones para triaje, diagnóstico, tratamiento, seguridad y derivación.
+
+ESTRUCTURA:
+1. Resumen ejecutivo
+2. Qué hay de nuevo o relevante
+3. Evidencia científica principal
+4. Evidencia por nivel
+5. Implicaciones para medicina de urgencias
+6. Qué cambia en la práctica
+7. Qué NO sabemos todavía
+8. Riesgos de interpretación excesiva
+9. Bibliografía comentada
