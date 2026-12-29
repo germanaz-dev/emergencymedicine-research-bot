@@ -40,8 +40,8 @@
     "axis": "respiratory"
   },
   "delirium_elderly": {
-    "last_seen": "2026-11-26",
-    "times_reviewed": 3,
+    "last_seen": "2026-12-29",
+    "times_reviewed": 4,
     "axis": "vulnerable_populations"
   },
   "dyspnea_ed": {
