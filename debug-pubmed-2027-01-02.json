@@ -1,0 +1,106 @@
+[
+  {
+    "pmid": "43179933",
+    "title": "Diagnosis and management of acute coronary syndrome in patients with chronic kidney disease.",
+    "journal": "Indian heart journal",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.ihj.2026.11.526",
+    "abstract": "This joint position statement of the Cardiological Society of India (CSI) and the Indian Society of Nephrology (ISN) provides a practical, evidence-informed approach to the diagnosis and management of acute coronary syndrome (ACS) in patients with chronic kidney disease (CKD). Conventional cardiovascular risk factors, together with CKD-specific mechanisms such as secondary hyperparathyroidism, vascular calcification, chronic inflammation, oxidative stress and platelet dysfunction, contribute to the high burden of coronary artery disease (CAD) in this population. Atypical presentations, baseline electrocardiographic abnormalities and chronically elevated cardiac troponin concentrations can complicate the diagnosis of ACS. Management should follow the standard ACS framework, with appropriate modification according to CKD stage, bleeding risk, comorbidities and dialysis or transplant status. Primary percutaneous coronary intervention (PCI) remains the preferred reperfusion strategy for STEMI when timely PCI is available; fibrinolysis remains an option when timely PCI cannot be achieved and there are no contraindications. Invasive management should be considered in appropriately selected patients with NSTE-ACS, while the risks of bleeding and contrast-associated acute kidney injury (CA-AKI) should be actively addressed. Pharmacological therapy includes antiplatelet and anticoagulant agents, renin-angiotensin system blockers, statins, mineralocorticoid receptor antagonists and sodium-glucose cotransporter-2 inhibitors, with appropriate dose adjustment and monitoring according to renal function. Contrast-sparing strategies, including ultra-low-contrast angiography and intravascular imaging-guided zero-contrast PCI, may further reduce renal risk. This statement also highlights the need for multidisciplinary decision-making and further research, particularly in patients with advanced CKD and dialysis dependence, who remain underrepresented in randomised cardiovascular trials.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179933/"
+  },
+  {
+    "pmid": "43176363",
+    "title": "Diagnostic Laboratory and Imaging Features Across Cardio Kidney Metabolic Syndrome Stages.",
+    "journal": "International journal of molecular sciences",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1161/CIR.0000000000001273",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome encompasses interacting metabolic risk factors, chronic kidney disease, and cardiovascular disease. The same CKM stage can include heterogeneous patterns of cardiac and kidney involvement, making complementary laboratory and imaging assessment essential. This review examines established and emerging diagnostic tools across the CKM continuum. Estimated glomerular filtration rate and urine albumin-to-creatinine ratio remain the foundation of kidney assessment, with creatinine-cystatin C estimation or measured filtration used when greater precision is clinically relevant. Natriuretic peptides and high-sensitivity cardiac troponins can support recognition of pre-heart failure and myocardial injury, while echocardiography and selected cardiovascular imaging define structural, functional, and coronary phenotypes. Kidney imaging addresses disease cause, chronicity, obstruction, structural abnormalities, and selected cardiorenal complications. Novel molecular panels, urinary proteomics, vascular stiffness measures, and functional kidney MRI may improve phenotyping, but prognostic association should be distinguished from incremental predictive value and clinical benefit. Urinary sodium testing is discussed separately as a short-term management tool for assessing natriuretic response during acute decompensated heart failure, rather than as a biomarker for chronic CKM staging. Integrating validated measures according to clinical indication can improve organ-level characterization without implying routine advanced testing at every stage. Implementation of emerging tools requires external validation, assay and imaging standardization, cost-effectiveness assessment, and evidence of improved treatment decisions and patient outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176363/"
+  },
+  {
+    "pmid": "43119194",
+    "title": "Recent advances in cardiovascular biomarker detection: Established and emerging biomarkers, detection technologies, and multi-marker strategies.",
+    "journal": "Clinica chimica acta; international journal of clinical chemistry",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.cca.2026.123006",
+    "abstract": "Cardiovascular diseases (CVDs) caused 19.8 million deaths worldwide in 2022, accounting for approximately 32% of global deaths. Biomarkers support the assessment of acute coronary syndrome (ACS), myocardial injury, and heart failure (HF), but reflect different aspects of disease. Cardiac troponins indicate myocardial injury, while high-sensitivity cardiac troponin (hs-cTn) refers to assays for cardiac troponin rather than a separate biomarker. CK-MB and myoglobin have limited roles when hs-cTn is available, whereas natriuretic peptides remain established HF markers. This review examines clinical evidence published between 2023 and 2026 on emerging biomarkers, detection technologies, and multi-biomarker strategies for diagnosis, prognosis, and treatment monitoring. A meta-analysis of 11 studies involving 2413 participants reported an area under the curve (AUC) of 0.779 for circulating miR-21 in distinguishing ACS from non-ACS controls, although heterogeneity was high (I2 = 94.23%). In 244 hemodialysis patients with left ventricular ejection fraction ≥40%, adding galectin-3 to a clinical model increased the AUC for cardiovascular death or acute HF hospitalization from 0.678 to 0.735. In 751 patients with ACS, adding GDF-15 to the GRACE 2.0 score modestly increased the C-index for long-term mortality from 0.74 to 0.76. The technologies reviewed include immunoassays, electrochemical and optical biosensors, microfluidics, molecularly imprinted sensors, and mass spectrometry. Their clinical suitability depends not only on detection limits but also on sample matrix, measuring range, precision, interference, assay time, agreement with established methods, and validation in patient cohorts. Standardization, reproducibility, cost, and independent clinical validation remain barriers to routine use.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119194/"
+  },
+  {
+    "pmid": "43005361",
+    "title": "Biomarkers for differential diagnosis of myocarditis, acute coronary syndrome, and sepsis-induced cardiomyopathy.",
+    "journal": "Frontiers in cardiovascular medicine",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1007/s11936-019-0757-9",
+    "abstract": "Diagnosing acute myocardial injury remains a significant challenge in contemporary cardiovascular and critical care medicine. Myocarditis, acute coronary syndrome (ACS), and sepsis-induced cardiomyopathy (SICM) frequently present with overlapping features, chest pain, elevated cardiac biomarkers, and electrocardiographic abnormalities, yet require divergent management, making rapid and accurate etiological diagnosis essential for optimal patient outcomes. This narrative review synthesizes current evidence on the pathophysiology and biomarker signatures of myocarditis, ACS, and SICM, and examines how these signatures can be integrated into a practical diagnostic approach for the emergency department and intensive care unit. High-sensitivity cardiac troponin (hs-cTn) remains the central biomarker of acute myocardial injury, but its kinetics differ across the three conditions. A steep rise and fall in ACS, a sustained moderate elevation in myocarditis, and a gradual, severity-parallel course in sepsis. Among complementary biomarkers, C-reactive protein lacks specificity, whereas procalcitonin supports the recognition of bacterial sepsis in SICM, and natriuretic peptides reflect myocardial wall stress, disproportionately elevated relative to troponin in SICM. Emerging molecular biomarkers, circulating microRNAs (like miR-4763-3p and miR-155) and extracellular matrix remodeling markers, show promise for distinguishing inflammatory from ischemic myocardial injury, but remain investigational owing to the lack of standardized assays and practical constraints on acute bedside use. Therefore diagnosis rests on an integrated, multimodal assessment. The differential diagnosis of acute myocardial injury requires a systematic, biomarker-centered multimodal approach. Future research should prioritize the prospective validation of multi-biomarker panels and the development of rapid non-invasive tools to reduce reliance on emergency coronary angiography.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43005361/"
+  },
+  {
+    "pmid": "43002982",
+    "title": "Triple-rule-out computed tomography (CT) angiography revisited: selective contemporary use enabled by sequential acquisition and modern cardiovascular computed tomography (CT).",
+    "journal": "Clinical radiology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.crad.2026.107485",
+    "abstract": "Triple-rule-out computed tomography angiography (TRO-CTA) was introduced to evaluate acute coronary syndrome (ACS), pulmonary embolism (PE), and acute aortic syndrome (AAS) in a single emergency department (ED) examination. Early single-pass protocols were limited by compromise bolus timing, retrospective gating over a long z-axis, high radiation and iodine burden, and inconsistent coronary image quality, and routine use appropriately declined as dedicated coronary CT angiography (CCTA) and high-sensitivity troponin algorithms matured. A subset of patients nevertheless remains difficult to triage: older or multimorbid patients with overlapping symptoms, nonspecific troponin or D-dimer elevation, or limited access to subspecialty interpretation. Wide-detector and high-pitch acquisition, low-tube-voltage imaging, iterative and deep-learning reconstruction, and artificial intelligence (AI)-based motion correction have reduced the penalties that constrained early protocols, and sequential multiphase acquisition images each territory within its own enhancement window from one coordinated injection. This review reappraises TRO-CTA from a contemporary cardiovascular CT perspective. Dedicated coronary, pulmonary, or aortic CTA remains preferred when one diagnosis is dominant, and selective TRO-CTA is confined to stable patients with persistent diagnostic ambiguity after first-tier evaluation. For contemporary sequential multiphase TRO-CTA, evidence remains largely limited to single-center feasibility and image-quality studies; robust prospective comparative data on diagnostic timeliness, missed diagnoses, downstream testing, and clinical outcomes remain lacking. Value is additionally context-dependent, varying with ED case-mix, scanner platform, availability of expert interpretation, local disease prevalence, and access to staged reassessment. Contemporary TRO-CTA is therefore a selective, institution-calibrated option requiring explicit activation criteria, demonstrated coronary image quality, and prospective multicenter evaluation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43002982/"
+  },
+  {
+    "pmid": "42949674",
+    "title": "Interpreting High-Sensitivity Cardiac Troponin in Clinical Practice and Emerging Directions: Detection Is No Longer Diagnosis.",
+    "journal": "Journal of the American College of Cardiology",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.jacc.2026.09.019",
+    "abstract": "High-sensitivity cardiac troponin (hs-cTn) assays have solved the problem of detecting myocardial injury and, in doing so, created the problem of classifying it. Abnormal troponin concentrations are now known to be common across a wide spectrum of cardiac and systemic disease, and the central challenge of contemporary practice is no longer whether myocardial injury can be detected, but whether it can be correctly classified. Misclassification occurs in both directions and with real consequence: nonischemic myocardial injury is frequently mislabeled as secondary myocardial infarction (MI), contributing to the overdiagnosis of MI, and chronic myocardial injury, which carries a risk of subsequent MI or cardiovascular death approaching that of primary MI, is routinely dismissed once infarction has been excluded. This narrative review argues that accurate classification cannot be delegated to an algorithm and instead requires integrated, context-aware interpretation grounded in 4 domains: 1) the analytical and biological properties of hs-cTnI and hs-cTnT, including assay-specific and sex-specific thresholds, clearance kinetics, and sources of analytical interference and false-positive results; 2) the capabilities and limitations of guideline-endorsed serial testing, including the European Society of Cardiology 0/1h and 0/2h algorithms, point-of-care platforms, and artificial intelligence-based decision support; 3) rigorous application of the Fifth Universal Definition of Myocardial Infarction, in particular the distinctions between myocardial injury, necrosis, and infarction, and between diagnosis and risk stratification; and 4) recognition of the non-acute coronary syndrome conditions-chronic kidney disease, heart failure, sepsis, tachyarrhythmias, pulmonary embolism, takotsubo syndrome, and others-in which troponin elevation is expected rather than anomalous. We provide explicit bedside guidance for the situations that clinicians find most difficult, including suspected secondary MI, the observe zone, and troponin elevation without a dynamic pattern. Finally, we review emerging understanding of troponin biology, clearance, proteolysis and fragmentation, macrotroponin, antitroponin autoantibodies, and extracellular vesicle-associated troponin, which may eventually allow the assay itself to carry more of the interpretive burden. Until then, that burden rests with the clinician.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42949674/"
+  },
+  {
+    "pmid": "42942374",
+    "title": "Occlusive Myocardial Infarction: A Practical Review of STEMI-Negative Coronary Occlusion in Acute Coronary Syndromes.",
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.jacadv.2025.102227",
+    "abstract": "ST-segment elevation myocardial infarction (STEMI) and non-ST-segment elevation myocardial infarction (NSTEMI) remain the dominant operational categories for acute coronary syndrome triage because they are simple, widely implemented, and closely linked to reperfusion pathways. However, diagnostic ST-segment elevation and acute coronary occlusion are not synonymous. A clinically important subgroup of patients classified as NSTEMI have total or near-total culprit-artery occlusion and may experience delayed angiography despite ongoing myocardial ischemia. This structured narrative review examines the rationale, evidence, electrocardiographic patterns, quantitative bedside criteria, and emerging technologies relevant to occlusion myocardial infarction (OMI), with particular emphasis on STEMI-negative coronary occlusion. Conventional STEMI criteria are highly specific but incompletely sensitive for acute coronary occlusion, particularly in posterior or circumflex infarction, early anterior occlusion, left bundle branch block, ventricular paced rhythm, and transient reperfusion. Recognition of OMI therefore requires integration of ECG morphology, reciprocal changes, serial ECG evolution, clinical presentation, troponin kinetics, and adjunctive imaging rather than reliance on ST-segment thresholds alone. Practical patterns include hyperacute T waves, the de Winter pattern, posterior OMI, modified Sgarbossa-positive conduction abnormalities, subtle anterior OMI, and selected high-risk ischemic patterns. Artificial intelligence may improve scalable detection of subtle occlusion patterns, although external validation, workflow integration, explainability, and prospective outcome studies remain necessary. Current evidence supports OMI as a promising complementary diagnostic framework rather than an established replacement for guideline-based STEMI/NSTEMI classification. Prospective implementation studies are required to determine whether OMI-guided pathways improve clinical outcomes without unacceptable false-positive catheterization-laboratory activation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42942374/"
+  },
+  {
+    "pmid": "42938268",
+    "title": "Artificial Intelligence in Acute Coronary Syndromes: From Early Diagnosis to Culprit Lesion Characterization, Coronary Physiology, and Risk Stratification.",
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "date": "2026",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "doi": "10.1016/j.isci.2026.115026",
+    "abstract": "Artificial intelligence (AI) is being investigated across the acute coronary syndrome (ACS) care pathway, including early diagnosis, coronary lesion characterization, procedural guidance, and risk prediction. This comprehensive review examines the current evidence across the entire ACS trajectory, with particular emphasis on clinically actionable and interventional applications. AI-enabled electrocardiography (ECG) may improve detection of myocardial infarction, including occlusion myocardial infarction (OMI) that does not meet conventional STEMI criteria. Models combining clinical data and high-sensitivity troponin may improve early rule-out and rule-in. In coronary imaging, AI can quantify plaque characteristics and assist with the interpretation of OCT and IVUS, while image-derived physiology may help assess non-culprit lesions. However, better diagnostic accuracy does not necessarily translate into better revascularization decisions. AI-based models can also estimate post-ACS ischemic, bleeding, and mortality risk, although evidence that their use improves treatment or outcomes remains limited. The next priority is prospective evaluation of whether these tools improve decisions, workflow, and patient outcomes across diverse clinical settings.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42938268/"
+  }
+]
